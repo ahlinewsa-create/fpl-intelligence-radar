@@ -53,22 +53,52 @@ def test_quarantine_preserves_history_and_human_review():
     assert quarantine_invalid(state) == {"legacy_fragments_retired": 0, "manual_review_needed": 0}
 
 
+def _candidate_labels(output):
+    from bs4 import BeautifulSoup
+    soup = BeautifulSoup(output, "html.parser")
+    return [
+        tag.find_next_sibling("div").get_text(" ", strip=True)
+        for tag in soup.find_all("div")
+        if tag.get_text(" ", strip=True) == "🔎 عنصر مرشح للمراجعة"
+        and tag.find_next_sibling("div") is not None
+    ]
+
+
 def test_stale_archive_cannot_emit_invalid_products_even_without_collect():
+    # Frozen historical fixture: live data/state.json changes with every collection.
+    # Keep the positive assertion on a real named product, not on today's top 3.
+    state = blank_state()
+    for i, name in enumerate(BAD + GOOD[:2]):
+        state["opportunities"][str(i)] = {
+            "name": name,
+            "kind": "figurine",
+            "origin": "Rebuild of Evangelion Asuka Figure Wears Her Cat Hat",
+            "first_signal_date": "2026-11-19T21:00:00+00:00",
+            "evidence": [{"url": "https://example.org/asuka"}],
+        }
+    output = render(state, "2026-11-20")
+    labels = _candidate_labels(output)
+    assert "القرار اليوم" in output
+    assert set(labels) == set(GOOD[:2])
+    assert not set(BAD).intersection(labels)
+
+
+def test_current_archive_never_renders_invalid_product_labels():
     path = Path("data/state.json")
     if not path.exists():
         return
     state = json.loads(path.read_text(encoding="utf-8"))
-    output = render(state, "2026-11-20")
-    from bs4 import BeautifulSoup
-    soup = BeautifulSoup(output, "html.parser")
-    labels = [tag.find_next_sibling("div").get_text(" ", strip=True)
-              for tag in soup.find_all("div")
-              if tag.get_text(" ", strip=True) == "🔎 عنصر مرشح للمراجعة"
-              and tag.find_next_sibling("div") is not None]
-    for bad in BAD:
-        assert bad not in labels, bad
-    assert "القرار اليوم" in output
-    assert "Rebuild of Evangelion Asuka Figure" in output
+    # The report may legitimately select different events as the archive grows.
+    # The safety invariant applies regardless of which events are selected.
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    today = datetime.now(ZoneInfo("Asia/Riyadh")).date().isoformat()
+    for report_date in ("2026-11-20", today):
+        output = render(state, report_date)
+        labels = _candidate_labels(output)
+        assert "القرار اليوم" in output
+        assert all(is_named_product(name) for name in labels)
+        assert not set(BAD).intersection(labels)
 
 
 def test_headline_named_product_precedes_background_mentions():
