@@ -554,13 +554,17 @@
       "url": "https://www.nintendo.co.jp/jobs/recruit/event/sound_workshop.html"
     },
     "1ee685ddafad86815ab3": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-11-27T15:09:09+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/11/mega-tatsugiri-pokemon-champions-11252026.png",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-11-27T15:00:00+00:00",
+      "reviewed_at": "2026-11-27T16:29:35+00:00",
       "source": "siliconera",
       "summary": "Pokemon Champions will add two the additional Mega Pokemon Mega Heatran and Mega Tatsugiri, to the game in early December 2026. Mega Tatsugiri will have an Ability that’s making its debut here rather than in the mainline games. The first new Mega is Mega Heatran . Its Ability is Water Compaction. When Mega Heatran is hit by a Water move, its Defense stat gets a sharp boost (two stages). Aside from Mega Heatran, Sandygast and Palossand naturally have it, too. It was actually the signature Ability of Sandygast and its evolution. The second new Mega is Mega Tatsugiri . Official English sources for Pokemon Champions have not updated yet with these new Mega Pokemon, so it’s unclear what the English name for the Ability will be. In Japanese, it’s Tokujou, which here means “luxury” or “high-quality.” For example, a tokujou sushi set in Japan might contain the more expensive and richer cuts like fatty tuna. This Ability increases the Special Attack stat by one level every time the Pokemon appears on the field. Pokemon Champions is readily available on the Nintendo Switch and mobile devices . Mega Heatran, Mega Tatsugiri, and other Pokemon will be appearing in the game on December 2, 2026, which will also be when Pokemon Champions gets its first balance patch .",
       "title": "Mega Heatran and Mega Tatsugiri Announced For Pokemon Champions",
@@ -934,6 +938,23 @@
       "title": "First details on MLB The Show 27",
       "url": "https://blog.playstation.com/2026/11/17/first-details-on-mlb-the-show-27/"
     },
+    "394e206f4b322b585088": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-11-27T16:29:34+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/11/Sea-of-Sorrow-Date_11-27-26.jpg",
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-11-27T15:11:41+00:00",
+      "reviewed_at": "2026-11-27T16:29:35+00:00",
+      "source": "gematsu",
+      "summary": "Hollow Knight: Silksong free expansion “Sea of Sorrow” will launch on December 11, developer Team … Source",
+      "title": "Hollow Knight: Silksong free expansion ‘Sea of Sorrow’ launches December 11",
+      "url": "https://www.gematsu.com/2026/11/hollow-knight-silksong-free-expansion-sea-of-sorrow-launches-december-11"
+    },
     "39bdb9361a56de520bdb": {
       "analysis_status": "full_text",
       "candidate_count": 0,
@@ -1289,6 +1310,23 @@
       "summary": "We’re working our way through the Siliconera 2026 game and system gift guides and are now at our PC recommendations for the year. This gets a lot easier and more difficult, in some ways. Thanks to services like GOG and Steam, you can already get an idea of what people might have or want thanks to the way libraries are shared and wishlists. But in case you are looking for more ideas, we do have some to offer. Image via ASUS What are the best laptop and handheld gaming PC options? Unless you are getting a handheld gaming PC for yourself, I think I’d recommend contributing a gift card or cash to a fund for someone who is in the market for a new laptop in 2026. The person you’re buying for probably has an idea of what they want or need. Better to assist them with that. If you’re shopping for yourself, handheld gaming PC options like a Lenovo Legion Go 2 or Steam Deck are great possibilities. The former is going to be more expensive, probably coming in at a minimum of $1,649. Steam Decks start at $789 now. (Blame the Trump tariffs, folks building data centers, and companies like NVIDIA.) If you’re willing to go with something like an Amazon Renewed item, you could probably get an ASUS ROG Ally 7 for around $560 . Frankly, if you want to get someone something PC related, maybe a headset or peripheral would work? Razer makes a lot of themed merchandise based on Pokemon characters and Sanrio mascots . ASUS made Hatsune Miku-related items . Image via Edmund McMillen and Tyler Glaiel What are the best PC game to pick up on sale in 2026? Honestly, there’s a ton. We’re basically going to build on our recommendations for other platforms here, along with some other PC games we’ve reviewed throughout 2026 and think folks might enjoy. Steam and GOG links are included when available, to help with shopping purposes. I’ve also only noted their standard prices, but there’s a chance these PC games could all be on sale for Black Friday 2026. Adventures of Elliot: The Millennium Tales Standard Price: $59.99 Genre: Action-RPG Why is it worth buying? Square Enix takes the HD-2D approach and brings it to an action-RPG in a way that makes it feel like another solid adventure and way to approach this artistic direction. Is there a Siliconera review? Yes ! Australia Did It Standard Price: $14.99 Genre: Tower Defense Why is it worth buying? It’s a comedic tower defense game from the folks behind Ridiculous Fishing and Nuclear Throne . Is there a Siliconera review? No. Bonnie Bear Saves Frogtime Standard Price: $16.99 Genre: Strategy RPG Why is it worth buying? It’s a quaint strategy game about moving frog-based units around the board with a lovely story and fantastic soundtrack. Is there a Siliconera review? Yes ! Danchi Days Standard Price: $ 14.99 Genre: Adventure Why is it worth buying? Danchi Days is a delightful adventure that involves taking time to get to know neighbors so they’ll all come to an event you’re organizing. Is there a Siliconera review? Yes ! Dressmaker Standard Price: $ 14.99 Genre: Simulation Why is it worth buying? This detailed dress-making simulation is an indie darling that’s only gotten better since launch and offers tons of ways to fulfill requ",
       "title": "Siliconera’s 2026 PC Game and Gift Guide",
       "url": "https://www.siliconera.com/siliconeras-2026-pc-game-and-gift-guide/"
+    },
+    "4cc5940ae9e8e90cb089": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-11-27T16:29:34+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/11/The-Botanist-Ann_11-27-26.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-11-27T15:10:07+00:00",
+      "reviewed_at": "2026-11-27T16:29:35+00:00",
+      "source": "gematsu",
+      "summary": "Team Cherry Presents, a new publishing label under Hollow Knight developer Team Cherry, and developer … Source",
+      "title": "Team Cherry Presents and Makoto Koji announce plant mystery adventure game The Botanist and the Translator for PC",
+      "url": "https://www.gematsu.com/2026/11/team-cherry-presents-and-makoto-koji-announce-plant-mystery-adventure-game-the-botanist-and-the-translator-for-pc"
     },
     "4cfab02f297929f10ea0": {
       "first_seen": "2026-11-26T15:21:10+00:00",
@@ -1782,6 +1820,23 @@
       "title": "Square Enix Might Show FFVII Revelation in Jump Festa 2027",
       "url": "https://www.siliconera.com/square-enix-might-show-ffvii-revelation-in-jump-festa-2027/"
     },
+    "69163c49c7ed5dede85b": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-11-27T16:29:34+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/b71d6588f7076/1280x720.jpg",
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-11-27T15:13:00+00:00",
+      "reviewed_at": "2026-11-27T16:29:35+00:00",
+      "source": "nintendo_life",
+      "summary": "The game's first free expansion. We had our fingers crossed that Team Cherry might reveal the release date for Hollow Knight: Silksong 's first DLC in its special presentation today , and what do you know, it did! Sea of Sorrow will officially launch on Switch and Switch 2 on 11th December . This is a free expansion , so all those with the base game will be able to download and dive right in from this date. Read the full article on nintendolife.com",
+      "title": "Hollow Knight: Silksong - Sea Of Sorrow DLC Finally Has A Release Date",
+      "url": "https://www.nintendolife.com/news/2026/11/hollow-knight-silksong-sea-of-sorrow-dlc-finally-has-a-release-date"
+    },
     "6991a1e60d7fdd257c7a": {
       "first_seen": "2026-11-20T01:29:09+00:00",
       "image_type": "feed_preview",
@@ -1875,6 +1930,23 @@
       "summary": "The First Zombie, the “reverse” zombie game produced by Kentaro Fujii of Japanese variety show … Source",
       "title": "The First Zombie launches December 16",
       "url": "https://www.gematsu.com/2026/11/the-first-zombie-launches-december-16"
+    },
+    "6d1aea77f56476c00a10": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-11-27T16:29:34+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/11/Radio-Rain-Ann_11-27-26.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-11-27T15:08:06+00:00",
+      "reviewed_at": "2026-11-27T16:29:35+00:00",
+      "source": "gematsu",
+      "summary": "Team Cherry Presents, a new publishing label under Hollow Knight developer Team Cherry, and developer … Source",
+      "title": "Team Cherry Presents and Studio Stobie announce moody platform adventure game Radio Rain for PC",
+      "url": "https://www.gematsu.com/2026/11/team-cherry-presents-and-studio-stobie-announce-moody-platform-adventure-game-radio-rain-for-pc"
     },
     "6e11b44b3027d57ef4da": {
       "analysis_status": "full_text",
@@ -2077,6 +2149,23 @@
       "title": "Unreleased GTA VI Leads The Game Awards 2026 Nominations",
       "url": "https://www.siliconera.com/unreleased-gta-vi-leads-the-game-awards-2026-nominations/"
     },
+    "78ef4ca3ac09b73be0be": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-11-27T16:29:34+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/f019befa6a610/1280x720.jpg",
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-11-27T16:15:00+00:00",
+      "reviewed_at": "2026-11-27T16:29:35+00:00",
+      "source": "nintendo_life",
+      "summary": "And we want them all! Just when we thought that we couldn't have any more respect for Team Cherry, the dev goes and uses its platform to highlight even more adorable-looking indies coming out of Australia. The Cherry Time! showcase promised \"a bunch of exciting announcements,\" and these were not Hollow Knight -related (until the last one, of course), but instead focused on a handful of titles coming out under the studio's publishing arm. Read the full article on nintendolife.com",
+      "title": "Team Cherry Uses The Pull Of Silksong To Highlight A Trio Of Wonderful-Looking Indies",
+      "url": "https://www.nintendolife.com/news/2026/11/team-cherry-uses-the-pull-of-silksong-to-highlight-a-trio-of-wonderful-looking-indies"
+    },
     "7a570c9cb709fc8bd8c8": {
       "first_seen": "2026-11-21T13:30:06+00:00",
       "image_type": "feed_preview",
@@ -2241,6 +2330,23 @@
       "title": "Capcom Officially Reveals Sixth Mega Man: Dual Override Robot Master",
       "url": "https://www.nintendolife.com/news/2026/11/capcom-officially-reveals-sixth-mega-man-dual-override-robot-master"
     },
+    "8811ae09ca98e5cdc2b3": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-11-27T16:29:34+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/11/Blokkan-Ann_11-27-26.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-11-27T15:05:56+00:00",
+      "reviewed_at": "2026-11-27T16:29:35+00:00",
+      "source": "gematsu",
+      "summary": "Team Cherry Presents, a new publishing label under Hollow Knight developer Team Cherry, and developer … Source",
+      "title": "Team Cherry Presents and Rohan Fraser announce mystery puzzle adventure game Blokkan: Secret of the Walking City for PC",
+      "url": "https://www.gematsu.com/2026/11/team-cherry-presents-and-rohan-fraser-announce-mystery-puzzle-adventure-game-blokkan-secret-of-the-walking-city-for-pc"
+    },
     "895e9c464432ffd81e33": {
       "first_seen": "2026-11-19T00:31:30+00:00",
       "image_type": "feed_preview",
@@ -2378,13 +2484,17 @@
       "url": "https://www.siliconera.com/next-punk-hatsune-miku-figure-is-figurizm%ce%b1-midnight/"
     },
     "94cb650675abfec07f0b": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-11-27T15:09:09+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/5836417fca9df/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/5836417fca9df/1280x720.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-11-27T12:30:00+00:00",
+      "reviewed_at": "2026-11-27T16:29:36+00:00",
       "source": "nintendo_life",
       "summary": "Let's dive in. Rare co-founder Tim Stamper has begun uploading new videos to his YouTube channel ' InTimsWorld ', the first of which being a deep dive into the development of Conker's Bad Fur Day (thanks, Time Extension ). Released in 2001, mere months before the GameCube landed, Conker's Bad Fur Day is one of the most recognisable titles on the N64, garnering critical acclaim and controversy in equal measure thanks to its raunchy themes and platforming satire. Read the full article on nintendolife.com",
       "title": "Rare Co-Founder Tim Stamper Unveils A Treasure Trove Of Conker Dev Material",
@@ -2605,13 +2715,17 @@
       "url": "https://www.nintendolife.com/news/2026/11/trails-in-the-sky-switch-2-updates-add-30fps-lock-option-in-graphics-mode"
     },
     "9e280f3b79f0b6306031": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-11-27T15:09:09+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/11/Streamer-Alt-Account_11-27-26.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-11-27T12:15:42+00:00",
+      "reviewed_at": "2026-11-27T16:29:36+00:00",
       "source": "gematsu",
       "summary": "Dungeon RPG and visual novel The Streamer’s Alt Account Labyrinth will launch for PC via … Source",
       "title": "The Streamer’s Alt Account Labyrinth launches January 29, 2027 for PC, later for Switch",
@@ -2712,13 +2826,17 @@
       "url": "https://www.gematsu.com/2026/11/phasmophobia-resonance-update-launches-november-24"
     },
     "a18a37086f774112f172": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-11-27T15:09:09+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/10/screen-shot-2026-10-29-at-11908-pm.png",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-11-27T14:00:00+00:00",
+      "reviewed_at": "2026-11-27T16:29:36+00:00",
       "source": "siliconera",
       "summary": "I feel bad for Syn Sophia. First, Magical Craft: My Enchanted Dress Shop experienced a delayed digital launch outside Japan and a small physical run. Then, it had the misfortune of releasing at the same time as the indie darling Dressmaker , which offers tons of creative freedom and has been getting regular patches that upgrade it and make it better. This isn’t a bad dress-up game and creative outlet. Just some awkward design choices and limitations make it feel less “enchanting” and inefficient instead. Magical Craft: My Enchanted Dress Shop takes place in a world where magic is real and often used for practical applications. In our case, that’s dress-making! After Lilia’s grandmother suddenly becomes unable to use Sewing Magic, she begs her to allow her to use her atelier and create her own gowns and hopefully one day become as famous for her sewing and dying work as her grandma. But for now, it’s all about finding your first footsteps by helping people around the town of Fleune. Images via Syn Sophia and Imagineer In theory, Magical Craft: My Enchanted Dress Shop features some clever concepts. There are different patterns to choose from. Each type of fabric has color, pattern, and design tags. We can affix different sorts of additional decorations. Once creations are finished, we can actually put Lilia in them so she can wear them around town, with people she passes reacting. Dress-making itself involves minigames, with a separate difficulty toggle for them for accessibility purposes. There are also attempts at injecting some life sim elements, as time progresses! This means needing to visit certain spots in town to take requests or advance the story, make material purchases, and get food to restore Lilia’s mana so she can continue dress and fabric-making. This also means orders could be late, encouraging a sense of strategy for balancing your schedule. The thing is, the more inefficient elements immediately hit me even when going through the tutorial. We don’t walk through the town of Fleune and surrounding areas under our own power or get to actually explore spaces. Instead, we use a dial menu with points of interest highlighted or the map to hit a spot, then watch as Lilia very slowly walks to spots. If we choose to observe the whole time, then it’s possible to interact with spots, cats, or people to talk or get items. But this takes time and sometimes doesn’t even feel like the rewards are worth it. Go Ad-Free With Siliconera+ View the site with no ads, be able to provide direct feedback about what we cover, and be automatically entered into our monthly PC game giveaway. Join Siliconera+ It is possible to skip these segments by pressing the B button, but it’s still tedious. Especially since we need to go through this every time we want to go to a place to deal with things like assignments, eating to refill mana, and restocking. The pace is plodding and inefficient. I get the idea of wanting people to take in watercolor-inspired environments and emphasizing the passage of time, but don’t make it actually feel like I’m taking 15 minutes to walk to a store. Images via Syn Sophia and Imagineer While Magical Craft: My Enchanted Dress Shop d",
       "title": "Review: Magical Craft: My Enchanted Dress Shop Feels Less Efficient Than Dressmaker",
@@ -3269,13 +3387,17 @@
       "url": "https://www.nintendolife.com/news/2026/11/pokemon-champions-is-getting-a-balance-patch-next-month"
     },
     "c1dc6d5fcdb05ffaabff": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-11-27T15:09:09+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/7a9407df611f7/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/7a9407df611f7/1280x720.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-11-27T13:15:00+00:00",
+      "reviewed_at": "2026-11-27T16:29:36+00:00",
       "source": "nintendo_life",
       "summary": "Raised eye Browt. We know that Pokémon Winds and Waves will launch on Switch 2 at some point in 2027 , but that's it. The Pokémon Company is still keeping quiet about the upcoming Gen 10 entry, but an announced gap in the long-running anime has some people already narrowing the release window. Earlier today, it was announced that the Pokémon anime would be taking a whopping nine-month gap between the finale of 'Winter Voyage' in December and a new series starring Liko and Roy, which kicks off in October 2027. Read the full article on nintendolife.com",
       "title": "Pokémon Winds & Waves Release Date Speculation Rises From Gap In Anime Scheduling",
@@ -4445,6 +4567,23 @@
       "summary": "",
       "title": "プレゼントにおすすめのグッズをご紹介。『マリオカート ワールド』のラッピンググッズは本日発売。",
       "url": "https://www.nintendo.com/jp/topics/article/680e0eda-8dd6-4533-9f42-ef26376f111f"
+    },
+    "fda2dcf73090ae475c3c": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-11-27T16:29:34+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/11/yu-gi-oh-the-dark-side-of-dimensions-supergroupies-merchandise-features-seto-kaiba-and-aigami.png",
+      "kind": "press",
+      "news_category": "collector",
+      "news_interest": 5,
+      "published_at": "2026-11-27T16:00:29+00:00",
+      "reviewed_at": "2026-11-27T16:29:34+00:00",
+      "source": "siliconera",
+      "summary": "SuperGroupies has revealed a new collection of merchandise and apparels inspired by Seto Kaiba from the Yu-Gi-Oh: The Dark Side of Dimensions movie. The brand has also opened pre-orders on its Japanese web store. [Thanks, DenFamiNico Gamer !] Three of the four new items from SuperGroupies will draw inspiration from Seto Kaiba. Those will be the outer coat costing ¥29,700 (~$186.50), the inner coat at ¥13,200 (~$82.90), and a bag priced at ¥19,800 (~$124.30). The last item will be Aigami’s necklace that costs ¥6,600 (~$41.45). The new merchandise collection is accessible outside Japan via the Kaiba Corporation Store . Although this web store only supports formal shipments within Japan, it allows people residing abroad to use a third-party shipping proxy. While the lineup is also available on Animate and SuperGroupies’ online shops , both Japanese websites are still geo-locked due to concerns from widespread website hacking incidents that occurred throughout November 2026. Even though both chains have international-dedicated web stores available, neither of those has the new items listed yet—As of late November 2026, the SuperGroupies US page for Yu-Gi-Oh only shows the older items from 2024 , all of which have already sold out. The Yu-Gi-Oh: The Dark Side of Dimensions merchandise lineup from SuperGroupies will be available in Japan in April 2027. The pre-order window will close on December 21, 2026.",
+      "title": "Seto Kaiba Inspired New SuperGroupies Clothing and Items",
+      "url": "https://www.siliconera.com/seto-kaiba-inspired-new-supergroupies-clothing-and-items/"
     },
     "fe40887140118f2650b2": {
       "analysis_status": "full_text",
@@ -13430,6 +13569,13 @@
       "sha256": "6a7dbdb3a3d04b19066edd8e9c60e3f0797b8b3a56f580ef219177e1601b5dd7",
       "status": "saved"
     },
+    "2026-11-27": {
+      "created_at": "2026-11-27T16:29:37+00:00",
+      "mode": "scheduled",
+      "path": "reports/2026-11-27.html",
+      "sha256": "7d2cae364ed8497c57632baa8530bc2888ca9b2a93e4a552b161694f6ed9eed9",
+      "status": "saved"
+    },
     "manual:2026-11-19:44428789206:1": {
       "created_at": "2026-11-19T00:25:07+00:00",
       "mode": "manual",
@@ -13484,18 +13630,18 @@
   "source_health": {
     "community_placeholder": {
       "kind": "community",
-      "last_checked": "2026-11-27T15:09:09+00:00",
+      "last_checked": "2026-11-27T16:29:34+00:00",
       "source_name": "Authorized community feed (configure before enabling)",
       "status": "disabled"
     },
     "gematsu": {
       "error": null,
-      "etag": "W/\"376da87b6b624da37a779f824660eb0b\"",
+      "etag": "W/\"785985f4411328248c471ac3f83c20d1\"",
       "items_seen": 20,
       "kind": "press",
-      "last_checked": "2026-11-27T15:09:09+00:00",
-      "last_modified": "Fri, 27 Nov 2026 14:07:10 GMT",
-      "last_success": "2026-11-27T15:09:09+00:00",
+      "last_checked": "2026-11-27T16:29:34+00:00",
+      "last_modified": "Fri, 27 Nov 2026 15:55:27 GMT",
+      "last_success": "2026-11-27T16:29:34+00:00",
       "source_name": "Gematsu - Japanese Gaming Announcements",
       "status": "ok"
     },
@@ -13504,9 +13650,9 @@
       "etag": null,
       "items_seen": 25,
       "kind": "official",
-      "last_checked": "2026-11-27T15:09:08+00:00",
-      "last_modified": "Fri, 27 Nov 2026 15:00:11 GMT",
-      "last_success": "2026-11-27T15:09:09+00:00",
+      "last_checked": "2026-11-27T16:29:33+00:00",
+      "last_modified": "Fri, 27 Nov 2026 16:15:08 GMT",
+      "last_success": "2026-11-27T16:29:34+00:00",
       "source_name": "Nintendo Japan",
       "status": "ok"
     },
@@ -13515,9 +13661,9 @@
       "etag": null,
       "items_seen": 25,
       "kind": "press",
-      "last_checked": "2026-11-27T15:09:09+00:00",
+      "last_checked": "2026-11-27T16:29:34+00:00",
       "last_modified": null,
-      "last_success": "2026-11-27T15:09:09+00:00",
+      "last_success": "2026-11-27T16:29:34+00:00",
       "source_name": "Nintendo Life - Games and Merchandise",
       "status": "ok"
     },
@@ -13526,20 +13672,20 @@
       "etag": "\"1e411f44e75df32148f9237d3bb615f7\"",
       "items_seen": 10,
       "kind": "official",
-      "last_checked": "2026-11-27T15:09:07+00:00",
+      "last_checked": "2026-11-27T16:29:33+00:00",
       "last_modified": "Thu, 26 Nov 2026 21:59:47 GMT",
-      "last_success": "2026-11-27T15:09:07+00:00",
+      "last_success": "2026-11-27T16:29:33+00:00",
       "source_name": "PlayStation Blog",
-      "status": "ok"
+      "status": "ok_not_modified"
     },
     "siliconera": {
       "error": null,
-      "etag": "W/\"3c1718a3056311b997efe57f2826818e\"",
+      "etag": "W/\"6136638f340ef040dc86b28e86be64d7\"",
       "items_seen": 15,
       "kind": "press",
-      "last_checked": "2026-11-27T15:09:09+00:00",
-      "last_modified": "Fri, 27 Nov 2026 15:00:07 GMT",
-      "last_success": "2026-11-27T15:09:09+00:00",
+      "last_checked": "2026-11-27T16:29:34+00:00",
+      "last_modified": "Fri, 27 Nov 2026 16:00:57 GMT",
+      "last_success": "2026-11-27T16:29:34+00:00",
       "source_name": "Siliconera - Japanese Gaming and Merchandise",
       "status": "ok"
     },
@@ -13548,11 +13694,11 @@
       "etag": "W/\"f536554790045bbcbfe81b400fc7fcb1\"",
       "items_seen": 10,
       "kind": "official",
-      "last_checked": "2026-11-27T15:09:07+00:00",
+      "last_checked": "2026-11-27T16:29:33+00:00",
       "last_modified": "Fri, 27 Nov 2026 15:00:00 GMT",
-      "last_success": "2026-11-27T15:09:08+00:00",
+      "last_success": "2026-11-27T16:29:33+00:00",
       "source_name": "Xbox Wire",
-      "status": "ok"
+      "status": "ok_not_modified"
     }
   },
   "trend_observations": {
