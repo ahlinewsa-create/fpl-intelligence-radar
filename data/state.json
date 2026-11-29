@@ -81,13 +81,17 @@
       "url": "https://www.nintendo.com/jp/topics/article/cc5713ab-c529-4d4f-b1c3-06b1cf46f690"
     },
     "020cb667d873f6bc7f93": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-11-27T15:09:09+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/e0787ab453cfb/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/e0787ab453cfb/1280x720.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-11-26T18:30:00+00:00",
+      "reviewed_at": "2026-11-29T14:18:04+00:00",
       "source": "nintendo_life",
       "summary": "Give us a tune. Just last week, Nintendo announced that the upcoming playable and electric ocarinas, launching in conjunction with Ocarina of Time , will initially be sold on an invite-only basis in Europe. We still don't have a firm release date for either of them over here in the EU (and no invites have been sent out just yet, as far as we can see), but the good folks over at Nintendo have sent us a lovely playable model, so we can get a close-up look at it all the same. So, we thought it would be only right to show you lovely lot what's in the box — it's always good to see it from a bunch of different angles before you decide whether to pick one up for yourself, after all. Below, we've done exactly that. Read the full article on nintendolife.com",
       "title": "Gallery: Get A Closer Look At Nintendo's Playable Ocarina Of Time",
@@ -177,6 +181,23 @@
       "summary": "",
       "title": "タブレット・スマートフォン向けアプリ「かおルイージ」、「かおピーチ」を配信開始。そのほか、「マイマリオ」の最新情報もご紹介。",
       "url": "https://www.nintendo.com/jp/topics/article/482f5918-f83f-453f-90c1-78c1cc02065c"
+    },
+    "0aff5d169d7ebb77889a": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-11-29T14:18:02+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/86d14fdf86a34/1280x720.jpg",
+      "kind": "press",
+      "news_category": "collector",
+      "news_interest": 5,
+      "published_at": "2026-11-29T07:30:00+00:00",
+      "reviewed_at": "2026-11-29T14:18:03+00:00",
+      "source": "nintendo_life",
+      "summary": "Pre-orders are now live. Team Caravan's upcoming roguelite action title, The Eminence In Shadow: Phantom Echoes , will be arriving for the Switch 2 and other platforms on 13th May 2027 . Publishers NIS, Clouded Leopard Entertainment and Aiming have shared a new trailer alongside this announcement. Since launching as a light novel in 2018, this series has been followed by manga and anime adaptations. Phantom Echoes also happens to be the first console game for the series. Read the full article on nintendolife.com",
+      "title": "The Eminence In Shadow: Phantom Echoes Brings Anime Roguelite Action To Switch 2 In 2027",
+      "url": "https://www.nintendolife.com/news/2026/11/the-eminence-in-shadow-phantom-echoes-brings-anime-roguelite-action-to-switch-2-in-2027"
     },
     "0bb567a78b92b9f2a80e": {
       "first_seen": "2026-11-26T15:21:10+00:00",
@@ -467,6 +488,23 @@
       "title": "EXODUS ‘Female Jun Reveal + Scrappy Salvager’ featurette",
       "url": "https://www.gematsu.com/2026/11/exodus-female-jun-reveal-scrappy-salvager-featurette"
     },
+    "1896775e273910c8139c": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-11-29T14:18:02+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/6c2b37b2b3c61/1280x720.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-11-29T04:45:00+00:00",
+      "reviewed_at": "2026-11-29T14:18:04+00:00",
+      "source": "nintendo_life",
+      "summary": "\"We'll consider all good opportunities\". Rayman's revival continues this December with the return of Rayman Legends (and Rayman Origins ), and it's already led to questions about what other retro titles could make a return. Nintendo Everything recently asked about the possibility of Rayman 2: The Great Escape making a comeback as a remake, and it seems it's definitely a possibility for the second entry (and third title, Hoodlum Havoc ). However, nothing is in the pipeline right now. Read the full article on nintendolife.com",
+      "title": "Rayman 2 And 3 Revivals Could Happen, But Nothing Is Planned Right Now",
+      "url": "https://www.nintendolife.com/news/2026/11/rayman-2-and-3-revivals-could-happen-but-nothing-is-planned-right-now"
+    },
     "190c6be1561d8ce1b73e": {
       "first_seen": "2026-11-26T15:21:10+00:00",
       "image_type": "feed_preview",
@@ -492,6 +530,23 @@
       "summary": "Microsoft has announced new titles coming to Game Pass in late November, including Hela: of … Source",
       "title": "Game Pass adds Hela: of Mice & Magic, The Outlast Trials, Sniper Ghost Warrior Contracts 2, and more in late November",
       "url": "https://www.gematsu.com/2026/11/game-pass-adds-hela-of-mice-magic-the-outlast-trials-sniper-ghost-warrior-contracts-2-and-more-in-late-november"
+    },
+    "1aeca1e39132d43c4b89": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-11-29T14:18:02+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/11/dc1.png",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-11-28T23:00:00+00:00",
+      "reviewed_at": "2026-11-29T14:18:04+00:00",
+      "source": "siliconera",
+      "summary": "In this era of nostalgia-mining and remakes, there is one series I never see mentioned often enough: Dark Cloud . These games captivated me since playing them as a child. (I was immediately traumatized by a purple genie eating someone alive in the opening cutscene.) But beyond simple nostalgia, the series displayed novel ideas and the fantastical charm developer Level-5 would later become known for. Thankfully, both games are available to play through the PS Store, but the series is just crying out for a remake or a new entry with expanded mechanics. Image via Sony and Level-5 The first Dark Cloud was actually Level-5’s debut game, and took the form of a dungeon-crawling RPG in a fairytale fantasy world. Other than the lovely ambience and music, there were two standout mechanics: weapon evolutions and the Georama system. Weapons in Dark Cloud could gain experience, and be given stat-boosting attachments that got absorbed when they leveled up. These boosted weapons could then evolve into a new form when certain thresholds were met, or melted down into attachments themselves to supercharge another weapon’s stats. It’s a fun, if grindy, system that rewards planning ahead and gives the number perverts something to sink their teeth into. The Georama system, on the other hand, is a lot simpler but more thematic. As you venture into the dungeons you’ll encounter orbs that contain buildings, furniture, and even people that can all brought back to the surface and used to rebuild a destroyed town (or in later areas, hidden memories and a giant robot). As you do so, the townsfolk will reward you with items and open new shops, as once-empty plains become pleasantly populated as you progress through an area. Together these systems made for a compelling game, even if other parts like the story or combat could be rather basic. Image via Sony and Level-5 Thankfully the sequel ( Dark Cloud 2 or Dark Chronicle depending on your region) would expand these mechanics as well as massively improve the feel of the gameplay. The Georama system gets expanded with more tools and the ability to step into the future to see how your towns develop. But perhaps the most interesting system, in either game, is the inventions. The technology level of the world is now firmly into magical-steampunk territory, and protagonist Max can take photos of objects all around the world to get ideas for new inventions, including new components for his customizable mech! Now every Georama item or prop in the world is also a potential ingredient for new inventions, giving you a real motivation to pore over the game’s environments. Even as other games have attempted things like combining dungeon-crawling and base-building, I don’t think I’ve seen a mechanic like this as part of an RPG. If you’re interested in more of a deep-dive into the games, Youtuber Majuular offers a pretty exhaustive one , but suffice to say I think the Dark Cloud series has interesting ideas and distinctive charm enough to be worth resurrecting even after over 20 years. Just as long as Level-5 don’t decide to use AI in development . Dark Cloud and Dark Cloud 2 are available for PS4 and PS5 via the Playstation Store.",
+      "title": "The Dark Cloud Series Deserves a Revival",
+      "url": "https://www.siliconera.com/the-dark-cloud-series-deserves-a-revival/"
     },
     "1bb25f183b53558b43a1": {
       "first_seen": "2026-11-26T15:21:10+00:00",
@@ -1078,6 +1133,23 @@
       "title": "Guide: 43 Switch 1 & 2 Games You Should Check Out In Nintendo's 'Adventure Awaits' eShop Sale (US)",
       "url": "https://www.nintendolife.com/guides/43-switch-1-and-2-games-you-should-check-out-in-nintendos-adventure-awaits-eshop-sale-us"
     },
+    "3c2ce49f777eaee38ad2": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-11-29T14:18:02+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/cd1f67d9b817a/1280x720.jpg",
+      "kind": "press",
+      "news_category": "collector",
+      "news_interest": 5,
+      "published_at": "2026-11-29T05:35:00+00:00",
+      "reviewed_at": "2026-11-29T14:18:03+00:00",
+      "source": "nintendo_life",
+      "summary": "Update: Ubisoft explains absence of \"Mario and Luigi\" costumes. : Rayman Legends Retold arrives this December and you'll be able to dress him up in all sorts of costumes. We've already got a look at the Assassin's Creed one and some other designs, and Ubisoft has now revealed another exclusive costume. If you're getting the game on the Nintendo Switch 2, you'll be able to unlock a Rayman Rabbids costume for free, the first time you visit the costume shop. The original Rayman Raving Rabbids game was released as a Wii launch title in 2006, and was followed by a sequel a year later. Read the full article on nintendolife.com",
+      "title": "Rayman Legends Retold Reveals Rabbids Outfit Exclusive To Switch 2",
+      "url": "https://www.nintendolife.com/news/2026/11/rayman-legends-retold-reveals-rabbids-outfit-exclusive-to-switch-2"
+    },
     "3c3534560f5761eb1eb8": {
       "analysis_status": "full_text",
       "candidate_count": 0,
@@ -1224,13 +1296,17 @@
       "url": "https://www.nintendolife.com/news/2026/11/zelda-switch-2-console-is-back-in-stock-soon-if-you-missed-out-us"
     },
     "44a4cad7c44d38af27fa": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-11-27T15:09:09+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/e175229a4c0ab/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/e175229a4c0ab/1280x720.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-11-26T17:30:00+00:00",
+      "reviewed_at": "2026-11-29T14:18:05+00:00",
       "source": "nintendo_life",
       "summary": "Wilds, Withered Worlds, Wind Monsters. It's time for North America's Nintendo Download Thanksgiving update and our Switch eShop round-up for November 26th . Monster Hunter Wilds may not have been the best-received game in the series, but we're intrigued to see how it plays on Switch 2. Rayman Legends Retold looks fantastic, although from what we played in our preview , did it need retelling? We'll find out soon enough. Elsewhere, The Ascent , Station to Station and Hela all look worth investigating. Read the full article on nintendolife.com",
       "title": "Here Are All The Games Coming To Switch eShop This Week (November 26)",
@@ -1263,13 +1339,17 @@
       "url": "https://www.gematsu.com/2026/11/yooka-laylee-and-the-impossible-lair-definitive-edition-announced-for-ps5-switch-2-and-pc"
     },
     "45a21d673fe84d230dec": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-11-27T15:09:09+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/637448a224e55/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/637448a224e55/1280x720.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-11-26T18:00:00+00:00",
+      "reviewed_at": "2026-11-29T14:18:04+00:00",
       "source": "nintendo_life",
       "summary": "What a vision. Accessory developer Gamesir doesn’t often make controllers with the Switch 1 and 2 in mind, instead focusing primarily on Xbox and PC. So when it announced the new Nova Vision , my Spider-Sense tingled. The latest entry in the mid-range Nova line, the Vision adds two unique features: a colour LCD screen for quick and easy customisation, and Hall Effect analogue sticks with adjustable tension without the need for extra tools. At $54.99, this is a compelling controller as it is, but Gamesir has also included a charging stand to ensure you’re always good to go. Read the full article on nintendolife.com",
       "title": "Review: Gamesir Nova Vision Controller For Switch 1 & 2 - Unique Features Elevate This Mid-Range Pad",
@@ -1462,6 +1542,23 @@
       "summary": "It's one of the platform's biggest third-party supporters. Square Enix has been one of the biggest third-party supporters of the Nintendo Switch 2, and it seems it's already paying off. In the Japanese company's latest financial report , Square Enix president Takashi Kiryu has credited year-over-year net sales (¥11.6 billion to ¥35.6 billion ) and operating income (¥8.0 billion to ¥13.0 billion ) profits partly to its sales on Switch 2. Here's what he had to say: Read the full article on nintendolife.com",
       "title": "Square Enix Says Its Efforts Supporting Switch 2 Have Contributed To Its Strong Financial Results",
       "url": "https://www.nintendolife.com/news/2026/11/square-enix-says-its-efforts-supporting-switch-2-have-contributed-to-its-strong-financial-results"
+    },
+    "4f200b984d6977d47f57": {
+      "analysis_status": "full_text",
+      "candidate_count": 2,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-11-29T14:18:02+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/7254962a586a0/1280x720.jpg",
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-11-29T13:00:00+00:00",
+      "reviewed_at": "2026-11-29T14:18:03+00:00",
+      "source": "nintendo_life",
+      "summary": "\"Great games get buried all the time\". From the minute that the Switch 2 was officially revealed, a game like Mouse Work felt like a no-brainer. This is a Mouse Mode-focused minigame adventure, where you'll have to flip the Joy-Con 2 on its side and help a bunch of little mice make some hard-earned cheddar. The game was revealed in the days immediately after the big Switch 2 showcase Direct back in April 2025, with developer Nitrome ( Bomb Chicken , Gunbrick ) highlighting its potential as the system's Snipperclips stand-in. Read the full article on nintendolife.com",
+      "title": "Feature: \"Great Games Get Buried All The Time\" - Will Mouse Work Dev's Switch 2 Gamble Pay Off?",
+      "url": "https://www.nintendolife.com/features/great-games-get-buried-all-the-time-will-mouse-work-devs-switch-2-gamble-pay-off"
     },
     "5119e3cf057043244ffb": {
       "analysis_status": "full_text",
@@ -1899,6 +1996,23 @@
       "title": "\"We're Going Bananas For Our Newest Furry Friend\" - Donkey Kong Is Coming Soon To Build-A-Bear Workshop",
       "url": "https://www.nintendolife.com/news/2026/11/were-going-bananas-for-our-newest-furry-friend-donkey-kong-is-coming-soon-to-build-a-bear-workshop"
     },
+    "6802499731b96f148c86": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-11-29T14:18:02+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/10/pxl-20260910-0006041042.jpg",
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-11-29T14:00:00+00:00",
+      "reviewed_at": "2026-11-29T14:18:03+00:00",
+      "source": "siliconera",
+      "summary": "Bandai Namco has a lot of figure lines, and the Glitter & Glamours collection is a series of prize figures that focuses entirely on female characters from different anime series. They’re often in cute or elaborate outfits! They’re designed to be extra pretty! It’s basically a collection to highlight heroines and villainesses. But because of the nature of some individuals, it can make the depiction a little challenging if they aren’t really shown as “glamorous.” This means that when a character like Himiko Toga from My Hero Academia gets a Glitter & Glamours figure, like the II one that showed up worldwide in 2026 , it can feel like the focus is on the pose and expression rather than going all out on an outfit. Basically, the My Hero Academia Glitters & Glamours II Himiko Toga figure is wearing her standard school uniform . This is the same one she uses when engaged in her League of Villains activities. Which isn’t unusual, as the previous two released in 2025 featured her in the same outfit. However, as a nod to this being a casual situation with no malicious intent, she doesn’t have any of her knives on hand and isn’t wearing the machine that allows her to suck people’s blood. It does lend an air of innocence to things and makes her seem more, well, ordinary! She looks like a happy, enthusiastic schoolgirl! Which helps the cuteness of the character come through. Photos by Siliconera But I think the standout element of this My Hero Academia prize figure is the pose Bandai Namco went with for Himiko Toga. It honestly makes her seem like she’s joyful and jubilant. Like it almost kind of embodies the whole “glitter” element of Glitters & Glamours with a “sparkling” sort of ambiance. She’s got a wise smile. Her arms are up near her face, further calling attention to her expression. At the same time, the pose is conveying a sense of motion. It’s almost like she’s happily turning around to face someone, perhaps the viewer. And due to the design, we see that sense of motion and activity in the position of her left leg, arms, skirt, and even her uniform’s bow. It’s a dynamic pose, but in a subtle way. What surprised me about this figure is how heavy it is, honestly. I didn’t expect this Glitters & Glamours one to be so heavy! It’s really large, at over eight and a half inches tall. I don’t have a scale on hand, but she’s heftier than I expected! Even so, she can sort of stand on her own power without the included stand/wedge Bandai Namco included in the box. That shocked me a bit too, considering the angle of her left foot and part of it being off the ground. Photos by Siliconera Speaking of the stand, that’s the one thing about this figure I actually hate. It’s a wedge that you can shove either her left or right foot into. It does help stabilize the item. It being a single wedge, rather than a flat base, also means she takes up less space on a shelf and could more easily placed into positions. But it is fiddly! There’s no initial explanation which foot it should be pushed onto. (I found the left is best.) Even if you shove it into place, it can get dislodged pretty easily. It also doesn’t feel as secure as a traditional base, even though it does the",
+      "title": "My Hero Academia Glitter & Glamours Himiko Toga Figure Calls Attention to Her Smile",
+      "url": "https://www.siliconera.com/my-hero-academia-glitter-glamours-himiko-toga-figure-calls-attention-to-her-smile/"
+    },
     "684563ef66596fe5fa9b": {
       "first_seen": "2026-11-26T15:21:09+00:00",
       "image_type": "feed_preview",
@@ -2334,6 +2448,23 @@
       "summary": "Publisher H2 Interactive and MOSS development subsidiary Kaminari Games have delayed shoot ’em up sequel … Source",
       "title": "Caladrius 2/Dark Element delayed to January 27, 2027",
       "url": "https://www.gematsu.com/2026/11/caladrius-2-dark-element-delayed-to-january-27-2027"
+    },
+    "7d000373f4699827f41e": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-11-29T14:18:02+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/2b67e8ae1e339/1280x720.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-11-29T10:00:00+00:00",
+      "reviewed_at": "2026-11-29T14:18:03+00:00",
+      "source": "nintendo_life",
+      "summary": "By the power of paintbrush. We are back with another edition of Box Art Brawl ! Last time it was Mario & Luigi: Superstar Saga in the spotlight, with a good old battle of East vs West. We thought that it might be a slightly one-sided one, and it certainly was! The North American and European cover took a commanding win, gobbling up 84% of the vote and leaving the simple Japanese design with the remaining 16%. Read the full article on nintendolife.com",
+      "title": "Poll: Which Kirby: Canvas Curse Box Art Is The Best?",
+      "url": "https://www.nintendolife.com/features/poll-which-kirby-canvas-curse-box-art-is-the-best"
     },
     "7db1d18ae1fb6a5e1fe1": {
       "first_seen": "2026-11-19T00:31:30+00:00",
@@ -3463,6 +3594,23 @@
       "summary": "Best Buy opened its Black Friday 2026 section and sales on its official site, and a number of game and console deals tied to the Switch, Switch 2, and PS5 are available. In addition to new items, pre-owned consoles that are refurbished are reduced. Everything is marked down until November 28, 2026. While Best Buy will offer the $499 Switch 2 Mario Kart World bundle available everywhere this year , that’s still showing as $549.99 at the moment . The PS5 DualSense promotion on controllers that seems universal is also present, with the standard ones being $54.99 instead of $74.99 and Edge variant being $169.99 instead of $199.99 . Perhaps more interesting are the three Geek Squad Refurbished console options on the official site. All of the options are listed as “good” condition ones, as “excellent” condition ones are unavailable. Here’s the list of what refurbished console options Best Buy put on sale for Black Friday 2026: Go Ad-Free With Siliconera+ View the site with no ads, be able to provide direct feedback about what we cover, and be automatically entered into our monthly PC game giveaway. Join Siliconera+ Refurbished PS5 Digital Edition – $569.99 instead of $599.99 . Refurbished Switch – $199.99 instead of $339.99 . Refurbished Switch OLED – $279.99 instead of $399.99 . As for the Best Buy Black Friday 2026 game sales, there are some specific deals and more general ones. For example, a bunch of EA Sports titles are all reduced, with across-the-board $40 savings on games like College Football 27, FC27, and Madden 27. Those seem universal, as we’ve seen similar promotions at Meijer and Target this year. Here are some of the more notable game deals on the Best Buy site at the moment. In some cases, the site only seemed to mention one version, but it is possible additional ones will also be available at that price. Ace Combat 8 (PS5) – $54.99 . Astro Bot (PS5) – $39.99 . Blood of Dawnwalker (PS5) – $49.99. Control Resonant (PS5) – $49.99 . Death Stranding 2 (PS5) – $39.99. Digimon Story: Time Stranger (Switch, Switch 2) – $39.99. DOOM + DOOM II (Switch) – $43.99 . Elden Ring Tarnished Edition (Switch 2) – $59.99 . Final Fantasy I-VI Collection Anniversary Edition (Switch) – $47.99 . Ghost of Yotei Complete Edition (PS5) – $49.99. Hello Kitty Island Adventure (Switch) – $19.99. Lego Horizon Adventures (Switch, PS5) – $9.99 . Marvel’s Wolverine (PS5) – $49.99. Mouse: PI for Hire (PS5) – $19.99 . Nioh Collection (PS5) – $19.99 . Once Upon a Katamari (Switch, PS5) – $19.99 . Pragmata (Switch 2, PS5) – $39.99. Resident Evil Requiem (Switch 2, PS5) – $39.99. Scott Pilgrim EX (Switch) – $24.99 . Stellar Blade (PS5) – $29.99 . Street Fighter 6 (PS5) – $14.99 . Tales of Berseria Remastered (PS5) – $19.99. Trails in the Sky 1st Chapter (Switch, PS5) – $29.99 . The Best Buy online Black Friday 2026 console and game sales are in effect until November 28, 2026, ahead of the actual deal day on November 27, 2026.",
       "title": "Best Buy Black Friday 2026 Game and Console Sales Start",
       "url": "https://www.siliconera.com/best-buy-black-friday-2026-game-and-console-sales-start/"
+    },
+    "bb9d24fffc6e6a6aa726": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-11-29T14:18:02+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/11/on-and-off-work-life-imbalance-4-brings-up-the-relationship-question.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-11-28T20:00:00+00:00",
+      "reviewed_at": "2026-11-29T14:18:04+00:00",
+      "source": "siliconera",
+      "summary": "On and Off: Work-Life Imbalance is not only a manga that gets into people accepting and getting to be their true selves on their own time, but has turned into a slice-of-life sort of relationship manga where we see two coworkers develop into something more. What they will become is still in question, even though there are hints as to different emotions surfacing for both Akira “Aki” Hanku and Sotaro “Kanade” Amata in the fourth volume of the series . At the same time, it’s also another heartwarming example of the acceptance we’ve seen throughout the series so far. Editor’s Note: There will be no major spoilers for volume 4 of the On and Off: Work-Life Imbalance manga below. Following a little bit of uncertainty in the first three volumes of On and Off: Work-Life Imbalance , volume four of the manga kicks off on a positive, happy way. Thanks to past events, Aki and Kanade are both fully aware of who each other are. Little Mitsu the cat is thriving in her home with Aki. The two are able to hang out together and enjoy being themselves both when they’re dressed up in the kinds of styles they love or in more casual clothing. Image via Square Enix But what’s really great here is how reintroducing Tamotsu Roku, a childhood friend Aki’s known since school who we previously first met in the second volume, enhances that sort of balanced relationship even while allowing mangaka Shinnosuke Kanazawa to bring up additional questions and developments. He stops by to see the cat in his more casual clothes, which presents a quick moment where Kanade doesn’t know who he is and vice versa. They’d only ever met when both were all decked out. What’s great here is it presents another opportunity for Kanazawa to showcase how critical acceptance is in this series. Roku is just happy to see Kanade again, and is as fine with his appreciating Lolita style elaborate outfits as Kanade is with Roku’s punk look. Everyone fully embraces the styles the other enjoys. They all get along as well as before, regardless of attire. And, moreover, we see the same degree of encouragement and appreciation from Roku as we did Aki, given this presents an opportunity for Roku to become Kanade’s friend and not just Aki’s. Especially since Kanazawa shows this is a step toward another meaningful relationship by following it up with all three hanging out and going to a store Kanade regularly visits and enjoys. Reintroducing Roku like this and bringing him in as a friend for Kanade also provides a segue of sorts for Shinnosuke Kanazawa. We’ve seen hints at possible feelings developing. Aki’s blushing. Kanade’s blushing. The two are showing an interest in each other and spending a lot of time together. By bringing in Aki’s established friend in again and using him as a means to bring up a possible question, the idea of relationships and where things could go comes up without introducing any potentially toxic or unnecessary drama regarding feelings for the two leads. Instead, we’re seeing what could be a more gradual approach toward the two characters and reader discovering what the two could end up being as time goes by. On and Off: Work-Life Imbalance remains a manga focused on positivity and",
+      "title": "On and Off: Work-Life Imbalance 4 Brings Up the Relationship Question",
+      "url": "https://www.siliconera.com/on-and-off-work-life-imbalance-4-brings-up-the-relationship-question/"
     },
     "bba9cf9dc68c1218f96b": {
       "analysis_status": "full_text",
@@ -4739,6 +4887,23 @@
       "title": "Burning Sword: Death Sun now available in Early Access",
       "url": "https://www.gematsu.com/2026/11/burning-sword-death-sun-now-available-in-early-access"
     },
+    "fc0fc926bb37ad9f5c7d": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-11-29T14:18:02+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/30dda5634c006/1280x720.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-11-28T16:00:00+00:00",
+      "reviewed_at": "2026-11-29T14:18:04+00:00",
+      "source": "nintendo_life",
+      "summary": "Credit where credit's due. Editor's note: It really should go without saying...so we're not going to say it. Common sense is your friend, as always. Like many people, I replayed the N64 Ocarina of Time before diving into the Switch 2 remake . This is a game that I have played from start to finish perhaps more than any other, but there were still things on this return visit that I had half-forgotten: my love for the Fire Temple, the unexpected emotion of the Twinrova death, the Nabooru Iron Knuckle reveal. Read the full article on nintendolife.com",
+      "title": "Opinion: Zelda: Ocarina Of Time Is Still Nintendo's Best Credits Sequence",
+      "url": "https://www.nintendolife.com/features/opinion-zelda-ocarina-of-time-is-still-nintendos-best-credits-sequence"
+    },
     "fc1d4abd9eb7ce7f1764": {
       "first_seen": "2026-11-26T15:21:10+00:00",
       "image_type": "feed_preview",
@@ -4890,6 +5055,14 @@
     }
   },
   "event_registry": {
+    "203912deefde9eeb089a": {
+      "first_seen": "2026-11-29T13:00:00+00:00",
+      "id": "203912deefde9eeb089a",
+      "source_urls": [
+        "https://www.nintendolife.com/features/great-games-get-buried-all-the-time-will-mouse-work-devs-switch-2-gamble-pay-off"
+      ],
+      "title": "Feature: \"Great Games Get Buried All The Time\" - Will Mouse Work Dev's Switch 2 Gamble Pay Off?"
+    },
     "242eabe4076a52024aa4": {
       "first_seen": "2026-11-17T22:00:00+00:00",
       "id": "242eabe4076a52024aa4",
@@ -5435,6 +5608,144 @@
       "timing_precheck": {
         "season": "easter",
         "status": "event_date_unknown"
+      }
+    },
+    "0729a2dead2275e1d9e5": {
+      "aliases": [],
+      "competition": {
+        "checked_at": "2026-11-29T14:18:07+00:00",
+        "contextual_name_candidates": 0,
+        "coverage": "multi_query_search_samples_only_no_visual_confirmation",
+        "listings": [],
+        "name_only_candidates": 0,
+        "queries": [
+          "Artist all stand",
+          "Artist all"
+        ],
+        "queries_failed": 0,
+        "queries_successful": 2,
+        "query_reports": [
+          {
+            "query": "Artist all stand",
+            "sample_size": 20,
+            "search_total": 121,
+            "status": "sampled"
+          },
+          {
+            "query": "Artist all",
+            "sample_size": 20,
+            "search_total": 2674,
+            "status": "sampled"
+          }
+        ],
+        "sample_limit": 20,
+        "sample_size": 40,
+        "schema_version": 3,
+        "search_total": null,
+        "similar_name_candidates": 0,
+        "status": "sampled",
+        "verified_exact_count": null
+      },
+      "demand_evidence": [],
+      "design_hypothesis": {
+        "demand_evidence": "not_checked",
+        "derived_from_product_id": "d3bcd486ed15d2bf67a7",
+        "id": "07aae6c5390a67ecfd94",
+        "kind": "functional_display",
+        "originality": "requires_human_review",
+        "status": "untested",
+        "title": "Original FDM-friendly display accessory"
+      },
+      "discovery_date": "2026-11-29T14:18:03+00:00",
+      "discovery_note": "Discovered during article analysis",
+      "document_first_seen": "2026-11-29T14:18:02+00:00",
+      "event_id": "203912deefde9eeb089a",
+      "evidence": [
+        {
+          "excerpt": "uld easily see being expanded into their own fuller games. Tour Guide, Pest Control, and Artist all stand out a lot too, as they echo back to some of the early games we made as Nitrome ",
+          "extraction_confidence": 0.6,
+          "extraction_method": "named_object_in_source",
+          "source_span": "and Artist all stand",
+          "type": "press_article",
+          "url": "https://www.nintendolife.com/features/great-games-get-buried-all-the-time-will-mouse-work-devs-switch-2-gamble-pay-off"
+        }
+      ],
+      "fdm_precheck": {
+        "geometry_tested": false,
+        "reason": "flat bases often FDM friendly",
+        "risk": "low_provisional",
+        "status": "preliminary_only"
+      },
+      "first_signal_date": "2026-11-29T13:00:00+00:00",
+      "id": "0729a2dead2275e1d9e5",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/7254962a586a0/1280x720.jpg",
+      "kind": "stand",
+      "language": "en",
+      "last_changed": "2026-11-29T14:18:03+00:00",
+      "name": "Artist all stand",
+      "origin": "Feature: \"Great Games Get Buried All The Time\" - Will Mouse Work Dev's Switch 2 Gamble Pay Off?",
+      "product_id": "d3bcd486ed15d2bf67a7",
+      "region": "global",
+      "rights_status": "unverified",
+      "score": {
+        "blockers": [
+          "demand_not_checked",
+          "fdm_geometry_not_tested",
+          "originality_not_reviewed"
+        ],
+        "confidence": 25,
+        "coverage": {
+          "checked": 2,
+          "dimensions": {
+            "competition": true,
+            "demand": false,
+            "event": true,
+            "fdm": false,
+            "timing": false
+          },
+          "total": 5
+        },
+        "decision": "WATCH",
+        "dimensions": {
+          "competition": {
+            "sampled": 40,
+            "status": "sampled",
+            "verified_exact_count": null
+          },
+          "concept": {
+            "status": "untested"
+          },
+          "demand": {
+            "independent_hosts": 0,
+            "levels": [],
+            "status": "not_checked"
+          },
+          "fdm": {
+            "geometry_tested": false,
+            "risk": "low_provisional",
+            "status": "preliminary_only"
+          },
+          "timing": {
+            "date_source": "not_checked",
+            "status": "unknown"
+          }
+        },
+        "lower": null,
+        "missing_factors": [
+          "gap",
+          "demand",
+          "fdm",
+          "timing"
+        ],
+        "notes": "Search samples and editorial news are not verified buying demand.",
+        "score_version": "evidence-gates-v3",
+        "upper": null
+      },
+      "source_kind": "press",
+      "timing_precheck": {
+        "date_source": "not_checked",
+        "status": "unknown"
       }
     },
     "07ab31590aa11d4a13bf": {
@@ -6220,7 +6531,7 @@
       "timing_precheck": {
         "assumed_lead_days": 14,
         "date_source": "seasonal_heuristic_not_product_release",
-        "days_remaining": 27,
+        "days_remaining": 26,
         "estimated_peak": "2026-12-25",
         "season": "winter_holiday",
         "status": "time_available"
@@ -10174,7 +10485,7 @@
       "timing_precheck": {
         "assumed_lead_days": 14,
         "date_source": "seasonal_heuristic_not_product_release",
-        "days_remaining": 27,
+        "days_remaining": 26,
         "estimated_peak": "2026-12-25",
         "season": "winter_holiday",
         "status": "time_available"
@@ -11497,6 +11808,137 @@
       },
       "status": "superseded",
       "superseded_reason": "Merged or removed by object extraction v3"
+    },
+    "ba047dd2a222f852067c": {
+      "aliases": [],
+      "competition": {
+        "checked_at": "2026-11-29T14:18:06+00:00",
+        "contextual_name_candidates": 0,
+        "coverage": "multi_query_search_samples_only_no_visual_confirmation",
+        "listings": [],
+        "name_only_candidates": 0,
+        "queries": [
+          "Snipperclips stand"
+        ],
+        "queries_failed": 0,
+        "queries_successful": 1,
+        "query_reports": [
+          {
+            "query": "Snipperclips stand",
+            "sample_size": 2,
+            "search_total": 2,
+            "status": "sampled"
+          }
+        ],
+        "sample_limit": 20,
+        "sample_size": 2,
+        "schema_version": 3,
+        "search_total": null,
+        "similar_name_candidates": 0,
+        "status": "sampled",
+        "verified_exact_count": null
+      },
+      "demand_evidence": [],
+      "design_hypothesis": {
+        "demand_evidence": "not_checked",
+        "derived_from_product_id": "649dca5a4e19e2a27e25",
+        "id": "f9043bd398abda397f66",
+        "kind": "functional_display",
+        "originality": "requires_human_review",
+        "status": "untested",
+        "title": "Original FDM-friendly display accessory"
+      },
+      "discovery_date": "2026-11-29T14:18:03+00:00",
+      "discovery_note": "Discovered during article analysis",
+      "document_first_seen": "2026-11-29T14:18:02+00:00",
+      "event_id": "203912deefde9eeb089a",
+      "evidence": [
+        {
+          "excerpt": "k in April 2025, with developer Nitrome ( Bomb Chicken , Gunbrick ) highlighting its potential as the system's Snipperclips stand-in. Read the full article on nintendolife.com. Nintendo",
+          "extraction_confidence": 0.6,
+          "extraction_method": "named_object_in_source",
+          "source_span": "potential as the system's Snipperclips stand",
+          "type": "press_article",
+          "url": "https://www.nintendolife.com/features/great-games-get-buried-all-the-time-will-mouse-work-devs-switch-2-gamble-pay-off"
+        }
+      ],
+      "fdm_precheck": {
+        "geometry_tested": false,
+        "reason": "flat bases often FDM friendly",
+        "risk": "low_provisional",
+        "status": "preliminary_only"
+      },
+      "first_signal_date": "2026-11-29T13:00:00+00:00",
+      "id": "ba047dd2a222f852067c",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/7254962a586a0/1280x720.jpg",
+      "kind": "stand",
+      "language": "en",
+      "last_changed": "2026-11-29T14:18:03+00:00",
+      "name": "Snipperclips stand",
+      "origin": "Feature: \"Great Games Get Buried All The Time\" - Will Mouse Work Dev's Switch 2 Gamble Pay Off?",
+      "product_id": "649dca5a4e19e2a27e25",
+      "region": "global",
+      "rights_status": "unverified",
+      "score": {
+        "blockers": [
+          "demand_not_checked",
+          "fdm_geometry_not_tested",
+          "originality_not_reviewed"
+        ],
+        "confidence": 25,
+        "coverage": {
+          "checked": 2,
+          "dimensions": {
+            "competition": true,
+            "demand": false,
+            "event": true,
+            "fdm": false,
+            "timing": false
+          },
+          "total": 5
+        },
+        "decision": "WATCH",
+        "dimensions": {
+          "competition": {
+            "sampled": 2,
+            "status": "sampled",
+            "verified_exact_count": null
+          },
+          "concept": {
+            "status": "untested"
+          },
+          "demand": {
+            "independent_hosts": 0,
+            "levels": [],
+            "status": "not_checked"
+          },
+          "fdm": {
+            "geometry_tested": false,
+            "risk": "low_provisional",
+            "status": "preliminary_only"
+          },
+          "timing": {
+            "date_source": "not_checked",
+            "status": "unknown"
+          }
+        },
+        "lower": null,
+        "missing_factors": [
+          "gap",
+          "demand",
+          "fdm",
+          "timing"
+        ],
+        "notes": "Search samples and editorial news are not verified buying demand.",
+        "score_version": "evidence-gates-v3",
+        "upper": null
+      },
+      "source_kind": "press",
+      "timing_precheck": {
+        "date_source": "not_checked",
+        "status": "unknown"
+      }
     },
     "ba2bdcee2152f6343210": {
       "aliases": [],
@@ -14011,6 +14453,21 @@
         "c30d540f7aa0184119e7"
       ]
     },
+    "649dca5a4e19e2a27e25": {
+      "active": true,
+      "aliases": [],
+      "event_ids": [
+        "203912deefde9eeb089a"
+      ],
+      "evidence_status": "source_backed_only",
+      "first_seen": "2026-11-29T14:18:05+00:00",
+      "id": "649dca5a4e19e2a27e25",
+      "kind": "stand",
+      "name": "Snipperclips stand",
+      "opportunity_ids": [
+        "ba047dd2a222f852067c"
+      ]
+    },
     "6c912ae81ca2dd52b79c": {
       "active": true,
       "aliases": [],
@@ -14316,6 +14773,21 @@
         "bc789e6aff4520083837"
       ]
     },
+    "d3bcd486ed15d2bf67a7": {
+      "active": true,
+      "aliases": [],
+      "event_ids": [
+        "203912deefde9eeb089a"
+      ],
+      "evidence_status": "source_backed_only",
+      "first_seen": "2026-11-29T14:18:05+00:00",
+      "id": "d3bcd486ed15d2bf67a7",
+      "kind": "stand",
+      "name": "Artist all stand",
+      "opportunity_ids": [
+        "0729a2dead2275e1d9e5"
+      ]
+    },
     "d95339ededa738a4ba91": {
       "active": true,
       "aliases": [
@@ -14489,29 +14961,29 @@
   "source_health": {
     "community_placeholder": {
       "kind": "community",
-      "last_checked": "2026-11-28T15:22:52+00:00",
+      "last_checked": "2026-11-29T14:18:02+00:00",
       "source_name": "Authorized community feed (configure before enabling)",
       "status": "disabled"
     },
     "gematsu": {
       "error": null,
-      "etag": "\"f2fda3709ab86330a511ece44bc1ef84\"",
+      "etag": "\"6b0ae098-129b\"",
       "items_seen": 20,
       "kind": "press",
-      "last_checked": "2026-11-28T15:22:52+00:00",
+      "last_checked": "2026-11-29T14:18:02+00:00",
       "last_modified": "Sat, 28 Nov 2026 14:09:28 GMT",
-      "last_success": "2026-11-28T15:22:52+00:00",
+      "last_success": "2026-11-29T14:18:02+00:00",
       "source_name": "Gematsu - Japanese Gaming Announcements",
-      "status": "ok_not_modified"
+      "status": "ok"
     },
     "nintendo_jp": {
       "error": null,
       "etag": null,
       "items_seen": 25,
       "kind": "official",
-      "last_checked": "2026-11-28T15:22:51+00:00",
-      "last_modified": "Sat, 28 Nov 2026 15:15:08 GMT",
-      "last_success": "2026-11-28T15:22:51+00:00",
+      "last_checked": "2026-11-29T14:18:01+00:00",
+      "last_modified": "Sun, 29 Nov 2026 14:15:08 GMT",
+      "last_success": "2026-11-29T14:18:02+00:00",
       "source_name": "Nintendo Japan",
       "status": "ok"
     },
@@ -14520,9 +14992,9 @@
       "etag": null,
       "items_seen": 25,
       "kind": "press",
-      "last_checked": "2026-11-28T15:22:52+00:00",
+      "last_checked": "2026-11-29T14:18:02+00:00",
       "last_modified": null,
-      "last_success": "2026-11-28T15:22:52+00:00",
+      "last_success": "2026-11-29T14:18:02+00:00",
       "source_name": "Nintendo Life - Games and Merchandise",
       "status": "ok"
     },
@@ -14531,31 +15003,31 @@
       "etag": "\"d064f39bb27bb46514ab17c65726760b\"",
       "items_seen": 10,
       "kind": "official",
-      "last_checked": "2026-11-28T15:22:51+00:00",
+      "last_checked": "2026-11-29T14:18:01+00:00",
       "last_modified": "Fri, 27 Nov 2026 17:01:23 GMT",
-      "last_success": "2026-11-28T15:22:51+00:00",
+      "last_success": "2026-11-29T14:18:01+00:00",
       "source_name": "PlayStation Blog",
       "status": "ok_not_modified"
     },
     "siliconera": {
       "error": null,
-      "etag": "W/\"4edeae1e3057af2b0b0f8995c085c770\"",
+      "etag": "W/\"b904a47c50962094ab150d6d34a7fc45\"",
       "items_seen": 15,
       "kind": "press",
-      "last_checked": "2026-11-28T15:22:51+00:00",
-      "last_modified": "Sat, 28 Nov 2026 14:00:19 GMT",
-      "last_success": "2026-11-28T15:22:52+00:00",
+      "last_checked": "2026-11-29T14:18:02+00:00",
+      "last_modified": "Sun, 29 Nov 2026 14:00:18 GMT",
+      "last_success": "2026-11-29T14:18:02+00:00",
       "source_name": "Siliconera - Japanese Gaming and Merchandise",
-      "status": "ok_not_modified"
+      "status": "ok"
     },
     "xbox_wire": {
       "error": null,
       "etag": "W/\"f536554790045bbcbfe81b400fc7fcb1\"",
       "items_seen": 10,
       "kind": "official",
-      "last_checked": "2026-11-28T15:22:51+00:00",
+      "last_checked": "2026-11-29T14:18:01+00:00",
       "last_modified": "Fri, 27 Nov 2026 15:00:00 GMT",
-      "last_success": "2026-11-28T15:22:51+00:00",
+      "last_success": "2026-11-29T14:18:01+00:00",
       "source_name": "Xbox Wire",
       "status": "ok_not_modified"
     }
@@ -14591,6 +15063,12 @@
         "date": "2026-11-28",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-11-29",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "030bbb0d06cb50660daf": [
@@ -14619,6 +15097,12 @@
         "date": "2026-11-28",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-11-29",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "081782d8936d1a828422": [
@@ -14637,6 +15121,12 @@
       {
         "cults_samples": 1,
         "date": "2026-11-28",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-11-29",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -14673,6 +15163,12 @@
         "date": "2026-11-28",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-11-29",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "13389c2512b27e3d4577": [
@@ -14703,6 +15199,12 @@
       {
         "cults_samples": 1,
         "date": "2026-11-28",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-11-29",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -14745,6 +15247,12 @@
         "date": "2026-11-28",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-11-29",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "2d037ac73ce7ae0ed732": [
@@ -14763,6 +15271,12 @@
       {
         "cults_samples": 1,
         "date": "2026-11-28",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-11-29",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -14797,12 +15311,24 @@
         "date": "2026-11-28",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-11-29",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "36b1c6671d13702b52ff": [
       {
         "cults_samples": 1,
         "date": "2026-11-28",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-11-29",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -14837,6 +15363,12 @@
         "date": "2026-11-28",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-11-29",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "45ca4a2145a1a3e02e34": [
@@ -14865,6 +15397,12 @@
         "date": "2026-11-28",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-11-29",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "547f8928d9f36afbc5d2": [
@@ -14891,12 +15429,26 @@
         "date": "2026-11-28",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-11-29",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "5bd5794da33533371ac3": [
       {
         "cults_samples": 1,
         "date": "2026-11-20",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      }
+    ],
+    "649dca5a4e19e2a27e25": [
+      {
+        "cults_samples": 1,
+        "date": "2026-11-29",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -14931,6 +15483,12 @@
         "date": "2026-11-28",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-11-29",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "73778ae3cebf166c1d9e": [
@@ -14961,6 +15519,12 @@
       {
         "cults_samples": 1,
         "date": "2026-11-28",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-11-29",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -15011,6 +15575,12 @@
         "date": "2026-11-28",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-11-29",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "88245552f3194a1b648a": [
@@ -15041,6 +15611,12 @@
       {
         "cults_samples": 1,
         "date": "2026-11-28",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-11-29",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -15075,6 +15651,12 @@
         "date": "2026-11-28",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-11-29",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "8e62469958ac5c2aa430": [
@@ -15105,6 +15687,12 @@
       {
         "cults_samples": 1,
         "date": "2026-11-28",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-11-29",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -15139,6 +15727,12 @@
         "date": "2026-11-28",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-11-29",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "a79c81df106ec6399a20": [
@@ -15171,6 +15765,12 @@
         "date": "2026-11-28",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-11-29",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "ae2ed4017484b23b7d2a": [
@@ -15197,12 +15797,24 @@
         "date": "2026-11-28",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-11-29",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "aea91b928177c879f668": [
       {
         "cults_samples": 1,
         "date": "2026-11-28",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-11-29",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -15237,6 +15849,12 @@
         "date": "2026-11-28",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-11-29",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "c81e0cd15884af034701": [
@@ -15269,6 +15887,12 @@
         "date": "2026-11-28",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-11-29",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "c92f2b29d70f809962b3": [
@@ -15291,6 +15915,14 @@
       {
         "cults_samples": 1,
         "date": "2026-11-20",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      }
+    ],
+    "d3bcd486ed15d2bf67a7": [
+      {
+        "cults_samples": 1,
+        "date": "2026-11-29",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -15325,6 +15957,12 @@
         "date": "2026-11-28",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-11-29",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "dc3c3c68a3bfae71b3f6": [
@@ -15355,6 +15993,12 @@
       {
         "cults_samples": 1,
         "date": "2026-11-28",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-11-29",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -15389,6 +16033,12 @@
         "date": "2026-11-28",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-11-29",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "f3ee1cfbbcc752a16c54": [
@@ -15421,6 +16071,12 @@
         "date": "2026-11-28",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-11-29",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "f7a5dd503d1f82b28ecb": [
@@ -15451,6 +16107,12 @@
       {
         "cults_samples": 1,
         "date": "2026-11-28",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-11-29",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
