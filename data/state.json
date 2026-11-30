@@ -869,13 +869,17 @@
       "url": "https://www.nintendo.com/jp/topics/article/f5182976-316a-4bc7-9d99-8278bcc0c497"
     },
     "2694bbc2c9e36885c26f": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-11-30T16:58:11+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/73a536848030a/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/73a536848030a/1280x720.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-11-29T16:00:00+00:00",
+      "reviewed_at": "2026-11-30T18:56:31+00:00",
       "source": "nintendo_life",
       "summary": "Nintendo Life eShop Selects. With both the remake of The Best Video Game of All Time™ and a new contender for The Best Video Game of All Time™ releasing within a couple of weeks of each other, many developers and publishers have sensibly avoided releasing their new games in November. So it's not surprising that this month's selection for our eShop Selects awards is slimmer than usual. Read the full article on nintendolife.com",
       "title": "Feature: Here Are Our 3 Best Switch eShop Games From November 2026",
@@ -1495,6 +1499,23 @@
       "title": "HARK THE GHOUL launches January 21, 2027 for PS5, Xbox Series, Switch 2, Switch, and PC",
       "url": "https://www.gematsu.com/2026/11/hark-the-ghoul-launches-january-21-2027-for-ps5-xbox-series-switch-2-switch-and-pc"
     },
+    "470f417dafb0df7ccee4": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-11-30T18:56:29+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/11/rebuild-of-evangelion-movies-will-stream-on-netflix-next-month.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-11-30T18:00:00+00:00",
+      "reviewed_at": "2026-11-30T18:56:32+00:00",
+      "source": "siliconera",
+      "summary": "Netflix will soon be the home to stream the Rebuild of Evangelion movies as they’re moving from Amazon to join the original anime on the other service. The company announced all four will show up on December 18, 2026. It’s unknown how long it might offer the titles to people. However, we do know this deal is a worldwide one and does apply to places like Japan as well. The four films consist of Evangelion 1.11 You Are (Not) Alone, 2.22 You Can (Not) Advance, 3.33 You Can (Not) Redo , and 3.0+1.01 Thrice Upon a Time had been exclusive to Prime Video since August 2021. While you could buy downloads from Amazon too and physical DVD and Blu-ray copies, you needed an Amazon Prime subscription to stream all of them. Getting too deep into what the Rebuild of Evangelion movies cover would involve some spoilers, but it’s best to suggest that they begin by offering a new approach to the story seen in the series while adding some original elements like the heroine Mari Illustrious Makinami. So Evangelion 1.11 You Are (Not) Alone will be very familiar if you watched the original anime adaptation. It’s with Evangelion 2.22 You Can (Not) Advance that you start to get what Hideaki Anno and Studio Khara are doing with this. Netflix will allow subscribers to stream the Rebuild of Evangelion movies 1.11 You Are (Not) Alone, 2.22 You Can (Not) Advance, 3.33 You Can (Not) Redo , and 3.0+1.01 Thrice Upon a Time starting on December 18, 2026. The original anime and The End of Evangelion film are already on the service. Physical copies are available worldwide. The manga adaptation of the series did also appear worldwide and was handled by Viz Media. We may earn a commission if you purchase from certain links. Learn more here .",
+      "title": "Rebuild of Evangelion Movies Will Stream on Netflix Next Month",
+      "url": "https://www.siliconera.com/rebuild-of-evangelion-movies-will-stream-on-netflix-next-month/"
+    },
     "4907411d86d0c03711d1": {
       "analysis_status": "full_text",
       "candidate_count": 0,
@@ -1807,13 +1828,17 @@
       "url": "https://www.gematsu.com/2026/11/dragon-quest-monsters-the-withered-world-final-trailer"
     },
     "59c5c43d8198ea304d6c": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-11-30T16:58:11+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/bfcae4bd492a5/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/bfcae4bd492a5/1280x720.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-11-30T16:30:00+00:00",
+      "reviewed_at": "2026-11-30T18:56:32+00:00",
       "source": "nintendo_life",
       "summary": "Looks like Legacy Hardware's back on the menu, boys. Earlier this year, the team behind rhythm roguelike Ratatan announced that it was scrapping its announced Switch 1 release to focus on more powerful hardware. Well, after a solid start on the sales front, publisher Game Source Entertainment has announced that a Switch 1 version is back on the cards. \"Development is actively underway for the previously announced GOG and Nintendo Switch versions ahead of their upcoming releases,\" the publisher states in a new blog post. \"Further details regarding the future development roadmap will be shared via our official channels as plans are finalized\". Read the full article on nintendolife.com",
       "title": "Rhythm Roguelike Ratatan's Previously-Cancelled Switch 1 Release Is Back On The Cards",
@@ -1848,6 +1873,23 @@
       "summary": "Firaxis Games, the 2K-owned studio behind the Civilization and XCOM series, has laid off around … Source",
       "title": "Firaxis Games lays off a third of staff",
       "url": "https://www.gematsu.com/2026/11/firaxis-games-lays-off-a-third-of-staff"
+    },
+    "5b3b476ce3071488d6c3": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-11-30T18:56:29+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/11/thegameawardslogo.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-11-30T17:00:45+00:00",
+      "reviewed_at": "2026-11-30T18:56:32+00:00",
+      "source": "siliconera",
+      "summary": "Look, it’s easy to take aim at The Game Awards. Putting together a successful awards show for a field of entertainment this big is not a simple affair and no matter how well you do it, there are going to be some criticisms. However, that doesn’t mean that there’s no merit in making those critiques. If nothing else, producer Geoff Keighley and his team appear to be receptive of feedback even if it isn’t always something they can act on. The situation is always in flux and you never know when circumstances might allow for things to change. With that in mind, let’s revisit one of the more frequently-cited issues with The Game Awards. For a show that by its title is supposed to be about awards, The Game Awards usually shows relatively little of games being awarded. Sometimes they’re pushed off-show where only people who go looking for them will find them. At other times, the winners are quickly announced with about as much ceremony as I reserve for ordering delivery pizza. Even when the awards are properly given out on-air and the recipients are given their moment in the sun, they’re given practically no time to say anything. It feels like the awards are an afterthought outside of the few biggest ones, and that’s rather odd on its face. That’s because, despite the name, The Game Awards is equally if not more about running trailers and making announcements. Geoff Keighley has spoken before about the difficulty of balancing these two sides of the program. There’s apparently a lot of audience interest in that stuff, and it also generates income to offset the costs of putting on the show. This is, after all, an independent production and bills have to be paid. Presumably everyone involved would also like to make a tidy profit off the show as well. More people watching means The Game Awards can make more money from selling ad spots, and all of that ensures that the awards can keep being given out year after year. A small sacrifice for the greater good, yes? The big news for the show in 2026 is that for the first time, The Game Awards will be airing live on Disney+ . Disney’s streaming service sported a whopping 135 million subscribers in 2025, and that number is probably even higher now. It’s a huge audience that may not have been exposed to The Game Awards before, and I would assume Disney is paying something for the rights to host the show. With all of the extra eyeballs and income, it would be great if the show’s balance could tilt a little more in the direction of the awards. Surely if balancing costs is a major factor, this should help a lot. While showing the people who made the games receiving their proper recognition might not generate the same ratings or earnings as rolling a trailer for an upcoming game or doing a skit with Harrison Ford and Kermit the Frog, it should still be done. I can sympathize with having to balance the books, but if you’re on Disney+ you’re probably not on your last dime. Let’s do what an awards show should and give the hardworking people in our industry their proper due. Now more than ever, they deserve it.",
+      "title": "Now That The Game Awards Are on Disney+, Can We Please See More of the Awards?",
+      "url": "https://www.siliconera.com/now-that-the-game-awards-are-on-disney-can-we-please-see-more-of-the-awards/"
     },
     "5b755b9999207f4a6b2e": {
       "analysis_status": "full_text",
@@ -2417,6 +2459,23 @@
       "title": "Round Up: Spare A Thought For These Games Launching On 'GTA 6 Day'",
       "url": "https://www.nintendolife.com/news/2026/11/round-up-spare-a-thought-for-these-games-launching-on-gta-6-day"
     },
+    "709e6e9e67802bdf3283": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-11-30T18:56:30+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/898e53bece0e6/1280x720.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-11-30T18:45:00+00:00",
+      "reviewed_at": "2026-11-30T18:56:32+00:00",
+      "source": "nintendo_life",
+      "summary": "Yep, another one. Now, we know what you're thinking. Hold on, didn't Nintendo just have a sale on the European eShop? Yes, that is correct. But that was the Black Friday savings, and now it's time for Cyber Monday. Ever one to dish out discounts like they're nothing, Nintendo has started another sale in Europe. The ' Cyber Deals ' collection is now live and will be sticking around until 6th December , so you've only got a week to make the most of it. Read the full article on nintendolife.com",
+      "title": "Guide: Here Are The Best 24 Games To Check Out In Nintendo's 'Cyber Deals' eShop Sale (Europe)",
+      "url": "https://www.nintendolife.com/guides/here-are-the-best-24-games-to-check-out-in-nintendos-cyber-deals-eshop-sale-europe"
+    },
     "70a810a7bfee26fa6efa": {
       "analysis_status": "full_text",
       "candidate_count": 0,
@@ -2448,13 +2507,17 @@
       "url": "https://www.gematsu.com/2026/11/hounded-adds-ps5-version"
     },
     "71dde800fdbb156811a4": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-11-30T16:58:11+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/11/Attack-Titan-3-Demo_11-30-26.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-11-30T16:35:26+00:00",
+      "reviewed_at": "2026-11-30T18:56:32+00:00",
       "source": "gematsu",
       "summary": "A demo for publisher Koei Tecmo and developer Omega Force’s Attack on Titan 3 will … Source",
       "title": "Attack on Titan 3 demo launches December 1",
@@ -2935,6 +2998,23 @@
       "title": "Nintendo Promises To Fix The Long Load Times On Pikmin 4 - Switch 2 Edition",
       "url": "https://www.nintendolife.com/news/2026/11/nintendo-promises-to-fix-the-long-load-times-on-pikmin-4-switch-2-edition"
     },
+    "9131a9fbf953e9846270": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-11-30T18:56:30+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/810a52d839e1b/1280x720.jpg",
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-11-30T17:15:00+00:00",
+      "reviewed_at": "2026-11-30T18:56:31+00:00",
+      "source": "nintendo_life",
+      "summary": "Monster Hunter! Rayman! Xenoblade! More! Just because it's the last month of the year, it doesn't mean that the deluge of winter releases shows any sign of slowing down! Yes, December is yet another bumper month, packed with interesting releases, big and small, to keep us entertained over the holidays. Read the full article on nintendolife.com",
+      "title": "Video: 12 Exciting New Games Coming To Switch 1 & 2 In December 2026",
+      "url": "https://www.nintendolife.com/news/2026/11/video-12-exciting-new-games-coming-to-switch-1-and-2-in-december-2026"
+    },
     "915fe36586c4a2a57b02": {
       "analysis_status": "full_text",
       "candidate_count": 0,
@@ -3190,6 +3270,23 @@
       "summary": "Nintendo released a free Mario Kart World patch that added more tracks to existing courses and two more Knockout Tour routes in the update. All of this comes alongside the Black Friday 2026 price drop for the Switch 2 bundle that includes the game, system, and three months of Nintendo Switch Online for $499 at places like Amazon . However, if you already played the game, those new races might still look very familiar. First, here’s the list of the new tracks based on existing Mario Kart World courses that I saw when I loaded up the game to see how the patch changed and updated the game. Airship Fortress 2 Desert Hills 2 DK Pass 2 Koopa Troopa Beach 2 Mario Bros Circuit 2 Salty Salty Speedway 2 Shy Guy Bazaar 2 Wario Stadium 2 I didn’t get to test all of them, but Shy Guy Bazaar feels very different, while Wario Stadium 2 basically let me drive through the course backwards. The two Knockout Tour options are Feather Rally and Lucky Cat Rally. Feather Rally starts at Mario Bros. Circuit. That then goes through Wario Stadium, Toad’s Factory, Mario Circuit, and Acorn Heights. Things end at Boo Cinema. With Lucky Cat Rally, our race begins at Great? Block Ruins. People then drive through Salty Salty Speedway, Cheep Cheep Falls, Dandelion Depths, and Starview Peak before ending the race at Sky-High Sundae. Here’s the full trailer for the 1.9.0 Mario Kart World patch that offers the course and Knockout Tour update. Mario Kart World is available on the Switch 2 and the new course and Knockout Tour update is available in patch 1.9.0. We may earn a commission if you purchase from certain links. Learn more here .",
       "title": "8 Existing Mario Kart World Courses Get New Tracks, Knockout Tour Routes",
       "url": "https://www.siliconera.com/8-existing-mario-kart-world-courses-get-new-tracks-knockout-tour-routes/"
+    },
+    "99245701c43c96bace7a": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-11-30T18:56:29+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/Hela_OMM_TitledHeroArt_1920x1080-7f12182717db44751a00.jpg",
+      "kind": "official",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-11-30T17:00:00+00:00",
+      "reviewed_at": "2026-11-30T18:56:31+00:00",
+      "source": "xbox_wire",
+      "summary": "Hela: of Mice & Magic begins with a land falling out of harmony. For centuries, a kind-hearted witch has cared for its forests and creatures, but she is growing ill and can no longer set everything right on her own. Unable to make the journey herself, she turns to the smallest of helpers: her mouse familiars. Playing as one of those tiny mice, you will follow letters that still find their way to the witch’s cottage and meet the people and creatures who live across the land. Some need a helping paw. Others, including the mysterious Ritual Keeper, can teach you about the land’s past and the ancient magic that has helped keep it in harmony. When you return home, your discoveries may stir memories from the witch’s many years caring for this place. These stories give the journey its purpose. Around them, we wanted to create room for curiosity, experimentation, and play. One of our favorite parts of development has been watching a useful tool become a toy, a quiet route become a challenge between friends, and a simple journey take an unexpected turn. With the game launching December 1 for XBOX Series X|S and available with XBOX Game Pass on day one, we wanted to take a closer look at how we designed the world to make those moments possible. A World Designed for Experimentation Hela gives you several ways to move through and interact with its world, each with a clear purpose. Your magical Froggy backpack helps you glide, swing, collect objects, and interact with your surroundings. Shades can repeat your actions and lend an extra helping paw. Magical Remedies introduce special properties that change how you approach obstacles, puzzles, and traversal. Their uses extend beyond any single challenge. The same rope that carries you across a gap can connect several mice, while a Remedy used to solve a puzzle may also move an object or propel a raft across the water. As these systems overlap, players can combine them, test their ideas, and find solutions that feel natural to them. Movement Becomes Play Gliding offers a peaceful way to travel through Hela’s Northern Sweden-inspired landscapes and take in the view. Hold on to a friend or one of your Shades, and that same movement becomes cooperative. Mice can glide together, form chains through the air, or even attempt to cross a tightrope stretched between two airborne friends. Swinging works in much the same way. Froggy’s rope can carry one mouse across a gap, while adding more players opens up new ways to use the same ability. Both experiences grow from movement systems available throughout the adventure. Physics as a Creative Tool Consistent physics give players a clear sense of how objects will behave. Once you understand those rules, you can form an idea, try it, and adjust when things do not go quite as planned. Bubbles can create a path through the air or become part of a moving obstacle course. A skateboard can carry a mouse downhill or be launched into the air. A raft may offer a quiet journey along the water, but with a Blower Remedy and another player, it can become part of a race. These objects all have practical uses without being tied to a single answer. That flexibility creates space for playe",
+      "title": "How Hela: of Mice & Magic Turns Its Open World into a Playground",
+      "url": "https://news.xbox.com/en-us/2026/11/30/hela-of-mice-and-magic-open-world-playground/"
     },
     "996997b1b7563fd0d32c": {
       "analysis_status": "full_text",
@@ -4092,6 +4189,23 @@
       "title": "2026冬『Nintendo Switch Sports Resort』・『トモダチコレクション わくわく生活／リズム天国 ミラクルスターズ』のCMを公開しました。",
       "url": "https://www.nintendo.com/jp/hardware/2026-winter/index.html"
     },
+    "c40d746258277c4e52fa": {
+      "analysis_status": "full_text",
+      "candidate_count": 1,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-11-30T18:56:29+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/GoW-Season02-Keyart-4K-11.10.2026-b5fd74950e1bb18e5446.jpg",
+      "kind": "official",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-11-30T17:30:00+00:00",
+      "reviewed_at": "2026-11-30T18:56:30+00:00",
+      "source": "xbox_wire",
+      "summary": "Twenty years ago, Gears of War introduced players to Marcus Fenix and Dominic Santiago on XBOX 360. What nobody could have predicted then was how many friendships would form in multiplayer, or how often “one more match” would quickly turn into a standing night with the same group of friends. Season 2: Legacy, which launches tomorrow in Gears of War: E-Day , is built for those squads. It is part celebration, part homecoming: a season that revisits the characters, maps and modes that defined the series, while giving longtime players and newcomers alike new reasons to drop in together. It also sets the template for what’s ahead. Every season of Gears of War: E-Day will follow a similar structure: at least four new characters, new character and weapon skins, new Versus maps, new Horde Siege content, and in-season events and limited-time modes. Old Friends and Enemies Legacy brings Delta Squad’s loudest and proudest members back to the front line. Augustus “Cole Train” Cole and Damon Baird return in their “Enlisted” and “Conscripted” looks, which depict the pair on their very first days in the COG Army after the events of Emergence Day. On the other side of the war, the Locust are represented by their most formidable pairing: Queen Myrrah and General RAAM. Players who have logged in since the 20th Anniversary Event on Nov. 7 may already have RAAM waiting in their collection as a free gift. Two Decades of Details Legacy is as much about the series’ history as its future, and much of that history shows up in its earnable items. Solemn Memories Dom draws directly from the photograph of Dom and Maria in Gears of War 2 , right down to the suit he wears in it. Origins Fenix comes straight from the pages of the Destroyed Beauty artbook, paying homage to one of the earliest defining pieces of Marcus Fenix concept art from Epic Games, created by Jeremiah O’Flaherty, Chris Perna and James Hawkins. The weapon skin sets take a similar approach. Some return exactly as fans remember them, including the Golden set from Gears of War 2 and Emissive Black Steel from Gears of War 4 . Others take a more playful route: Reaper’s Judgment nods to the Epic Reaper developer and community skin from Gears of War: Judgment . Reminiscence recreates the iconic opening menu of the game that started it all. Blades looks back at the XBOX 360 dashboard interface that defined the look and feel of an entire console generation. Twenty new poses will roll out over the course of the season, each tied to a memorable moment. Can’t Stop the Train recreates Cole’s victory dance from his Gears of War 3 flashback, while Destroyed Beauty has players turning over the shattered statue head from the opening of the iconic “Mad World” trailer. Music gets the same treatment. New Main Menu music kits pull from across the Gears back catalogue, including a few deep cuts such as the music from RAAM’s crossover appearance in Killer Instinct. And yes, the Cole Train Rap, arguably the best credits music in gaming history, is here too. Earning it ties into one of the season’s new systems. Executioner Medals are a new medal series designed to give players another way to show off their favorite characters, p",
+      "title": "Season 2: Legacy Brings 20 Years of Gears to Gears of War: E-Day",
+      "url": "https://news.xbox.com/en-us/2026/11/30/season-2-legacy-gears-of-war-e-day-xbox/"
+    },
     "c4224c69cfee6a1abc5e": {
       "analysis_status": "full_text",
       "candidate_count": 0,
@@ -4123,13 +4237,17 @@
       "url": "https://www.nintendolife.com/news/2026/11/toby-fox-shares-deltarune-chapter-6-and-7-development-update"
     },
     "c4e88ca898bd643f8405": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-11-30T16:58:11+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/11/Devolver-Direct-Ann_11-30-26.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-11-30T16:11:15+00:00",
+      "reviewed_at": "2026-11-30T18:56:33+00:00",
       "source": "gematsu",
       "summary": "Devolver Digital will host Devolver Direct: Volvy’s Game Factory on December 3 at 2:00 p.m. Source",
       "title": "Devolver Direct: Volvy’s Game Factory set for December 3",
@@ -4925,6 +5043,23 @@
       "title": "The Game Awards 2026 Nominees – Play Gears of War: E-Day, Grand Theft Auto VI, Resident Evil Requiem, and More on XBOX",
       "url": "https://news.xbox.com/en-us/2026/11/17/the-game-awards-2026-nominees-on-xbox/"
     },
+    "ead38342a7e7cc152097": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-11-30T18:56:30+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/06de9c6c539aa/1280x720.jpg",
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-11-30T18:00:00+00:00",
+      "reviewed_at": "2026-11-30T18:56:30+00:00",
+      "source": "nintendo_life",
+      "summary": "Huff and Puff. Bill Willingham's Fables ran from 2002 to 2024 and is one of the most beloved comics to come out of DC's legendary Vertigo label. The premise is simple: every make-believe character or creature is real and lives in our world. Exiled from their respective \"homelands\" by a mysterious adversary, the likes of Snow White, Pinocchio, and Prince Charming carve out an existence in Fabletown, a community they have built in New York. These folkloric archetypes have had hundreds of years to adjust to the mundane life of humans, and as such, they're a bit different from their storybook origins. There's a harder edge to these characters, and nowhere is that more apparent than in the gruff demeanour of Fabletown's sheriff, Bigby Wolf. Read the full article on nintendolife.com",
+      "title": "Review: The Wolf Among Us Remastered (Switch) - One Of Telltale's Best Gets A Visual Upgrade, But Not Much Else",
+      "url": "https://www.nintendolife.com/reviews/nintendo-switch/the-wolf-among-us-remastered"
+    },
     "eb10d4b35b259a0f19a7": {
       "analysis_status": "full_text",
       "candidate_count": 0,
@@ -5232,13 +5367,17 @@
       "url": "https://www.nintendolife.com/news/2026/11/gta-6-on-switch-2-digital-foundry-weighs-in-on-the-possibility"
     },
     "f995cbc581ab450da492": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-11-30T16:58:11+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/11/Reina-DLC-Fatal-Fury_11-29-26.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-11-29T15:48:37+00:00",
+      "reviewed_at": "2026-11-30T18:56:31+00:00",
       "source": "gematsu",
       "summary": "Fatal Fury: City of the Wolves Season 3 downloadable content character Reina from the Tekken … Source",
       "title": "Fatal Fury: City of the Wolves DLC character Reina launches December 17; Season 4 announced",
@@ -5463,6 +5602,14 @@
     }
   },
   "event_registry": {
+    "0551cdbef5b13f1e5722": {
+      "first_seen": "2026-11-30T17:30:00+00:00",
+      "id": "0551cdbef5b13f1e5722",
+      "source_urls": [
+        "https://news.xbox.com/en-us/2026/11/30/season-2-legacy-gears-of-war-e-day-xbox/"
+      ],
+      "title": "Season 2: Legacy Brings 20 Years of Gears to Gears of War: E-Day"
+    },
     "203912deefde9eeb089a": {
       "first_seen": "2026-11-29T13:00:00+00:00",
       "id": "203912deefde9eeb089a",
@@ -11501,6 +11648,137 @@
       "status": "superseded",
       "superseded_reason": "Merged or removed by object extraction v3"
     },
+    "95dc31d0f18c92d8d169": {
+      "aliases": [],
+      "competition": {
+        "checked_at": "2026-11-30T18:56:34+00:00",
+        "contextual_name_candidates": 0,
+        "coverage": "multi_query_search_samples_only_no_visual_confirmation",
+        "listings": [],
+        "name_only_candidates": 0,
+        "queries": [
+          "Horde banner and emblem"
+        ],
+        "queries_failed": 0,
+        "queries_successful": 1,
+        "query_reports": [
+          {
+            "query": "Horde banner and emblem",
+            "sample_size": 2,
+            "search_total": 2,
+            "status": "sampled"
+          }
+        ],
+        "sample_limit": 20,
+        "sample_size": 2,
+        "schema_version": 3,
+        "search_total": null,
+        "similar_name_candidates": 0,
+        "status": "sampled",
+        "verified_exact_count": null
+      },
+      "demand_evidence": [],
+      "design_hypothesis": {
+        "demand_evidence": "not_checked",
+        "derived_from_product_id": "0e88317690eafa33762c",
+        "id": "231cf6a5a5dfd7f682a7",
+        "kind": "original_printable_object",
+        "originality": "requires_human_review",
+        "status": "untested",
+        "title": "Original FDM-printable object"
+      },
+      "discovery_date": "2026-11-30T18:56:30+00:00",
+      "discovery_note": "Discovered during article analysis",
+      "document_first_seen": "2026-11-30T18:56:29+00:00",
+      "event_id": "0551cdbef5b13f1e5722",
+      "evidence": [
+        {
+          "excerpt": "as Poor Gear.” The pack also includes the Rare Team Metal weapon skin set, the Ruler of the Horde banner and emblem, and a Thrashball Helmet icon. It is included with the Premium Editio",
+          "extraction_confidence": 0.6,
+          "extraction_method": "named_object_in_source",
+          "source_span": "of the Horde banner and emblem",
+          "type": "official_article",
+          "url": "https://news.xbox.com/en-us/2026/11/30/season-2-legacy-gears-of-war-e-day-xbox/"
+        }
+      ],
+      "fdm_precheck": {
+        "geometry_tested": false,
+        "reason": "geometry unknown",
+        "risk": "unknown",
+        "status": "preliminary_only"
+      },
+      "first_signal_date": "2026-11-30T17:30:00+00:00",
+      "id": "95dc31d0f18c92d8d169",
+      "image_type": "official_article_preview",
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/GoW-Season02-Keyart-4K-11.10.2026-b5fd74950e1bb18e5446.jpg",
+      "kind": "emblem",
+      "language": "en",
+      "last_changed": "2026-11-30T18:56:30+00:00",
+      "name": "Horde banner and emblem",
+      "origin": "Season 2: Legacy Brings 20 Years of Gears to Gears of War: E-Day",
+      "product_id": "0e88317690eafa33762c",
+      "region": "global",
+      "rights_status": "unverified",
+      "score": {
+        "blockers": [
+          "demand_not_checked",
+          "fdm_geometry_not_tested",
+          "originality_not_reviewed"
+        ],
+        "confidence": 25,
+        "coverage": {
+          "checked": 2,
+          "dimensions": {
+            "competition": true,
+            "demand": false,
+            "event": true,
+            "fdm": false,
+            "timing": false
+          },
+          "total": 5
+        },
+        "decision": "WATCH",
+        "dimensions": {
+          "competition": {
+            "sampled": 2,
+            "status": "sampled",
+            "verified_exact_count": null
+          },
+          "concept": {
+            "status": "untested"
+          },
+          "demand": {
+            "independent_hosts": 0,
+            "levels": [],
+            "status": "not_checked"
+          },
+          "fdm": {
+            "geometry_tested": false,
+            "risk": "unknown",
+            "status": "preliminary_only"
+          },
+          "timing": {
+            "date_source": "not_checked",
+            "status": "unknown"
+          }
+        },
+        "lower": null,
+        "missing_factors": [
+          "gap",
+          "demand",
+          "fdm",
+          "timing"
+        ],
+        "notes": "Search samples and editorial news are not verified buying demand.",
+        "score_version": "evidence-gates-v3",
+        "upper": null
+      },
+      "source_kind": "official",
+      "timing_precheck": {
+        "date_source": "not_checked",
+        "status": "unknown"
+      }
+    },
     "9639b1824f68b0761d26": {
       "aliases": [],
       "competition": {
@@ -14681,6 +14959,21 @@
         "76ec474ad75778729db2"
       ]
     },
+    "0e88317690eafa33762c": {
+      "active": true,
+      "aliases": [],
+      "event_ids": [
+        "0551cdbef5b13f1e5722"
+      ],
+      "evidence_status": "source_backed_only",
+      "first_seen": "2026-11-30T18:56:33+00:00",
+      "id": "0e88317690eafa33762c",
+      "kind": "emblem",
+      "name": "Horde banner and emblem",
+      "opportunity_ids": [
+        "95dc31d0f18c92d8d169"
+      ]
+    },
     "0f0baaeba0f5f9e46dcf": {
       "active": true,
       "aliases": [],
@@ -15330,6 +15623,13 @@
       "sha256": "f19613dcebe2980bff4c17407616869078dd66af7000fd4913f444a363a8872a",
       "status": "saved"
     },
+    "2026-11-30": {
+      "created_at": "2026-11-30T18:56:35+00:00",
+      "mode": "scheduled",
+      "path": "reports/2026-11-30.html",
+      "sha256": "e8bb86a7747c407f1f39f611fc336c62b35851402a788058a8bc85dc7aeea1d4",
+      "status": "saved"
+    },
     "manual:2026-11-19:44428789206:1": {
       "created_at": "2026-11-19T00:25:07+00:00",
       "mode": "manual",
@@ -15384,7 +15684,7 @@
   "source_health": {
     "community_placeholder": {
       "kind": "community",
-      "last_checked": "2026-11-30T16:58:11+00:00",
+      "last_checked": "2026-11-30T18:56:30+00:00",
       "source_name": "Authorized community feed (configure before enabling)",
       "status": "disabled"
     },
@@ -15393,20 +15693,20 @@
       "etag": "W/\"31b266b6a4e59745395c549d5b4546fb\"",
       "items_seen": 20,
       "kind": "press",
-      "last_checked": "2026-11-30T16:58:11+00:00",
+      "last_checked": "2026-11-30T18:56:29+00:00",
       "last_modified": "Mon, 30 Nov 2026 16:35:26 GMT",
-      "last_success": "2026-11-30T16:58:11+00:00",
+      "last_success": "2026-11-30T18:56:30+00:00",
       "source_name": "Gematsu - Japanese Gaming Announcements",
-      "status": "ok"
+      "status": "ok_not_modified"
     },
     "nintendo_jp": {
       "error": null,
       "etag": null,
       "items_seen": 25,
       "kind": "official",
-      "last_checked": "2026-11-30T16:58:09+00:00",
-      "last_modified": "Mon, 30 Nov 2026 16:45:09 GMT",
-      "last_success": "2026-11-30T16:58:09+00:00",
+      "last_checked": "2026-11-30T18:56:29+00:00",
+      "last_modified": "Mon, 30 Nov 2026 18:45:08 GMT",
+      "last_success": "2026-11-30T18:56:29+00:00",
       "source_name": "Nintendo Japan",
       "status": "ok"
     },
@@ -15415,9 +15715,9 @@
       "etag": null,
       "items_seen": 25,
       "kind": "press",
-      "last_checked": "2026-11-30T16:58:11+00:00",
+      "last_checked": "2026-11-30T18:56:30+00:00",
       "last_modified": null,
-      "last_success": "2026-11-30T16:58:11+00:00",
+      "last_success": "2026-11-30T18:56:30+00:00",
       "source_name": "Nintendo Life - Games and Merchandise",
       "status": "ok"
     },
@@ -15426,33 +15726,33 @@
       "etag": "\"dd2986a4fb76fc0c063fc1e8c170e2f2\"",
       "items_seen": 10,
       "kind": "official",
-      "last_checked": "2026-11-30T16:58:08+00:00",
+      "last_checked": "2026-11-30T18:56:28+00:00",
       "last_modified": "Mon, 30 Nov 2026 15:01:06 GMT",
-      "last_success": "2026-11-30T16:58:08+00:00",
+      "last_success": "2026-11-30T18:56:28+00:00",
       "source_name": "PlayStation Blog",
-      "status": "ok"
+      "status": "ok_not_modified"
     },
     "siliconera": {
       "error": null,
-      "etag": "W/\"f848c91f8a44861f96e62e33c372429d\"",
+      "etag": "W/\"8b7d40ee84330baddda1c1bff2ad477b\"",
       "items_seen": 15,
       "kind": "press",
-      "last_checked": "2026-11-30T16:58:09+00:00",
-      "last_modified": "Mon, 30 Nov 2026 16:00:14 GMT",
-      "last_success": "2026-11-30T16:58:11+00:00",
+      "last_checked": "2026-11-30T18:56:29+00:00",
+      "last_modified": "Mon, 30 Nov 2026 18:00:37 GMT",
+      "last_success": "2026-11-30T18:56:29+00:00",
       "source_name": "Siliconera - Japanese Gaming and Merchandise",
       "status": "ok"
     },
     "xbox_wire": {
       "error": null,
-      "etag": "W/\"f536554790045bbcbfe81b400fc7fcb1\"",
+      "etag": "W/\"e9add915fb3d30352a20b9d645032c8f\"",
       "items_seen": 10,
       "kind": "official",
-      "last_checked": "2026-11-30T16:58:08+00:00",
-      "last_modified": "Fri, 27 Nov 2026 15:00:00 GMT",
-      "last_success": "2026-11-30T16:58:09+00:00",
+      "last_checked": "2026-11-30T18:56:28+00:00",
+      "last_modified": "Mon, 30 Nov 2026 17:30:00 GMT",
+      "last_success": "2026-11-30T18:56:29+00:00",
       "source_name": "Xbox Wire",
-      "status": "ok_not_modified"
+      "status": "ok"
     }
   },
   "trend_observations": {
@@ -15576,6 +15876,14 @@
       {
         "cults_samples": 1,
         "date": "2026-11-20",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      }
+    ],
+    "0e88317690eafa33762c": [
+      {
+        "cults_samples": 1,
+        "date": "2026-11-30",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
