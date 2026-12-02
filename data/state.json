@@ -222,13 +222,17 @@
       "url": "https://www.nintendolife.com/news/2026/12/something-big-is-on-the-horizon-epic-teases-fortnite-infinite"
     },
     "0a0c8839d0e1652b7416": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-01T23:55:27+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/ad800d1c296f6/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/ad800d1c296f6/1280x720.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-01T14:50:00+00:00",
+      "reviewed_at": "2026-12-02T01:58:49+00:00",
       "source": "nintendo_life",
       "summary": "Yet it's still more expensive than digital. Kirby and the World Beyond has received a release date in its latest trailer, with the upcoming title launching on 4th March 2027 . Now, according to the game's official website in Japan and a Nintendo Store listings in Canada and the US, the boxed copy will seemingly be a Game-Key Card release. Read the full article on nintendolife.com",
       "title": "Kirby And The World Beyond Will Be A Game-Key Card On Switch 2",
@@ -408,6 +412,23 @@
       "summary": "Level-5 shared some updates on Professor Layton and the New World of Steam gameplay elements and confirmed one feature will be Daily Puzzles each day for about a year. This means we should see new challenges up through December 9, 2027. The website update also showed three of the minigames that will be present in the title. The Professor Layton and the New World of Steam Daily Puzzles will be in their own section. When you visit it, you can sort them by all puzzles, ones you’ve finished, once you haven’t, and ones you added to “Picks” with a star. These will range in difficulty from one-to-five Layton hats. The official screenshots on the site showed two examples of one-hat challenges. One is called Floor Fixer 01 and involves fixing holes, while the other is Rose Garden Stroll 01 and sends players through a rose garden they must completely explore. Here are the two screenshots of those examples. Images via Level-5 As for the three minigames, those are Falcon and the Curious Egg, Go! Robo-Duck! Go!, and Sir Steeps’s Cafe Stand. The Curious Egg minigame involves using Evolution, Fusion, and Reversal to turn one item into another. The duck one involves getting a robot safely through a stage while avoiding hazards. The cafe minigame is about fulfilling drink orders. Three screenshots for those minigames also appeared. Images via Level-5 Professor Layton and the New World of Steam will come to the Switch, Switch 2, PS5, and PC on December 10, 2026 , and digital pre-orders are open on every platform. Buying a download by December 9, 2026 guarantees someone the 11-song Layton Series Soundtrack Selection download.",
       "title": "Professor Layton and the New World of Steam Gets Daily Puzzles for a Year",
       "url": "https://www.siliconera.com/professor-layton-and-the-new-world-of-steam-gets-daily-puzzles-for-a-year/"
+    },
+    "0e0a96cb3427368e4c2d": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-02T01:58:47+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://assets.topics.apps-jp.nintendo.com/image/2026/11/26005703821343/1280/78b51e8f432d4a9f987812564aa171da.jpg",
+      "kind": "official",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-12-02T01:02:15+00:00",
+      "reviewed_at": "2026-12-02T01:58:48+00:00",
+      "source": "nintendo_jp",
+      "summary": "",
+      "title": "『星のカービィ ワールドビヨンド』を2027年3月4日に発売。カービィデザインのJoy-Con 2 も同日発売。",
+      "url": "https://www.nintendo.com/jp/topics/article/3ec8a6a9-24c5-400d-b280-27c3a92770d6"
     },
     "0f16e2b3b32ccc175e3c": {
       "analysis_status": "full_text",
@@ -892,13 +913,17 @@
       "url": "https://www.nintendolife.com/news/2026/11/nintendos-switch-2-holiday-experience-might-be-coming-to-a-city-near-you-next-month-us"
     },
     "21068e297640a2a90969": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-01T23:55:27+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/2220da1ed59fd/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/2220da1ed59fd/1280x720.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-01T11:00:00+00:00",
+      "reviewed_at": "2026-12-02T01:58:51+00:00",
       "source": "nintendo_life",
       "summary": "Live, Laugh, Levi. We are a mere 10 days away from Attack on Titan 3 launching on Switch 2, and today, Koei Tecmo and Omega Force are giving us an idea of what we can expect. A free A.O.T. 3 demo is now available on the eShop for Switch 2. According to the publisher, this one will provide \"a first look at the action that awaits them in exhilarating fights against Titans,\" and let you go head-to-head with the Beast Titan. Read the full article on nintendolife.com",
       "title": "Attack On Titan 3 Demo Is Now Available, Complete With Free In-Game Item",
@@ -1297,6 +1322,19 @@
       "title": "Mr. Magpie’s Harmless Card Game launches February 18, 2027",
       "url": "https://www.gematsu.com/2026/11/mr-magpies-harmless-card-game-launches-february-18-2027"
     },
+    "32044ecf041f80661ea6": {
+      "first_seen": "2026-12-02T01:58:48+00:00",
+      "image_type": "feed_preview",
+      "image_url": "https://images.nintendolife.com/3df3b44606687/small.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-02T01:30:00+00:00",
+      "source": "nintendo_life",
+      "summary": "Go on, tell us. Nintendo has this week announced Kirby and the World Beyond will be launching for the Switch 2 on 4th March 2027 . Of course, the release date is one thing, but the major talking point has been the discovery that the physical version will actually be distributed around the globe as a Game-Key Card . This means you'll still be required to download the title. Read the full article on nintendolife.com",
+      "title": "Poll: So, Will You Be Getting Kirby And The World Beyond For Switch 2?",
+      "url": "https://www.nintendolife.com/news/2026/12/poll-so-will-you-be-getting-kirby-and-the-world-beyond-for-switch-2"
+    },
     "327ff2021c870521afaf": {
       "analysis_status": "full_text",
       "candidate_count": 0,
@@ -1349,13 +1387,17 @@
       "url": "https://www.nintendo.com/jp/topics/article/07035a63-2a12-40c4-8277-f15abee4f966"
     },
     "371ea605b68a85d3c88a": {
+      "analysis_status": "no_article_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-01T23:55:27+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.nintendo.com/jp/games/switch2/aamqa/sns.png",
       "kind": "official",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-01T14:08:42+00:00",
+      "reviewed_at": "2026-12-02T01:58:50+00:00",
       "source": "nintendo_jp",
       "summary": "",
       "title": "Nintendo Switch 2 ソフト『星のカービィ ワールドビヨンド』の発売日が、2027年3月4日（木）に決定。2ndトレーラーを公開しました。 謎の少女「セレシア」と出会ったカービィが、ポップスターを救う冒険に旅立ちます。",
@@ -1678,13 +1720,17 @@
       "url": "https://www.gematsu.com/2026/11/playstation-plus-monthly-games-lineup-for-december-2026-announced"
     },
     "43409baece98da538e95": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-01T23:55:27+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/23fae8b8131a9/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/23fae8b8131a9/1280x720.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-01T13:15:00+00:00",
+      "reviewed_at": "2026-12-02T01:58:50+00:00",
       "source": "nintendo_life",
       "summary": "Get your best look yet. Level-5 has released a launch trailer for Professor Layton and The New World of Steam , giving us perhaps our best look at the new outing before its 10th December release. It's looking pretty good, to be honest – proper vintage Layton gameplay that folks will no doubt remember fondly from the DS. We also get a nice breakdown of the narrative and characters that you'll come across during the campaign. Read the full article on nintendolife.com",
       "title": "Professor Layton And The New World Of Steam Launch Trailer Drops",
@@ -1900,13 +1946,17 @@
       "url": "https://www.nintendo.com/jp/topics/article/027dcc35-0d60-4d44-a563-0177f606476a"
     },
     "49445178b1baab924a2f": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-01T23:55:27+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.nintendo.com/jp/hardware/switch2/sns.png",
       "kind": "official",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-01T14:01:50+00:00",
+      "reviewed_at": "2026-12-02T01:58:50+00:00",
       "source": "nintendo_jp",
       "summary": "",
       "title": "「Joy-Con 2 (L)/(R) 星のカービィ エディション」の情報を掲載しました。2027年3月4日（木）発売です。",
@@ -2182,13 +2232,17 @@
       "url": "https://www.gematsu.com/2026/11/ubisoft-lays-off-166-staff-at-montreal-and-quebec-studios"
     },
     "58c35488533fca617ea6": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-01T23:55:27+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://blog.playstation.com/tachyon/2026/11/fd8023623ccb61c2b195870ea714209ebf52e951.jpg",
       "kind": "official",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-01T16:00:21+00:00",
+      "reviewed_at": "2026-12-02T01:58:48+00:00",
       "source": "playstation_blog",
       "summary": "Last month was filled with record breaking performances! Some big new releases included Grand Theft Auto VI and Warhammer Survivors. Which game was your favorite? How does it work? At the end of every month, PlayStation Blog will open a poll where you can vote for the best new game released that month. After the polls close we will tally your votes, and announce the winner on our social channels and PlayStation.Blog. What is the voting criteria? That’s up to you! If you were only able to recommend one new release to a friend that month, which would it be? Note: re-released games don’t qualify, but remakes do. We define remakes as ambitious, larger-scale rebuilds such as Resident Evil 4 (2023) and Final Fantasy VII Remake. How are nominees decided? The PlayStation Blog editorial team will gather a list of that month’s most noteworthy releases and use it to seed the poll.",
       "title": "Players’ Choice: Vote for November’s best new game",
@@ -3327,6 +3381,23 @@
       "summary": "Nintendo's guide aims to highlight the benefits. Over the summer, I replayed Ocarina of Time (1998) with my kids. I hadn't intended to, but it dawned on me that once the gorgeous remake landed, the original's visible polygons might not hold the same appeal for them. It was selfish, really, but I wanted them to experience the original magic as I did. I held the pad but let them direct me, staying silent or feigning ignorance about puzzle solutions, letting them speculate and point out chests and switches I'd intentionally run past, involving them in an adventure they don't quite have the dexterity to control themselves. Read the full article on nintendolife.com",
       "title": "Talking Point: As A Parent, What Worries You Most About Gaming?",
       "url": "https://www.nintendolife.com/features/talking-point-as-a-parent-what-worries-you-most-about-gaming"
+    },
+    "7dd443f6bd29e2c9b225": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-02T01:58:48+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/22fa77c8bcfea/1280x720.jpg",
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-12-02T00:05:00+00:00",
+      "reviewed_at": "2026-12-02T01:58:48+00:00",
+      "source": "nintendo_life",
+      "summary": "All digital, Kirby. As you've likely seen by now, the upcoming Switch 2 title Kirby and the World Beyond appears to be a Game-Key Card release . It's caught many fans by surprise, but as we've already noted , the Kirby team at HAL Laboratory traditionally develops the Kirby series, and although it has close ties with Nintendo, it isn't a first-party studio. Read the full article on nintendolife.com",
+      "title": "Kirby And The World Beyond Switch 2 Estimated File Size Revealed",
+      "url": "https://www.nintendolife.com/news/2026/12/kirby-and-the-world-beyond-switch-2-estimated-file-size-revealed"
     },
     "7ddb765ee63039b819f1": {
       "analysis_status": "full_text",
@@ -4748,13 +4819,17 @@
       "url": "https://blog.playstation.com/2026/11/10/the-outer-worlds-2s-first-dlc-arrives-december-2/"
     },
     "bd0fdf5891e5cae5dc3e": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-01T23:55:27+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/the-apothecary-diaries-maomaos-merge-puzzle-game-for-mobile.png",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-01T16:00:55+00:00",
+      "reviewed_at": "2026-12-02T01:58:48+00:00",
       "source": "siliconera",
       "summary": "Imagica Infos has revealed that it will release a new puzzle game themed after The Apothecary Diaries for mobile devices. The game will have the full title The Apothecary Diaries: Maomao’s Merge Puzzle , and it has also set MaoMaji as its official abbreviation. The company has also described that this game will take place inside Maomao’s dreams. After completing requests in the form of merge puzzles, players will be able to decorate Maomao’s room and garden to their own liking. This mobile game will come to iOS and Android, and the company also noted the minimum required OS of iOS 26 and Android 12, respectively. While the title has yet to have its own official website, Imagica Infos has set up its official Japanese social media account . The company has also uploaded a 15-second teaser movie on its own YouTube channel: As a reminder, this mobile game is being handled by a completely different team from the upcoming console game adaptation of the same franchise. Koei Tecmo’s Gust and Toho Games are the ones working on The Apothecary Diaries: The False Imperial Brother , which is coming to PC, PS5, Switch, and Switch 2 on March 18, 2027. The Apothecary Diaries: Maomao’s Merge Puzzle will be available for iOS and Android mobile devices in Spring 2027. Imagica Infos will open pre-registrations for this mobile game on Wednesday, December 9, 2026, at noon JST.",
       "title": "Apothecary Diaries Puzzle Game Headed to Mobile Devices",
@@ -5223,13 +5298,17 @@
       "url": "https://www.nintendolife.com/news/2026/11/ho-ho-holy-moly-nintendos-winter-range-is-awesome"
     },
     "d4dd859cefa2dfb145e4": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-01T23:55:27+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/dde3342527fc6/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/dde3342527fc6/1280x720.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-01T12:30:00+00:00",
+      "reviewed_at": "2026-12-02T01:58:51+00:00",
       "source": "nintendo_life",
       "summary": "The professor's heading to Japan. Level-5 is going all out for the release of Professor Layton and The New World of Steam on 10th December . Today, it held a press conference where it discussed the latest entry and where the franchise might go from here. Oh yes, and it also announced the next game in the series. Professor Layton and the Princess Kaguya of the Moon (title translated by Nintendo Everything ) is set to launch after New World of Steam. It will be the first time that Layton and co. have headed to Japan, and Level-5 CEO Akihiro Hino has written the concept for it. Read the full article on nintendolife.com",
       "title": "Level-5 Reveals Yet Another Professor Layton Game, The Second In A New Trilogy",
@@ -5300,13 +5379,17 @@
       "url": "https://blog.playstation.com/2026/12/01/action-rpg-second-stone-announced-for-ps5/"
     },
     "d68daee650a573fb1814": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-01T23:55:27+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/21d91a9ea7397/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/21d91a9ea7397/1280x720.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-01T13:58:00+00:00",
+      "reviewed_at": "2026-12-02T01:58:50+00:00",
       "source": "nintendo_life",
       "summary": "Open world goodness. After an initial reveal earlier this year, Nintendo has finally given us another look at Kirby and the World Beyond , accompanied by the news that it'll launch on Switch 2 on 4th March 2027 . Initially shared on Nintendo Today, the new trailer is packed with things to soak in. We get a peek at some brand-new power-ups (Wheel Kirby, anyone?), a lore drop from Kirb's new companion Thelecia, an idea of the map's expansiveness, and a huge boss fight that brings Shadow of the Colossus to mind. Read the full article on nintendolife.com",
       "title": "Kirby And The World Beyond Release Date Revealed In Stunning New Trailer",
@@ -5390,13 +5473,17 @@
       "url": "https://www.gematsu.com/2026/12/demon-turf-coming-to-switch-2-on-december-22"
     },
     "d8060dc66c8f184192b9": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-01T23:55:27+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/0e677825da428/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/0e677825da428/1280x720.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-01T14:17:00+00:00",
+      "reviewed_at": "2026-12-02T01:58:49+00:00",
       "source": "nintendo_life",
       "summary": "So colourful! Nintendo has revealed a new set of Joy-Con for the Switch 2, and it's based on Kirby! Read the full article on nintendolife.com",
       "title": "Nintendo Reveals New Kirby-Themed Joy-Con Controllers For Switch 2",
@@ -7393,7 +7480,31 @@
     "0d7dfe193f1bbf5c780d": {
       "aliases": [],
       "competition": {
-        "status": "not_checked"
+        "checked_at": "2026-12-02T01:58:52+00:00",
+        "contextual_name_candidates": 0,
+        "coverage": "multi_query_search_samples_only_no_visual_confirmation",
+        "listings": [],
+        "name_only_candidates": 0,
+        "queries": [
+          "Both have a keychain"
+        ],
+        "queries_failed": 0,
+        "queries_successful": 1,
+        "query_reports": [
+          {
+            "query": "Both have a keychain",
+            "sample_size": 20,
+            "search_total": 1830,
+            "status": "sampled"
+          }
+        ],
+        "sample_limit": 20,
+        "sample_size": 20,
+        "schema_version": 3,
+        "search_total": null,
+        "similar_name_candidates": 0,
+        "status": "sampled",
+        "verified_exact_count": null
       },
       "demand_evidence": [],
       "design_hypothesis": {
@@ -7440,15 +7551,14 @@
       "score": {
         "blockers": [
           "demand_not_checked",
-          "competition_not_checked",
           "fdm_geometry_not_tested",
           "originality_not_reviewed"
         ],
         "confidence": 25,
         "coverage": {
-          "checked": 1,
+          "checked": 2,
           "dimensions": {
-            "competition": false,
+            "competition": true,
             "demand": false,
             "event": true,
             "fdm": false,
@@ -7459,8 +7569,8 @@
         "decision": "WATCH",
         "dimensions": {
           "competition": {
-            "sampled": null,
-            "status": "not_checked",
+            "sampled": 20,
+            "status": "sampled",
             "verified_exact_count": null
           },
           "concept": {
@@ -7492,6 +7602,63 @@
         "score_version": "evidence-gates-v3",
         "upper": null
       },
+      "score_history": [
+        {
+          "blockers": [
+            "demand_not_checked",
+            "competition_not_checked",
+            "fdm_geometry_not_tested",
+            "originality_not_reviewed"
+          ],
+          "confidence": 25,
+          "coverage": {
+            "checked": 1,
+            "dimensions": {
+              "competition": false,
+              "demand": false,
+              "event": true,
+              "fdm": false,
+              "timing": false
+            },
+            "total": 5
+          },
+          "decision": "WATCH",
+          "dimensions": {
+            "competition": {
+              "sampled": null,
+              "status": "not_checked",
+              "verified_exact_count": null
+            },
+            "concept": {
+              "status": "untested"
+            },
+            "demand": {
+              "independent_hosts": 0,
+              "levels": [],
+              "status": "not_checked"
+            },
+            "fdm": {
+              "geometry_tested": false,
+              "risk": "low_provisional",
+              "status": "preliminary_only"
+            },
+            "timing": {
+              "date_source": "not_checked",
+              "status": "unknown"
+            }
+          },
+          "lower": null,
+          "missing_factors": [
+            "gap",
+            "demand",
+            "fdm",
+            "timing"
+          ],
+          "notes": "Search samples and editorial news are not verified buying demand.",
+          "score_version": "evidence-gates-v3",
+          "upper": null
+        }
+      ],
       "source_kind": "press",
       "timing_precheck": {
         "date_source": "not_checked",
@@ -8619,10 +8786,31 @@
     "2e3c1981e3d28b615e4f": {
       "aliases": [],
       "competition": {
-        "checked_at": "2026-12-01T23:55:29+00:00",
-        "query_attempts": 1,
-        "reason": "api_or_response_error",
-        "status": "failed"
+        "checked_at": "2026-12-02T01:58:53+00:00",
+        "contextual_name_candidates": 0,
+        "coverage": "multi_query_search_samples_only_no_visual_confirmation",
+        "listings": [],
+        "name_only_candidates": 0,
+        "queries": [
+          "Hearts Oathkeeper and Oblivion Keyblade Replicas"
+        ],
+        "queries_failed": 0,
+        "queries_successful": 1,
+        "query_reports": [
+          {
+            "query": "Hearts Oathkeeper and Oblivion Keyblade Replicas",
+            "sample_size": 4,
+            "search_total": 4,
+            "status": "sampled"
+          }
+        ],
+        "sample_limit": 20,
+        "sample_size": 4,
+        "schema_version": 3,
+        "search_total": null,
+        "similar_name_candidates": 0,
+        "status": "sampled",
+        "verified_exact_count": null
       },
       "demand_evidence": [],
       "design_hypothesis": {
@@ -8669,15 +8857,14 @@
       "score": {
         "blockers": [
           "demand_not_checked",
-          "competition_not_checked",
           "fdm_geometry_not_tested",
           "originality_not_reviewed"
         ],
         "confidence": 25,
         "coverage": {
-          "checked": 1,
+          "checked": 2,
           "dimensions": {
-            "competition": false,
+            "competition": true,
             "demand": false,
             "event": true,
             "fdm": false,
@@ -8688,8 +8875,8 @@
         "decision": "WATCH",
         "dimensions": {
           "competition": {
-            "sampled": null,
-            "status": "failed",
+            "sampled": 4,
+            "status": "sampled",
             "verified_exact_count": null
           },
           "concept": {
@@ -8721,6 +8908,63 @@
         "score_version": "evidence-gates-v3",
         "upper": null
       },
+      "score_history": [
+        {
+          "blockers": [
+            "demand_not_checked",
+            "competition_not_checked",
+            "fdm_geometry_not_tested",
+            "originality_not_reviewed"
+          ],
+          "confidence": 25,
+          "coverage": {
+            "checked": 1,
+            "dimensions": {
+              "competition": false,
+              "demand": false,
+              "event": true,
+              "fdm": false,
+              "timing": false
+            },
+            "total": 5
+          },
+          "decision": "WATCH",
+          "dimensions": {
+            "competition": {
+              "sampled": null,
+              "status": "failed",
+              "verified_exact_count": null
+            },
+            "concept": {
+              "status": "untested"
+            },
+            "demand": {
+              "independent_hosts": 0,
+              "levels": [],
+              "status": "not_checked"
+            },
+            "fdm": {
+              "geometry_tested": false,
+              "risk": "unknown",
+              "status": "preliminary_only"
+            },
+            "timing": {
+              "date_source": "not_checked",
+              "status": "unknown"
+            }
+          },
+          "lower": null,
+          "missing_factors": [
+            "gap",
+            "demand",
+            "fdm",
+            "timing"
+          ],
+          "notes": "Search samples and editorial news are not verified buying demand.",
+          "score_version": "evidence-gates-v3",
+          "upper": null
+        }
+      ],
       "source_kind": "press",
       "timing_precheck": {
         "date_source": "not_checked",
@@ -9595,10 +9839,55 @@
     "439618ceb4a662ec924f": {
       "aliases": [],
       "competition": {
-        "checked_at": "2026-12-01T23:55:29+00:00",
-        "query_attempts": 2,
-        "reason": "api_or_response_error",
-        "status": "failed"
+        "checked_at": "2026-12-02T01:58:54+00:00",
+        "contextual_name_candidates": 1,
+        "coverage": "multi_query_search_samples_only_no_visual_confirmation",
+        "listings": [
+          {
+            "currency": "EUR",
+            "match": "contextual_name_candidate",
+            "name": "Gnome Child Old School Runescape OSRS",
+            "price": 0.0,
+            "published_at": "2026-04-04T15:28:27Z",
+            "url": "https://cults3d.com/:4228914"
+          },
+          {
+            "currency": "EUR",
+            "match": "similar_name_candidate",
+            "name": "Torchbearer Child Girl Halfling Gnome Adventurer Dungeon Explorer NPC Survivor Ragged Rogue Fire Torch Fantasy RPG",
+            "price": 2.5,
+            "published_at": "2026-08-30T15:52:42Z",
+            "url": "https://cults3d.com/:4847853"
+          }
+        ],
+        "name_only_candidates": 0,
+        "queries": [
+          "Gnome Child Plush",
+          "Gnome Child"
+        ],
+        "queries_failed": 0,
+        "queries_successful": 2,
+        "query_reports": [
+          {
+            "query": "Gnome Child Plush",
+            "sample_size": 1,
+            "search_total": 1,
+            "status": "sampled"
+          },
+          {
+            "query": "Gnome Child",
+            "sample_size": 20,
+            "search_total": 97,
+            "status": "sampled"
+          }
+        ],
+        "sample_limit": 20,
+        "sample_size": 21,
+        "schema_version": 3,
+        "search_total": null,
+        "similar_name_candidates": 1,
+        "status": "sampled",
+        "verified_exact_count": null
       },
       "demand_evidence": [],
       "design_hypothesis": {
@@ -9645,15 +9934,14 @@
       "score": {
         "blockers": [
           "demand_not_checked",
-          "competition_not_checked",
           "fdm_geometry_not_tested",
           "originality_not_reviewed"
         ],
         "confidence": 25,
         "coverage": {
-          "checked": 1,
+          "checked": 2,
           "dimensions": {
-            "competition": false,
+            "competition": true,
             "demand": false,
             "event": true,
             "fdm": false,
@@ -9664,8 +9952,8 @@
         "decision": "WATCH",
         "dimensions": {
           "competition": {
-            "sampled": null,
-            "status": "failed",
+            "sampled": 21,
+            "status": "sampled",
             "verified_exact_count": null
           },
           "concept": {
@@ -9697,6 +9985,63 @@
         "score_version": "evidence-gates-v3",
         "upper": null
       },
+      "score_history": [
+        {
+          "blockers": [
+            "demand_not_checked",
+            "competition_not_checked",
+            "fdm_geometry_not_tested",
+            "originality_not_reviewed"
+          ],
+          "confidence": 25,
+          "coverage": {
+            "checked": 1,
+            "dimensions": {
+              "competition": false,
+              "demand": false,
+              "event": true,
+              "fdm": false,
+              "timing": false
+            },
+            "total": 5
+          },
+          "decision": "WATCH",
+          "dimensions": {
+            "competition": {
+              "sampled": null,
+              "status": "failed",
+              "verified_exact_count": null
+            },
+            "concept": {
+              "status": "untested"
+            },
+            "demand": {
+              "independent_hosts": 0,
+              "levels": [],
+              "status": "not_checked"
+            },
+            "fdm": {
+              "geometry_tested": false,
+              "risk": "not_applicable",
+              "status": "preliminary_only"
+            },
+            "timing": {
+              "date_source": "not_checked",
+              "status": "unknown"
+            }
+          },
+          "lower": null,
+          "missing_factors": [
+            "gap",
+            "demand",
+            "fdm",
+            "timing"
+          ],
+          "notes": "Search samples and editorial news are not verified buying demand.",
+          "score_version": "evidence-gates-v3",
+          "upper": null
+        }
+      ],
       "source_kind": "official",
       "timing_precheck": {
         "date_source": "not_checked",
@@ -12929,10 +13274,31 @@
     "957980ac8b9200a31001": {
       "aliases": [],
       "competition": {
-        "checked_at": "2026-12-01T23:55:29+00:00",
-        "query_attempts": 1,
-        "reason": "api_or_response_error",
-        "status": "failed"
+        "checked_at": "2026-12-02T01:58:54+00:00",
+        "contextual_name_candidates": 0,
+        "coverage": "multi_query_search_samples_only_no_visual_confirmation",
+        "listings": [],
+        "name_only_candidates": 0,
+        "queries": [
+          "Kingdom Hearts weapon replicas"
+        ],
+        "queries_failed": 0,
+        "queries_successful": 1,
+        "query_reports": [
+          {
+            "query": "Kingdom Hearts weapon replicas",
+            "sample_size": 1,
+            "search_total": 1,
+            "status": "sampled"
+          }
+        ],
+        "sample_limit": 20,
+        "sample_size": 1,
+        "schema_version": 3,
+        "search_total": null,
+        "similar_name_candidates": 0,
+        "status": "sampled",
+        "verified_exact_count": null
       },
       "demand_evidence": [],
       "design_hypothesis": {
@@ -12979,15 +13345,14 @@
       "score": {
         "blockers": [
           "demand_not_checked",
-          "competition_not_checked",
           "fdm_geometry_not_tested",
           "originality_not_reviewed"
         ],
         "confidence": 25,
         "coverage": {
-          "checked": 1,
+          "checked": 2,
           "dimensions": {
-            "competition": false,
+            "competition": true,
             "demand": false,
             "event": true,
             "fdm": false,
@@ -12998,8 +13363,8 @@
         "decision": "WATCH",
         "dimensions": {
           "competition": {
-            "sampled": null,
-            "status": "failed",
+            "sampled": 1,
+            "status": "sampled",
             "verified_exact_count": null
           },
           "concept": {
@@ -13031,6 +13396,63 @@
         "score_version": "evidence-gates-v3",
         "upper": null
       },
+      "score_history": [
+        {
+          "blockers": [
+            "demand_not_checked",
+            "competition_not_checked",
+            "fdm_geometry_not_tested",
+            "originality_not_reviewed"
+          ],
+          "confidence": 25,
+          "coverage": {
+            "checked": 1,
+            "dimensions": {
+              "competition": false,
+              "demand": false,
+              "event": true,
+              "fdm": false,
+              "timing": false
+            },
+            "total": 5
+          },
+          "decision": "WATCH",
+          "dimensions": {
+            "competition": {
+              "sampled": null,
+              "status": "failed",
+              "verified_exact_count": null
+            },
+            "concept": {
+              "status": "untested"
+            },
+            "demand": {
+              "independent_hosts": 0,
+              "levels": [],
+              "status": "not_checked"
+            },
+            "fdm": {
+              "geometry_tested": false,
+              "risk": "unknown",
+              "status": "preliminary_only"
+            },
+            "timing": {
+              "date_source": "not_checked",
+              "status": "unknown"
+            }
+          },
+          "lower": null,
+          "missing_factors": [
+            "gap",
+            "demand",
+            "fdm",
+            "timing"
+          ],
+          "notes": "Search samples and editorial news are not verified buying demand.",
+          "score_version": "evidence-gates-v3",
+          "upper": null
+        }
+      ],
       "source_kind": "press",
       "timing_precheck": {
         "date_source": "not_checked",
@@ -17336,6 +17758,13 @@
       "sha256": "e8bb86a7747c407f1f39f611fc336c62b35851402a788058a8bc85dc7aeea1d4",
       "status": "saved"
     },
+    "2026-12-02": {
+      "created_at": "2026-12-02T01:58:55+00:00",
+      "mode": "scheduled",
+      "path": "reports/2026-12-02.html",
+      "sha256": "696a3c490d373e51f97060abb0eaaad4c0162843899fe597f2fe08dd39a75d6c",
+      "status": "saved"
+    },
     "manual:2026-11-19:44428789206:1": {
       "created_at": "2026-11-19T00:25:07+00:00",
       "mode": "manual",
@@ -17390,7 +17819,7 @@
   "source_health": {
     "community_placeholder": {
       "kind": "community",
-      "last_checked": "2026-12-01T23:55:27+00:00",
+      "last_checked": "2026-12-02T01:58:48+00:00",
       "source_name": "Authorized community feed (configure before enabling)",
       "status": "disabled"
     },
@@ -17399,20 +17828,20 @@
       "etag": "W/\"739396de45caf9ba1edd6a52a3728627\"",
       "items_seen": 20,
       "kind": "press",
-      "last_checked": "2026-12-01T23:55:27+00:00",
+      "last_checked": "2026-12-02T01:58:47+00:00",
       "last_modified": "Tue, 01 Dec 2026 20:42:03 GMT",
-      "last_success": "2026-12-01T23:55:27+00:00",
+      "last_success": "2026-12-02T01:58:47+00:00",
       "source_name": "Gematsu - Japanese Gaming Announcements",
-      "status": "ok"
+      "status": "ok_not_modified"
     },
     "nintendo_jp": {
       "error": null,
       "etag": null,
       "items_seen": 25,
       "kind": "official",
-      "last_checked": "2026-12-01T23:55:27+00:00",
-      "last_modified": "Tue, 01 Dec 2026 23:45:09 GMT",
-      "last_success": "2026-12-01T23:55:27+00:00",
+      "last_checked": "2026-12-02T01:58:46+00:00",
+      "last_modified": "Wed, 02 Dec 2026 01:45:08 GMT",
+      "last_success": "2026-12-02T01:58:47+00:00",
       "source_name": "Nintendo Japan",
       "status": "ok"
     },
@@ -17421,9 +17850,9 @@
       "etag": null,
       "items_seen": 25,
       "kind": "press",
-      "last_checked": "2026-12-01T23:55:27+00:00",
+      "last_checked": "2026-12-02T01:58:47+00:00",
       "last_modified": null,
-      "last_success": "2026-12-01T23:55:27+00:00",
+      "last_success": "2026-12-02T01:58:48+00:00",
       "source_name": "Nintendo Life - Games and Merchandise",
       "status": "ok"
     },
@@ -17432,33 +17861,33 @@
       "etag": "\"254baff67da0397e5b8cd2c09aeca64f\"",
       "items_seen": 10,
       "kind": "official",
-      "last_checked": "2026-12-01T23:55:26+00:00",
+      "last_checked": "2026-12-02T01:58:46+00:00",
       "last_modified": "Tue, 01 Dec 2026 17:04:56 GMT",
-      "last_success": "2026-12-01T23:55:27+00:00",
+      "last_success": "2026-12-02T01:58:46+00:00",
       "source_name": "PlayStation Blog",
-      "status": "ok"
+      "status": "ok_not_modified"
     },
     "siliconera": {
       "error": null,
       "etag": "W/\"6e49f71936241d34cb5aa7fd87c222c9\"",
       "items_seen": 15,
       "kind": "press",
-      "last_checked": "2026-12-01T23:55:27+00:00",
+      "last_checked": "2026-12-02T01:58:47+00:00",
       "last_modified": "Tue, 01 Dec 2026 22:00:24 GMT",
-      "last_success": "2026-12-01T23:55:27+00:00",
+      "last_success": "2026-12-02T01:58:47+00:00",
       "source_name": "Siliconera - Japanese Gaming and Merchandise",
-      "status": "ok"
+      "status": "ok_not_modified"
     },
     "xbox_wire": {
       "error": null,
       "etag": "W/\"4ede4554035089b902193c8ee0613b04\"",
       "items_seen": 10,
       "kind": "official",
-      "last_checked": "2026-12-01T23:55:27+00:00",
+      "last_checked": "2026-12-02T01:58:46+00:00",
       "last_modified": "Tue, 01 Dec 2026 22:30:00 GMT",
-      "last_success": "2026-12-01T23:55:27+00:00",
+      "last_success": "2026-12-02T01:58:46+00:00",
       "source_name": "Xbox Wire",
-      "status": "ok"
+      "status": "ok_not_modified"
     }
   },
   "trend_observations": {
@@ -17606,7 +18035,7 @@
     ],
     "0e64121e6bc707347d9a": [
       {
-        "cults_samples": 0,
+        "cults_samples": 1,
         "date": "2026-12-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
@@ -17876,7 +18305,7 @@
     ],
     "334c10c73589915d5447": [
       {
-        "cults_samples": 0,
+        "cults_samples": 1,
         "date": "2026-12-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
@@ -17960,7 +18389,7 @@
     ],
     "434c19c64654764b8cc7": [
       {
-        "cults_samples": 0,
+        "cults_samples": 1,
         "date": "2026-12-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
@@ -18094,7 +18523,7 @@
     ],
     "657b2a95945703df1380": [
       {
-        "cults_samples": 0,
+        "cults_samples": 1,
         "date": "2026-12-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
