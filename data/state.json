@@ -273,13 +273,17 @@
       "url": "https://www.nintendolife.com/news/2026/12/kirby-and-the-world-beyond-will-be-a-game-key-card-on-switch-2"
     },
     "0a43d137094717cc6b75": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-03T05:05:37+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/64fe2c37fee43/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/64fe2c37fee43/1280x720.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-02T15:30:00+00:00",
+      "reviewed_at": "2026-12-03T06:54:37+00:00",
       "source": "nintendo_life",
       "summary": "Lost property. The Pokémon Company shared a new trailer for Pokopia 's upcoming Dazzling Decorations DLC today, and it also snuck in a mention of a new free update, which'll launch on the very same day. On 9th December , a free update will be launching for all players, which fixes one of our biggest issues with the game at launch: tracking down those damn items. Read the full article on nintendolife.com",
       "title": "Pokémon Pokopia's Next Free Update Will Finally Fix One Of Its Most Annoying Issues",
@@ -556,6 +560,19 @@
       "summary": "Every game we scored 9/10 or higher, plus a personal pick. The once one-day event of 'Black Friday' seems to last for almost all of November these days. Anyway, Nintendo has kicked off its digital discounts with an eShop sale in Europe. The EU Black Friday eShop sale is now live and will be sticking around until 29th November , offering big savings on a bunch of Switch 1 and 2 bangers. Read the full article on nintendolife.com",
       "title": "Guide: 42 Switch 1 & 2 Games You Should Check Out In Nintendo's Black Friday eShop Sale (Europe)",
       "url": "https://www.nintendolife.com/guides/42-switch-1-and-2-games-you-should-check-out-in-nintendos-black-friday-eshop-sale-europe"
+    },
+    "10e1da23d4b81c7927ee": {
+      "first_seen": "2026-12-03T06:54:36+00:00",
+      "image_type": "feed_preview",
+      "image_url": "https://images.nintendolife.com/ff49c46c1ddd0/small.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-03T06:55:00+00:00",
+      "source": "nintendo_life",
+      "summary": "And how \"one specific reason\" tied to Nintendo allegedly played a part. Yo-kai Watch 4 never got its local release in the end, and if you're wondering what happened, former Level-5 Abby graphics designer Matt Matoba has now reportedly shed some light on the situation. Speaking to Lizardy recently , Matoba (who worked at Level-5's US branch 'Level-5 Abby' before it got shut down in 2020) claims the localisation announcement of the fourth game was a \"serious\" thing, but fate was already sealed. Read the full article on nintendolife.com",
+      "title": "Yo-kai Watch 4 Localisation Was \"Serious\" - Ex Level-5 Employee Explains Why The Fourth Entry Got Cancelled In The West",
+      "url": "https://www.nintendolife.com/news/2026/12/yo-kai-watch-4-localisation-was-serious-ex-level-5-employee-explains-why-the-fourth-entry-got-cancelled-in-the-west"
     },
     "112f44c6f97021720c8c": {
       "first_seen": "2026-12-01T23:55:27+00:00",
@@ -1024,13 +1041,17 @@
       "url": "https://www.gematsu.com/2026/11/multi-ending-visual-novel-attention-addicted-neet-announced-for-pc"
     },
     "21242d2cf6963698b24c": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-03T05:05:36+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/screen-shot-2026-12-02-at-82305-am.png",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-02T16:00:00+00:00",
+      "reviewed_at": "2026-12-03T06:54:37+00:00",
       "source": "siliconera",
       "summary": "Following a long live stream teaser , a new Pokemon Pokopia Dazzling Decorations DLC trailer dropped and revealed an Alcremie character called Galcremie. Like Professor Tangrowth and Mosslax, this appears to be a major NPC who shows up and kicks off an additional storyline once someone starts the newest add-on for the game . After showing Galcremie essentially performing at something of a concert, we learn Alcremie got that name from a former owner in Pokemon Pokopia . The character tied to some photography quests. In the trailer, we see how accessories work, are told about trendy pics on a stage, and see that there will be trends tied to beautiful, cool, and tough themes that can help with setting the stage for proper photos. Here’s the full trailer for the new add-on. It also noted there will be free photography updates for the game that add a Drone Camera feature and stickers for decorating shots. There’s one final DLC in this Pokemon Pokopia DLC expansion pass. That will launch in 2027. The previous one is Bubbly Basin, and that added a new underwater area, storyline, Pokemon, and furniture. Pokemon Pokopia is on the Switch 2 and will get the Dazzling Decorations DLC with Galcremie on December 9, 2026. We may earn a commission if you purchase from certain links. Learn more here .",
       "title": "Galcremie Alcremie Debuts in Pokemon Pokopia Dazzling Decorations DLC",
@@ -1101,13 +1122,17 @@
       "url": "https://www.nintendolife.com/news/2026/12/the-zelda-movie-had-a-hard-time-finding-link-even-after-a-massive-search-worldwide"
     },
     "22c4dd022575e0306430": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-03T05:05:37+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/704041ed0fbab/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/704041ed0fbab/1280x720.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-02T16:00:00+00:00",
+      "reviewed_at": "2026-12-03T06:54:37+00:00",
       "source": "nintendo_life",
       "summary": "Lugia time. Yesterday, The Pokémon Company uploaded a video showcasing the next expansion coming to the Trading Card Game Pocket app. 45 minutes later, the video was removed without any explanation. Whoops . 24 hours on, and the company is taking a second stab at it — hopefully for real this time. The 'Legend of the Silver Ocean' expansion has now been re-revealed, and it is set to launch in a couple of weeks on 16th December . Read the full article on nintendolife.com",
       "title": "Pokémon Re-Reveals Its Next TCG Pocket Expansion After An Earlier Upload Boo-Boo",
@@ -1323,13 +1348,17 @@
       "url": "https://www.siliconera.com/kingdom-hearts-oathkeeper-and-oblivion-keyblade-replicas-light-up/"
     },
     "2ae3ac386a032461eb00": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-03T05:05:37+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/55f94be027629/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/55f94be027629/1280x720.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-02T11:45:00+00:00",
+      "reviewed_at": "2026-12-03T06:54:38+00:00",
       "source": "nintendo_life",
       "summary": "It's been 84 years... After literal years at this point, Panzer Dragoon Zwei: Remake has finally received a release date, and it'll be taking flight on 21st January 2027 . In addition, publisher Forever Entertainment has confirmed that the game will now launch on Switch 2, abandoning the original Switch eShop for the more capable console. The trailer above showcases 60fps gameplay with some, uh... okay visuals, so it seems Forever wasn't content with the original Switch in this case. Read the full article on nintendolife.com",
       "title": "Panzer Dragoon Zwei: Remake Finally Gets A Release Date, Moves To Switch 2",
@@ -2289,13 +2318,17 @@
       "url": "https://www.nintendolife.com/features/great-games-get-buried-all-the-time-will-mouse-work-devs-switch-2-gamble-pay-off"
     },
     "50e87efbc89114eeb7e4": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-03T05:05:37+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/7047c978fa504/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/7047c978fa504/1280x720.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-02T11:00:00+00:00",
+      "reviewed_at": "2026-12-03T06:54:38+00:00",
       "source": "nintendo_life",
       "summary": "Ray-t good, man. Since its announcement, Rayman Legends Retold has faced an uphill battle. Remakes have to justify their existence, and in the case of something like Zelda: Ocarina of Time , which revamps a 28-year-old N64 classic for modern hardware, it’s easy to see why it was made. With Legends Retold, it’s a little more difficult. The original , released in 2013, still looks and plays great, with its ‘ Definitive Edition ’ available on the Switch eShop. So it’s hard to imagine anybody itching to see Ubisoft remake it so soon. Alas, just 13 years later, it's here. Thankfully, it does more than enough to justify its existence. Read the full article on nintendolife.com",
       "title": "Review: Rayman Legends Retold (Switch 2) - One Of The Best 2D Platformers Ever, Again",
@@ -2417,13 +2450,17 @@
       "url": "https://www.siliconera.com/review-barbie-rewind-shows-how-licensed-games-evolved/"
     },
     "562e6f995479026d6168": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-03T05:05:37+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/a660d7f8d3d9c/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/a660d7f8d3d9c/1280x720.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-02T02:55:00+00:00",
+      "reviewed_at": "2026-12-03T06:54:39+00:00",
       "source": "nintendo_life",
       "summary": "Plus more Mega Evolutions. Following the official announcement in November, Pokémon Champions has today been updated to Version 1.3.0 on Switch systems. As previously revealed , this is a balance update including move updates and adjustments for select Pokémon. Along with this, Regulation Set M-D will see the arrival of 24 newly added Pokémon and more Mega Evolutions. Read the full article on nintendolife.com",
       "title": "Pokémon Champions Version 1.3.0 Update Now Live, Here's Every Pokémon Included",
@@ -3209,13 +3246,17 @@
       "url": "https://www.gematsu.com/2026/11/the-game-awards-2026-nominees-announced"
     },
     "6e9bd8cc8d55d4f763e1": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-03T05:05:37+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/7ec07b3d6165d/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/7ec07b3d6165d/1280x720.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-02T14:15:00+00:00",
+      "reviewed_at": "2026-12-03T06:54:37+00:00",
       "source": "nintendo_life",
       "summary": "Another newbie. The Pokémon Company sure knows how to do a countdown these days, huh? After hosting a stream for hours , showing various 'mon dancing to some funky beats, TPC has finally revealed another beloved critter coming to the Pokopia Dazzling Decoration DLC, and it's none other than Alcremie, or should we say... Galcremie ? The beloved Gen 8 Pokémon will arrive as part of the accessory-focused expansion, which launches next week on 9th December . Read the full article on nintendolife.com",
       "title": "Pokémon Pokopia 'Dazzling Decoration' DLC Introduces 'Galcremie'",
@@ -3329,13 +3370,17 @@
       "url": "https://www.gematsu.com/2026/11/hounded-adds-ps5-version"
     },
     "718aaf17fdf363b02ced": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-03T05:05:36+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/gal-gun-switch-collection.png",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-02T15:00:45+00:00",
+      "reviewed_at": "2026-12-03T06:54:37+00:00",
       "source": "siliconera",
       "summary": "Inti Creates has revealed that it will gather all three major Gal Gun entries into a single physic a l compilation on the Nintendo Switch. The compilation will have Gal Gun Switch Collection as its title, and it will be available in April 2027. The titles that Inti Creates will include here are Gal Gun Returns , Gal Gun: Double Peace , and Gal Gun 2 . All three titles have already appeared separately on the Switch before. However, it will not include Gal Gun VR , which is a VR-exclusive game available only on PC. The first one to appear on the platform was Gal Gun 2 , which came out simultaneously with the PS4 and PC releases in March 2018 . Gal Gun Returns , the remaster of the inaugural entry that first appeared on Xbox 360 in 2011, appeared on the Switch and PC in early 2021 . Inti Creates later brought a Switch port of Gal Gun: Double Peace , which first came out for the PS4 and Vita in 2015, in March 2022 . Gal Gun Switch Collection will be available physically in regular and limited editions. The regular edition at ¥5,940 (~$36.80) will only consist of a single game package and cartridge, along with a microfiber cloth. The limited edition will cost more at ¥12,980 (~$80.40), but it will add an acrylic stand, an A4-sized art book, and a soundtrack album with six CDs. Inti Creates has also published a trailer promoting the upcoming Switch compilation on its YouTube channel: Gal Gun Switch Collection will be available on April 8, 2027. All three games are readily available separately on Nintendo Switch, and they are also playable on Nintendo Switch 2 via backwards compatibility.",
       "title": "All 3 Gal Gun Games Put Into Switch Collection",
@@ -3578,13 +3623,17 @@
       "url": "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-teases-mysterious-pokemon-in-surprise-livestream"
     },
     "793d927dee23ab1b9308": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-03T05:05:36+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/another-eden-saga-crossover-12012026.png",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-02T14:00:00+00:00",
+      "reviewed_at": "2026-12-03T06:54:38+00:00",
       "source": "siliconera",
       "summary": "A SaGa crossover event will appear in Another Eden on December 3, 2026 as part of the Version 3.18.0 update. To play the event, you must clear Main Story Chapter 13, but the Symphony will remain available for five years after release. This means new players don’t have to rush in order to take part in the collaboration. The name of the event is “SaGa of the Shrouded Spire.” Two spires appear in Aldo’s world. Polka Lynn Wood, a young man from another world and the game Romancing SaGa Re;univerSe , tells him that they contain the pasts of Asellus ( SaGa Frontier ) and Gustave ( SaGa Frontier 2) . Aside from these SaGa characters, this event will also feature Prince White Rose ( SaGa Frontier ), Kelvin ( SaGa Frontier 2 ), and Flynn ( SaGa Frontier 2 ). You’ll be able to recruit Asellus, Polka, and Gustave by progressing through quests. After clearing the story, you can unlock battles against the Seven Heroes, too. Images via Wright Flyer Studios You can watch the Another Eden stream where this collaboration was announced here: Aside from the stream giving information on what’s coming in Version 3.18.0, it also announced some quality-of-life features that’ll appear in the game in the future. Some time in late January 2027 or later, there will be a story speed adjustment, Cat Express Deluxe, and a revamp of the party organization screen. Subscribers get better upgrades. For example, all players will be able to double the speed of the story, but if you subscribe to Guide of the Heavens, you can unlock triple speed. Another Eden: The Cat Beyond Time and Space is readily available for Windows PCs, and mobile devices. The SaGa crossover event will begin on December 3, 2026. Previous IPs that Another Eden: The Cat Beyond Time and Space had collaborated with include Atelier Ryza and Octopath Traveler .",
       "title": "Another Eden Getting SaGa Characters and Crossover",
@@ -6624,13 +6673,17 @@
       "url": "https://blog.playstation.com/2026/11/12/vindictus-defying-fate-comes-to-ps5-next-year/"
     },
     "e9c3106ab0951b80efc2": {
+      "analysis_status": "full_text",
+      "candidate_count": 3,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-03T05:05:37+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/5de74a44a4847/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/5de74a44a4847/1280x720.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-02T13:00:00+00:00",
+      "reviewed_at": "2026-12-03T06:54:38+00:00",
       "source": "nintendo_life",
       "summary": "Every game we scored 9/10 or higher, plus a personal pick. The day is finally upon us. It has been a hell of a sale season for Nintendo (the damn things have been popping up all over the place), but the North American 'Adventure Awaits' sale comes to a close today at 11:59pm PT. So, this is your friendly reminder to make the most of the discounts before they're gone — or until they reemerge in the next sale, of course. Read the full article on nintendolife.com",
       "title": "Guide: Last Chance To Check Out These 43 Switch 1 & 2 Games In Nintendo's 'Adventure Awaits' eShop Sale (US)",
@@ -7110,13 +7163,17 @@
       "url": "https://www.gematsu.com/2026/11/fatal-fury-city-of-the-wolves-dlc-character-reina-launches-december-17-season-4-announced"
     },
     "f9d73203a9e67f12d835": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-03T05:05:36+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/Pokopia-DLC_12-02-26.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-02T14:21:56+00:00",
+      "reviewed_at": "2026-12-03T06:54:37+00:00",
       "source": "gematsu",
       "summary": "Publisher The Pokemon Company and developers Game Freak and Koei Tecmo have released a new … Source",
       "title": "Pokemon Pokopia DLC ‘Expansion Pass Part 2: Dazzling Decorations’ details new features, version 3.0.0 update",
@@ -7140,13 +7197,17 @@
       "url": "https://www.siliconera.com/attack-on-titan-3-trailer-shows-character-relationship-building/"
     },
     "fb1ce41ddeedbff16024": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-03T05:05:35+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://blog.playstation.com/tachyon/2048/12/d1220f834a0749bf8ac76c4863ea9e93c15eda20.jpg",
       "kind": "official",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-02T16:00:23+00:00",
+      "reviewed_at": "2026-12-03T06:54:37+00:00",
       "source": "playstation_blog",
       "summary": "The Pride FC Expansion comes to EA Sports UFC 6 on PS5 on December 11. It’s the first expansion we’ve made for an EA Sports UFC game. It adds 20 Pride fighters, a roped ring in place of the Octagon, Pride’s own rules and a new Grand Prix tournament mode. The full gameplay deep dive is below, and the rest of this post covers the changes you’ll notice first once a fight starts. Play Video The ring Positioning works differently without a cage. If you’ve spent UFC 6 working opponents against the fence, expect your first few fights in a ring to feel unfamiliar. The ropes give and spring back when fighters land against them, and the corners matter more than any other part of the ring. Trap an opponent in one and they can’t slip back out to the open mat, which gives you more chances to do damage. Cutting off the ring is worth practicing for that reason. Get-ups like the wall-walk only work in the corners as well. If you’re the one who gets stuck there, it’s also where you get back to your feet. The rules A Pride fight opens with a 10-minute first round. Rounds two and three run five minutes apiece, so you can’t spend everything early. The referee also carries cards. Stall or go inactive and you’ll be warned with a yellow. Pick up several and you can be shown a red, and a red costs you a point on the judges’ scorecards. Sitting on a lead is a risk in these fights. New techniques Pride’s rule set allowed techniques you won’t see in the Octagon, and the expansion adds them. Soccer kicks and head stomps are in, along with drop kicks, suplexes and piledrivers. The sprawl works differently too. In a Pride fight you can land knees out of a sprawl, so an opponent who shoots a badly timed takedown takes damage for it. The roster The expansion has 20 Pride fighters. Mirko Cro Cop, Fedor Emelianenko, Kazushi Sakuraba, Wanderlei Silva, Antonio Rodrigo Nogueira, Quinton “Rampage” Jackson, Mauricio “Shogun” Rua and Takanori Gomi are all on the list, as are Butterbean and Bob Sapp. Openweight matchups let you ignore weight classes. With super heavyweights on the roster, that’s how Butterbean ends up standing across from Gomi. Every fighter on the UFC 6 roster, men and women, can step into the Pride ring as well, in Fight Now and online. Fight night Pride events in the game have their own presentation. A show starts with an opening ceremony in a 50,000-seat arena, with Taiko drummers and the fighters lined up on stage. Entrances use hydraulic lifts, smoke, fireworks and pyro, and the on-screen graphics are styled after ’90s broadcasts. Lenne Hardt handles the introductions, Japanese referees work the fights, and a new commentary team calls them in Japanese. The crowd audio is modeled on the Japanese audiences at Pride events. It stays quiet through a technical exchange and then erupts for a knockout. Grand Prix Grand Prix is the new mode. You pick a fighter from the Pride roster and work through a 10-bout bracket, with the Grand Prix belt and trophy at the end of it. Health, stamina and visible damage carry over from fight to fight. A fracture, a cut or a hurt leg from one bout is still there at the start of the next, and ten fights is a long way to carry a bad cut",
       "title": "UFC 6 Pride FC Expansion gameplay details revealed, out December 11",
@@ -7492,6 +7553,14 @@
         "https://www.siliconera.com/christmas-fluffy-puffy-hello-kitty-and-pochacco-figures-dress-like-santa/"
       ],
       "title": "Christmas Fluffy Puffy Hello Kitty and Pochacco Figures Dress Like Santa"
+    },
+    "99c758c45248f41e2ab0": {
+      "first_seen": "2026-12-02T13:00:00+00:00",
+      "id": "99c758c45248f41e2ab0",
+      "source_urls": [
+        "https://www.nintendolife.com/guides/last-chance-to-check-out-these-43-switch-1-and-2-games-in-nintendos-adventure-awaits-eshop-sale-us"
+      ],
+      "title": "Guide: Last Chance To Check Out These 43 Switch 1 & 2 Games In Nintendo's 'Adventure Awaits' eShop Sale (US)"
     },
     "a0cb96ffe6e03d567820": {
       "first_seen": "2026-12-01T15:30:47+00:00",
@@ -11312,6 +11381,144 @@
       },
       "status": "superseded",
       "superseded_reason": "Merged or removed by object extraction v3"
+    },
+    "4aef27d7a2c124bbfd55": {
+      "aliases": [],
+      "competition": {
+        "checked_at": "2026-12-03T06:54:41+00:00",
+        "contextual_name_candidates": 0,
+        "coverage": "multi_query_search_samples_only_no_visual_confirmation",
+        "listings": [],
+        "name_only_candidates": 0,
+        "queries": [
+          "It's a full-featured package and stands",
+          "It's a full-featured package and"
+        ],
+        "queries_failed": 0,
+        "queries_successful": 2,
+        "query_reports": [
+          {
+            "query": "It's a full-featured package and stands",
+            "sample_size": 10,
+            "search_total": 10,
+            "status": "sampled"
+          },
+          {
+            "query": "It's a full-featured package and",
+            "sample_size": 20,
+            "search_total": 281,
+            "status": "sampled"
+          }
+        ],
+        "sample_limit": 20,
+        "sample_size": 30,
+        "schema_version": 3,
+        "search_total": null,
+        "similar_name_candidates": 0,
+        "status": "sampled",
+        "verified_exact_count": null
+      },
+      "demand_evidence": [],
+      "design_hypothesis": {
+        "demand_evidence": "not_checked",
+        "derived_from_product_id": "e9fe51e936d1b476999a",
+        "id": "f35aea1bd6f34f2650c0",
+        "kind": "functional_display",
+        "originality": "requires_human_review",
+        "status": "untested",
+        "title": "Original FDM-friendly display accessory"
+      },
+      "discovery_date": "2026-12-03T06:54:38+00:00",
+      "discovery_note": "Re-extracted from previously seen news",
+      "document_first_seen": "2026-12-03T05:05:37+00:00",
+      "event_id": "99c758c45248f41e2ab0",
+      "evidence": [
+        {
+          "excerpt": "oyed on Switch, Faeria is easily the highlight of the bunch and deserves to do well. It's a full-featured package and stands out as an excellent card/board/strategy experience. If you w",
+          "extraction_confidence": 0.6,
+          "extraction_method": "named_object_in_source",
+          "source_span": "It's a full-featured package and stands",
+          "type": "press_article",
+          "url": "https://www.nintendolife.com/guides/last-chance-to-check-out-these-43-switch-1-and-2-games-in-nintendos-adventure-awaits-eshop-sale-us"
+        }
+      ],
+      "fdm_precheck": {
+        "geometry_tested": false,
+        "reason": "flat bases often FDM friendly",
+        "risk": "low_provisional",
+        "status": "preliminary_only"
+      },
+      "first_signal_date": "2026-12-02T13:00:00+00:00",
+      "id": "4aef27d7a2c124bbfd55",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/5de74a44a4847/1280x720.jpg",
+      "kind": "stand",
+      "language": "en",
+      "last_changed": "2026-12-03T06:54:38+00:00",
+      "name": "It's a full-featured package and stands",
+      "origin": "Guide: Last Chance To Check Out These 43 Switch 1 & 2 Games In Nintendo's 'Adventure Awaits' eShop Sale (US)",
+      "product_id": "e9fe51e936d1b476999a",
+      "region": "global",
+      "rights_status": "unverified",
+      "score": {
+        "blockers": [
+          "demand_not_checked",
+          "fdm_geometry_not_tested",
+          "originality_not_reviewed"
+        ],
+        "confidence": 25,
+        "coverage": {
+          "checked": 2,
+          "dimensions": {
+            "competition": true,
+            "demand": false,
+            "event": true,
+            "fdm": false,
+            "timing": false
+          },
+          "total": 5
+        },
+        "decision": "WATCH",
+        "dimensions": {
+          "competition": {
+            "sampled": 30,
+            "status": "sampled",
+            "verified_exact_count": null
+          },
+          "concept": {
+            "status": "untested"
+          },
+          "demand": {
+            "independent_hosts": 0,
+            "levels": [],
+            "status": "not_checked"
+          },
+          "fdm": {
+            "geometry_tested": false,
+            "risk": "low_provisional",
+            "status": "preliminary_only"
+          },
+          "timing": {
+            "date_source": "not_checked",
+            "status": "unknown"
+          }
+        },
+        "lower": null,
+        "missing_factors": [
+          "gap",
+          "demand",
+          "fdm",
+          "timing"
+        ],
+        "notes": "Search samples and editorial news are not verified buying demand.",
+        "score_version": "evidence-gates-v3",
+        "upper": null
+      },
+      "source_kind": "press",
+      "timing_precheck": {
+        "date_source": "not_checked",
+        "status": "unknown"
+      }
     },
     "53a3c1a6678aa78c8d61": {
       "aliases": [],
@@ -16036,6 +16243,282 @@
       "status": "superseded",
       "superseded_reason": "Merged or removed by object extraction v3"
     },
+    "d1c6661e1c8cb70f69f9": {
+      "aliases": [],
+      "competition": {
+        "checked_at": "2026-12-03T06:54:43+00:00",
+        "contextual_name_candidates": 0,
+        "coverage": "multi_query_search_samples_only_no_visual_confirmation",
+        "listings": [
+          {
+            "currency": "EUR",
+            "match": "similar_name_candidate",
+            "name": "Solaire of Astora",
+            "price": 6.0,
+            "published_at": "2021-08-21T22:32:49Z",
+            "url": "https://cults3d.com/:500595"
+          },
+          {
+            "currency": "EUR",
+            "match": "similar_name_candidate",
+            "name": "Solaire of Astora 32mm (Dark Souls)",
+            "price": 1.3,
+            "published_at": "2026-03-21T14:33:31Z",
+            "url": "https://cults3d.com/:4168803"
+          },
+          {
+            "currency": "EUR",
+            "match": "similar_name_candidate",
+            "name": "Solaire of Astora – Dark Souls Remastered | Action Figure STL.",
+            "price": 0.0,
+            "published_at": "2026-10-28T22:38:57Z",
+            "url": "https://cults3d.com/:5135207"
+          },
+          {
+            "currency": "EUR",
+            "match": "similar_name_candidate",
+            "name": "Solaire of Astora keychain",
+            "price": 1.0,
+            "published_at": "2022-10-13T17:34:24Z",
+            "url": "https://cults3d.com/:884171"
+          },
+          {
+            "currency": "EUR",
+            "match": "similar_name_candidate",
+            "name": "Solaire of Astora – Dark Souls Sunlight Warrior | STL",
+            "price": 5.0,
+            "published_at": "2026-11-26T21:16:09Z",
+            "url": "https://cults3d.com/:5312772"
+          },
+          {
+            "currency": "EUR",
+            "match": "similar_name_candidate",
+            "name": "Solaire of Astora - Dark souls",
+            "price": 16.0,
+            "published_at": "2026-01-02T19:35:30Z",
+            "url": "https://cults3d.com/:3876699"
+          },
+          {
+            "currency": "EUR",
+            "match": "similar_name_candidate",
+            "name": "Solaire of Astora | Chibi | Dark Souls | Fan Art",
+            "price": 9.25,
+            "published_at": "2026-09-30T12:39:10Z",
+            "url": "https://cults3d.com/:4937019"
+          },
+          {
+            "currency": "EUR",
+            "match": "similar_name_candidate",
+            "name": "Solaire of Astora Chibi Dark souls Collection",
+            "price": 2.31,
+            "published_at": "2025-12-10T02:32:20Z",
+            "url": "https://cults3d.com/:3789363"
+          },
+          {
+            "currency": "EUR",
+            "match": "similar_name_candidate",
+            "name": "Solaire of Astora Funko Pop",
+            "price": 0.0,
+            "published_at": "2026-09-06T03:09:43Z",
+            "url": "https://cults3d.com/:4876489"
+          },
+          {
+            "currency": "EUR",
+            "match": "similar_name_candidate",
+            "name": "Solaire of Astora – Cute Chibi Keychain",
+            "price": 1.07,
+            "published_at": "2025-05-21T02:32:08Z",
+            "url": "https://cults3d.com/:3004135"
+          },
+          {
+            "currency": "EUR",
+            "match": "similar_name_candidate",
+            "name": "Solaire of Astora | Dark Souls Praise the Sun Bust STL | 4 Sizes",
+            "price": 1.16,
+            "published_at": "2026-10-20T15:47:11Z",
+            "url": "https://cults3d.com/:5091428"
+          },
+          {
+            "currency": "EUR",
+            "match": "similar_name_candidate",
+            "name": "Solaire of Astora | Dark Souls Knight Statue STL",
+            "price": 5.0,
+            "published_at": "2026-11-29T12:20:10Z",
+            "url": "https://cults3d.com/:5329491"
+          },
+          {
+            "currency": "EUR",
+            "match": "similar_name_candidate",
+            "name": "SOLAIRE OF ASTORA - HELMET",
+            "price": 20.0,
+            "published_at": "2025-09-14T15:07:41Z",
+            "url": "https://cults3d.com/:3434409"
+          },
+          {
+            "currency": "EUR",
+            "match": "similar_name_candidate",
+            "name": "Solaire of Astora #1",
+            "price": 0.92,
+            "published_at": "2026-08-02T14:06:19Z",
+            "url": "https://cults3d.com/:4736864"
+          },
+          {
+            "currency": "EUR",
+            "match": "similar_name_candidate",
+            "name": "Solaire of Astora #2",
+            "price": 0.92,
+            "published_at": "2026-08-02T17:07:32Z",
+            "url": "https://cults3d.com/:4737460"
+          },
+          {
+            "currency": "EUR",
+            "match": "similar_name_candidate",
+            "name": "Solaire of Astora - Dark Souls Sunlight Spear Diorama Statue 3D Print",
+            "price": 2.48,
+            "published_at": "2026-10-30T17:39:42Z",
+            "url": "https://cults3d.com/:5144836"
+          },
+          {
+            "currency": "EUR",
+            "match": "similar_name_candidate",
+            "name": "Dark Souls Solaire of Astora Full Armor Bundle for Cosplay",
+            "price": 49.9,
+            "published_at": "2023-05-23T20:46:24Z",
+            "url": "https://cults3d.com/:1235033"
+          },
+          {
+            "currency": "EUR",
+            "match": "similar_name_candidate",
+            "name": "Dark Souls Solaire of Astora Helmet for Cosplay",
+            "price": 17.5,
+            "published_at": "2023-05-19T14:59:20Z",
+            "url": "https://cults3d.com/:1228577"
+          }
+        ],
+        "name_only_candidates": 0,
+        "queries": [
+          "Solaire of Astora amiibo"
+        ],
+        "queries_failed": 0,
+        "queries_successful": 1,
+        "query_reports": [
+          {
+            "query": "Solaire of Astora amiibo",
+            "sample_size": 20,
+            "search_total": 60,
+            "status": "sampled"
+          }
+        ],
+        "sample_limit": 20,
+        "sample_size": 20,
+        "schema_version": 3,
+        "search_total": null,
+        "similar_name_candidates": 18,
+        "status": "sampled",
+        "verified_exact_count": null
+      },
+      "demand_evidence": [],
+      "design_hypothesis": {
+        "demand_evidence": "not_checked",
+        "derived_from_product_id": "c81e0cd15884af034701",
+        "id": "2c1de84529ce9b3a6e7e",
+        "kind": "collectible_display_base",
+        "originality": "requires_human_review",
+        "status": "untested",
+        "title": "Original display base for collectible figurines"
+      },
+      "discovery_date": "2026-12-03T06:54:38+00:00",
+      "discovery_note": "Re-extracted from previously seen news",
+      "document_first_seen": "2026-12-03T05:05:37+00:00",
+      "event_id": "99c758c45248f41e2ab0",
+      "evidence": [
+        {
+          "excerpt": "t way to experience Lordran’s ultra-challenging odyssey in true handheld form. Plus, there's a Solaire of Astora amiibo. Praise the Sun, indeed. $1.99 (-33% off) $2.99 This is an excell",
+          "extraction_confidence": 0.6,
+          "extraction_method": "named_object_in_source",
+          "source_span": "there's a Solaire of Astora amiibo",
+          "type": "press_article",
+          "url": "https://www.nintendolife.com/guides/last-chance-to-check-out-these-43-switch-1-and-2-games-in-nintendos-adventure-awaits-eshop-sale-us"
+        }
+      ],
+      "fdm_precheck": {
+        "geometry_tested": false,
+        "reason": "hair, arms and details need real geometry",
+        "risk": "unknown",
+        "status": "preliminary_only"
+      },
+      "first_signal_date": "2026-12-02T13:00:00+00:00",
+      "id": "d1c6661e1c8cb70f69f9",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/5de74a44a4847/1280x720.jpg",
+      "kind": "figurine",
+      "language": "en",
+      "last_changed": "2026-12-03T06:54:38+00:00",
+      "name": "Solaire of Astora amiibo",
+      "origin": "Guide: Last Chance To Check Out These 43 Switch 1 & 2 Games In Nintendo's 'Adventure Awaits' eShop Sale (US)",
+      "product_id": "c81e0cd15884af034701",
+      "region": "global",
+      "rights_status": "unverified",
+      "score": {
+        "blockers": [
+          "demand_not_checked",
+          "fdm_geometry_not_tested",
+          "originality_not_reviewed"
+        ],
+        "confidence": 25,
+        "coverage": {
+          "checked": 2,
+          "dimensions": {
+            "competition": true,
+            "demand": false,
+            "event": true,
+            "fdm": false,
+            "timing": false
+          },
+          "total": 5
+        },
+        "decision": "WATCH",
+        "dimensions": {
+          "competition": {
+            "sampled": 20,
+            "status": "sampled",
+            "verified_exact_count": null
+          },
+          "concept": {
+            "status": "untested"
+          },
+          "demand": {
+            "independent_hosts": 0,
+            "levels": [],
+            "status": "not_checked"
+          },
+          "fdm": {
+            "geometry_tested": false,
+            "risk": "unknown",
+            "status": "preliminary_only"
+          },
+          "timing": {
+            "date_source": "not_checked",
+            "status": "unknown"
+          }
+        },
+        "lower": null,
+        "missing_factors": [
+          "gap",
+          "demand",
+          "fdm",
+          "timing"
+        ],
+        "notes": "Search samples and editorial news are not verified buying demand.",
+        "score_version": "evidence-gates-v3",
+        "upper": null
+      },
+      "source_kind": "press",
+      "timing_precheck": {
+        "date_source": "not_checked",
+        "status": "unknown"
+      }
+    },
     "d447f3908bfe9e508e08": {
       "aliases": [
         "Donkey Kong Plush"
@@ -17874,6 +18357,137 @@
         "date_source": "not_checked",
         "status": "unknown"
       }
+    },
+    "ffe08633b4e4dcd47373": {
+      "aliases": [],
+      "competition": {
+        "checked_at": "2026-12-03T06:54:43+00:00",
+        "contextual_name_candidates": 0,
+        "coverage": "multi_query_search_samples_only_no_visual_confirmation",
+        "listings": [],
+        "name_only_candidates": 0,
+        "queries": [
+          "Kaze and the Wild Masks"
+        ],
+        "queries_failed": 0,
+        "queries_successful": 1,
+        "query_reports": [
+          {
+            "query": "Kaze and the Wild Masks",
+            "sample_size": 1,
+            "search_total": 1,
+            "status": "sampled"
+          }
+        ],
+        "sample_limit": 20,
+        "sample_size": 1,
+        "schema_version": 3,
+        "search_total": null,
+        "similar_name_candidates": 0,
+        "status": "sampled",
+        "verified_exact_count": null
+      },
+      "demand_evidence": [],
+      "design_hypothesis": {
+        "demand_evidence": "not_checked",
+        "derived_from_product_id": "8d3b3dbe4f862759dd44",
+        "id": "8adfc4cf95a63dc3febe",
+        "kind": "original_printable_object",
+        "originality": "requires_human_review",
+        "status": "untested",
+        "title": "Original FDM-printable object"
+      },
+      "discovery_date": "2026-12-03T06:54:38+00:00",
+      "discovery_note": "Re-extracted from previously seen news",
+      "document_first_seen": "2026-12-03T05:05:37+00:00",
+      "event_id": "99c758c45248f41e2ab0",
+      "evidence": [
+        {
+          "excerpt": "a-naa na na na... $3.99 (-73% off) $14.99 An absolute pleasure from start to finish, what Kaze and the Wild Masks lacks in originality it makes up for in the strength of its level desig",
+          "extraction_confidence": 0.6,
+          "extraction_method": "named_object_in_source",
+          "source_span": "what Kaze and the Wild Masks",
+          "type": "press_article",
+          "url": "https://www.nintendolife.com/guides/last-chance-to-check-out-these-43-switch-1-and-2-games-in-nintendos-adventure-awaits-eshop-sale-us"
+        }
+      ],
+      "fdm_precheck": {
+        "geometry_tested": false,
+        "reason": "geometry unknown",
+        "risk": "unknown",
+        "status": "preliminary_only"
+      },
+      "first_signal_date": "2026-12-02T13:00:00+00:00",
+      "id": "ffe08633b4e4dcd47373",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/5de74a44a4847/1280x720.jpg",
+      "kind": "mask",
+      "language": "en",
+      "last_changed": "2026-12-03T06:54:38+00:00",
+      "name": "Kaze and the Wild Masks",
+      "origin": "Guide: Last Chance To Check Out These 43 Switch 1 & 2 Games In Nintendo's 'Adventure Awaits' eShop Sale (US)",
+      "product_id": "8d3b3dbe4f862759dd44",
+      "region": "global",
+      "rights_status": "unverified",
+      "score": {
+        "blockers": [
+          "demand_not_checked",
+          "fdm_geometry_not_tested",
+          "originality_not_reviewed"
+        ],
+        "confidence": 25,
+        "coverage": {
+          "checked": 2,
+          "dimensions": {
+            "competition": true,
+            "demand": false,
+            "event": true,
+            "fdm": false,
+            "timing": false
+          },
+          "total": 5
+        },
+        "decision": "WATCH",
+        "dimensions": {
+          "competition": {
+            "sampled": 1,
+            "status": "sampled",
+            "verified_exact_count": null
+          },
+          "concept": {
+            "status": "untested"
+          },
+          "demand": {
+            "independent_hosts": 0,
+            "levels": [],
+            "status": "not_checked"
+          },
+          "fdm": {
+            "geometry_tested": false,
+            "risk": "unknown",
+            "status": "preliminary_only"
+          },
+          "timing": {
+            "date_source": "not_checked",
+            "status": "unknown"
+          }
+        },
+        "lower": null,
+        "missing_factors": [
+          "gap",
+          "demand",
+          "fdm",
+          "timing"
+        ],
+        "notes": "Search samples and editorial news are not verified buying demand.",
+        "score_version": "evidence-gates-v3",
+        "upper": null
+      },
+      "source_kind": "press",
+      "timing_precheck": {
+        "date_source": "not_checked",
+        "status": "unknown"
+      }
     }
   },
   "outbox": {
@@ -18501,7 +19115,8 @@
       "active": true,
       "aliases": [],
       "event_ids": [
-        "32ef7f3d3abb5a88760a"
+        "32ef7f3d3abb5a88760a",
+        "99c758c45248f41e2ab0"
       ],
       "evidence_status": "source_backed_only",
       "first_seen": "2026-11-20T15:16:52+00:00",
@@ -18509,7 +19124,8 @@
       "kind": "mask",
       "name": "Kaze and the Wild Masks",
       "opportunity_ids": [
-        "2d6b8f7f8ce71095d7ab"
+        "2d6b8f7f8ce71095d7ab",
+        "ffe08633b4e4dcd47373"
       ]
     },
     "8e62469958ac5c2aa430": {
@@ -18656,7 +19272,8 @@
       "active": true,
       "aliases": [],
       "event_ids": [
-        "32ef7f3d3abb5a88760a"
+        "32ef7f3d3abb5a88760a",
+        "99c758c45248f41e2ab0"
       ],
       "evidence_status": "source_backed_only",
       "first_seen": "2026-11-20T15:16:52+00:00",
@@ -18664,7 +19281,8 @@
       "kind": "figurine",
       "name": "Solaire of Astora amiibo",
       "opportunity_ids": [
-        "53a3c1a6678aa78c8d61"
+        "53a3c1a6678aa78c8d61",
+        "d1c6661e1c8cb70f69f9"
       ]
     },
     "c92f2b29d70f809962b3": {
@@ -18763,7 +19381,8 @@
       "active": true,
       "aliases": [],
       "event_ids": [
-        "32ef7f3d3abb5a88760a"
+        "32ef7f3d3abb5a88760a",
+        "99c758c45248f41e2ab0"
       ],
       "evidence_status": "source_backed_only",
       "first_seen": "2026-11-20T15:16:52+00:00",
@@ -18771,7 +19390,8 @@
       "kind": "stand",
       "name": "It's a full-featured package and stands",
       "opportunity_ids": [
-        "0f339528dc507bf8d40c"
+        "0f339528dc507bf8d40c",
+        "4aef27d7a2c124bbfd55"
       ]
     },
     "f3ee1cfbbcc752a16c54": {
@@ -18867,6 +19487,13 @@
       "sha256": "696a3c490d373e51f97060abb0eaaad4c0162843899fe597f2fe08dd39a75d6c",
       "status": "saved"
     },
+    "2026-12-03": {
+      "created_at": "2026-12-03T06:54:44+00:00",
+      "mode": "scheduled",
+      "path": "reports/2026-12-03.html",
+      "sha256": "1ee84f52b15842ae60395bf4c28061836a353e8ef5ad24118d72509d38e679b0",
+      "status": "saved"
+    },
     "manual:2026-11-19:44428789206:1": {
       "created_at": "2026-11-19T00:25:07+00:00",
       "mode": "manual",
@@ -18921,7 +19548,7 @@
   "source_health": {
     "community_placeholder": {
       "kind": "community",
-      "last_checked": "2026-12-03T05:05:37+00:00",
+      "last_checked": "2026-12-03T06:54:36+00:00",
       "source_name": "Authorized community feed (configure before enabling)",
       "status": "disabled"
     },
@@ -18930,20 +19557,20 @@
       "etag": "W/\"50b1f644ceb84846eceaaf3418c2d03e\"",
       "items_seen": 20,
       "kind": "press",
-      "last_checked": "2026-12-03T05:05:36+00:00",
+      "last_checked": "2026-12-03T06:54:36+00:00",
       "last_modified": "Thu, 03 Dec 2026 04:19:49 GMT",
-      "last_success": "2026-12-03T05:05:36+00:00",
+      "last_success": "2026-12-03T06:54:36+00:00",
       "source_name": "Gematsu - Japanese Gaming Announcements",
-      "status": "ok"
+      "status": "ok_not_modified"
     },
     "nintendo_jp": {
       "error": null,
       "etag": null,
       "items_seen": 25,
       "kind": "official",
-      "last_checked": "2026-12-03T05:05:35+00:00",
-      "last_modified": "Thu, 03 Dec 2026 05:00:11 GMT",
-      "last_success": "2026-12-03T05:05:36+00:00",
+      "last_checked": "2026-12-03T06:54:35+00:00",
+      "last_modified": "Thu, 03 Dec 2026 06:45:08 GMT",
+      "last_success": "2026-12-03T06:54:36+00:00",
       "source_name": "Nintendo Japan",
       "status": "ok"
     },
@@ -18952,9 +19579,9 @@
       "etag": null,
       "items_seen": 25,
       "kind": "press",
-      "last_checked": "2026-12-03T05:05:36+00:00",
+      "last_checked": "2026-12-03T06:54:36+00:00",
       "last_modified": null,
-      "last_success": "2026-12-03T05:05:37+00:00",
+      "last_success": "2026-12-03T06:54:36+00:00",
       "source_name": "Nintendo Life - Games and Merchandise",
       "status": "ok"
     },
@@ -18963,33 +19590,33 @@
       "etag": "\"210d18424e3612e087b07ab9cf9c320f\"",
       "items_seen": 10,
       "kind": "official",
-      "last_checked": "2026-12-03T05:05:35+00:00",
+      "last_checked": "2026-12-03T06:54:35+00:00",
       "last_modified": "Wed, 02 Dec 2026 20:16:05 GMT",
-      "last_success": "2026-12-03T05:05:35+00:00",
+      "last_success": "2026-12-03T06:54:35+00:00",
       "source_name": "PlayStation Blog",
-      "status": "ok"
+      "status": "ok_not_modified"
     },
     "siliconera": {
       "error": null,
       "etag": "W/\"204f5b3afbd005fe11eb9d703ba30071\"",
       "items_seen": 15,
       "kind": "press",
-      "last_checked": "2026-12-03T05:05:36+00:00",
+      "last_checked": "2026-12-03T06:54:36+00:00",
       "last_modified": "Wed, 02 Dec 2026 23:00:51 GMT",
-      "last_success": "2026-12-03T05:05:36+00:00",
+      "last_success": "2026-12-03T06:54:36+00:00",
       "source_name": "Siliconera - Japanese Gaming and Merchandise",
-      "status": "ok"
+      "status": "ok_not_modified"
     },
     "xbox_wire": {
       "error": null,
       "etag": "W/\"fe6c6ac0e54a87007621a4c742567f50\"",
       "items_seen": 10,
       "kind": "official",
-      "last_checked": "2026-12-03T05:05:35+00:00",
+      "last_checked": "2026-12-03T06:54:35+00:00",
       "last_modified": "Wed, 02 Dec 2026 20:32:35 GMT",
-      "last_success": "2026-12-03T05:05:35+00:00",
+      "last_success": "2026-12-03T06:54:35+00:00",
       "source_name": "Xbox Wire",
-      "status": "ok"
+      "status": "ok_not_modified"
     }
   },
   "trend_observations": {
@@ -20049,10 +20676,10 @@
         "distinct_events": 1
       },
       {
-        "cults_samples": 1,
+        "cults_samples": 2,
         "date": "2026-12-03",
         "direct_evidence_links": 0,
-        "distinct_events": 1
+        "distinct_events": 2
       }
     ],
     "8e62469958ac5c2aa430": [
@@ -20411,10 +21038,10 @@
         "distinct_events": 1
       },
       {
-        "cults_samples": 1,
+        "cults_samples": 2,
         "date": "2026-12-03",
         "direct_evidence_links": 0,
-        "distinct_events": 1
+        "distinct_events": 2
       }
     ],
     "c92f2b29d70f809962b3": [
@@ -20629,10 +21256,10 @@
         "distinct_events": 1
       },
       {
-        "cults_samples": 1,
+        "cults_samples": 2,
         "date": "2026-12-03",
         "direct_evidence_links": 0,
-        "distinct_events": 1
+        "distinct_events": 2
       }
     ],
     "f3ee1cfbbcc752a16c54": [
