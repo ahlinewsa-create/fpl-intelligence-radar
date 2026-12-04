@@ -1,5 +1,18 @@
 {
   "documents": {
+    "00252b47b6734b8e5279": {
+      "first_seen": "2026-12-04T14:39:33+00:00",
+      "image_type": "feed_preview",
+      "image_url": null,
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-04T13:17:52+00:00",
+      "source": "gematsu",
+      "summary": "The version 7.3 update for Genshin Impact, dubbed “The World She Loves,” will launch on … Source",
+      "title": "Genshin Impact Version version 7.3 update ‘The World She Loves’ launches December 16",
+      "url": "https://www.gematsu.com/2026/12/genshin-impact-version-version-7-3-update-the-world-she-loves-launches-december-16"
+    },
     "002f9d46c54dfe7c7697": {
       "analysis_status": "full_text",
       "candidate_count": 0,
@@ -847,6 +860,23 @@
       "summary": "Devolver Digital will publish 1HP STUDIO-developed steampunk kunai action platformer INARI: The Seven Daughters when … Source",
       "title": "Steampunk kunai action platformer INARI: The Seven Daughters to be published by Devolver Digital",
       "url": "https://www.gematsu.com/2026/12/steampunk-kunai-action-platformer-inari-the-seven-daughters-to-be-published-by-devolver-digital"
+    },
+    "1ad387a4c261ed9e4c3f": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-04T14:39:32+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/ELTA_HeroImage_1920x1080_Logo-4f0bd3e9fea92570cb2b.jpg",
+      "kind": "official",
+      "news_category": "collector",
+      "news_interest": 5,
+      "published_at": "2026-12-04T14:00:00+00:00",
+      "reviewed_at": "2026-12-04T14:39:34+00:00",
+      "source": "xbox_wire",
+      "summary": "Summary Elta: Defy All Gods launches on February 2, 2027 for XBOX Series X|S. Elta, your dragon-god companion, unlocks new paths in true Metroidvania fashion and helps you in combat with abilities like Grapple, Ice Bomb and Sun Beam. A free demo is available on XBOX Series X|S until January 5, and pre-orders include the Vanguard Armor cosmetic skin. What could tie flowing melee combat, tight platforming and Metroidvania-inspired navigation together? The easy answer is Elta: Defy All Gods , our new action-platformer slated for release on February 2, 2027. Or, more precisely, a single but crucial element of it: the dragon companion that will accompany you on your journey – named, as you might already have guessed, Elta. From the inspirations behind Elta’s design to their role in gameplay, here’s how Elta (the dragon) makes Elta (the game) a unique 3D Metroidvania. From Ancient God to Companion: The Birth of a Duo In this indie action-platformer, you play as Victus, an elite warrior-monk chosen by his space-faring tribe to find their lost god. When you find Elta, however, they’re imprisoned and in a diminished state, changing your mission: once you free them, you need to defeat their captors to find a way forward for your civilization. And your newfound companion will be key throughout the epic adventure you’re about to embark on. As you hone your skills and improve your abilities, Elta grows stronger too: together, you will rise in power to face the increasingly arduous challenges in your way – from demanding platforming sections to group brawls and multi-phase boss fights. Surprisingly for a science-fantasy game, one of the key inspirations behind this duo is Banjo-Kazooie : while it has a completely different, cartoonish tone, the 1998 game helped pave the way for buddy systems in platforming games. Following the same spirit, Elta stays right by your side, using their powers to shape your progression in both combat and exploration. The Key to Defying Gods? Having a Dragon in Your Toolkit. In classic Metroidvania fashion, Elta often acts as a key, a way to progress further and reach previously inaccessible areas. In the free demo, now available on XBOX Series X|S, you quickly encounter gaps too wide to jump over. After exploring a bit, Elta evolves and grows more imposing wings, allowing you to glide over longer distances – just enough to reach the other side. This approach lets us expand both your toolkit and the playable area as the game progresses. Here are a few examples: Grapple: Hook pockets of energy with Elta to fling yourself forward Ice Bomb: Freeze water, cogs or geysers to create platforms or unlock passageways Sun Beam: Let Elta fire a beam of concentrated solar energy to heat or burn obstacles Eltaport: Focus Elta’s energy to warp through space and time, teleporting you ahead More unlockable Elta abilities await in the full game In addition to this lock-and-key progression, Elta’s abilities are also very useful in combat, whether against groups of enemies or imposing bosses. Enemy groups often include Aberrant amplifiers, which are pockets of energy that can be targeted with elemental abilities to affect all foes – freezing them,",
+      "title": "Double Trouble: How Elta: Defy All Gods Brings Companion Action to Metroidvania",
+      "url": "https://news.xbox.com/en-us/2026/12/04/elta-defy-all-gods-brings-companion-action-to-metroidvania/"
     },
     "1aeca1e39132d43c4b89": {
       "analysis_status": "full_text",
@@ -1700,13 +1730,17 @@
       "url": "https://www.siliconera.com/granblue-fantasy-relink-endless-ragnarok-costume-dlc-roadmap-and-matchmaking-update-shared/"
     },
     "3635d7f15b8fbad20c9d": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-04T05:59:03+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/stranger-than-heaven-minami-trailer-shows-ados-character.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-03T23:00:00+00:00",
+      "reviewed_at": "2026-12-04T14:39:36+00:00",
       "source": "siliconera",
       "summary": "Sega released a new trailer for Stranger than Heaven that shows the Act 3: Minami period and highlights part of Ado’s performance as an original character during that period. The video begins with her meeting Makoto Daito, before looking at some of the other things we’ll experience during that time period in the game. It also gives a chance to hear her sing a little bit. Since we follow Daito throughout his life in the game, the Minami portion takes place in Osaka around 1943. This is when he’s starting to get into entertainment and interacting with different entertainers and singers. That’s how he meets Keiko Shirai, a character played by Ado in Stranger than Heaven . The trailer here shows that she’s singing wartime, patriotic songs (World War II is happening during this period.) Ado provides both the singing and speaking voice for this heroine. In addition to that Ado segment, we see Daito dealing with criminal activity again. This time, it’s the Italian Panetti Family that is operating in Japan. They are working with the Omi Alliance, according to this trailer, which we’ve seen as a major player in the Yakuza / Like a Dragon series. Here’s the full “ Stranger than Heaven Act 3: Minami Story Trailer” video . This is the third Stranger than Heaven trailer focusing on one of the Acts covering different periods of time in Daito’s life and locations where he lives. The first one was an Act 1: Kokura video that showed the start of this new RGG adventure set in 1915. The second was an Act 2: Kure feature that took place in 1929. Stranger than Heaven will come to the PS5, Xbox Series X, and PC on January 15, 2027. We may earn a commission if you purchase from certain links. Learn more here .",
       "title": "Stranger Than Heaven Minami Trailer Shows Ado’s Character",
@@ -2187,13 +2221,17 @@
       "url": "https://www.nintendolife.com/reviews/gamesir-nova-vision-controller-for-switch-1-and-2-unique-features-elevate-this-mid-range-pad"
     },
     "45cc736485856154ceab": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-04T05:59:03+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/ss-8cf2c5a3674763ef57f3329b49616194c643366e1920x1080.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-03T18:00:00+00:00",
+      "reviewed_at": "2026-12-04T14:39:36+00:00",
       "source": "siliconera",
       "summary": "There are two new characters in My Hero Academia: All’s Justice for players to use, with Mr. Principal Nezu being the latest bit of paid DLC and Shuichi “Spinner” Iguchi being added for free as part of patch 5.00 . The former costs $4.99, like all past add-ons, or can be gotten in the $24.99 Season Pass like all the other additional folks from the anime and manga . For the latter, you need to grab the update and unlock him. Nezu is unusual as he isn’t actually isn’t a human being whose Quirk makes him look like a mouse. Rather, he’s an actual mouse whose High Specs made him super smart, enhanced his senses, and allowed him the ability to talk. As such, when he fights, he uses technological devices to help with his attacks. You can use him basically immediately after buying the add-on. Meanwhile, Spinner is a League of Villains member. He has multiple Quirks, with his Gecko one altering his appearance to provide a lizard-like look and abilities and his body Bulk and Scalemail ones enhancing his strength and defense. You need to fight three battles in modes like Archives Battle, Free Battle, Story Mode, and Team Up Mission to unlock him after the patch. Here’s a new My Hero Academia: All’s Justice trailer showing how the Nezu DLC and Spinner free characters work after you get them. Prior to that, another version of Izuku Midoriya appeared as a paid DLC character. That was Izuku Midoriya Overlay Full Style, and it showed up right at the beginning of September 2026. My Hero Academia: All’s Justice can be found on the Switch 2 , PS5, Xbox Series X, and PC, and the Nezu and Spinner DLC characters are available now. We may earn a commission if you purchase from certain links. Learn more here .",
       "title": "My Hero Academia: All’s Justice Gets Principal Nezu and Spinner DLC",
@@ -2555,13 +2593,17 @@
       "url": "https://www.nintendolife.com/features/great-games-get-buried-all-the-time-will-mouse-work-devs-switch-2-gamble-pay-off"
     },
     "4fafc71e2af3ce76dfaf": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-04T05:59:03+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://assets.topics.apps-jp.nintendo.com/image/2026/12/01075743076628/1280/fb67e566df864685b5ceb51d011d1892.jpg",
       "kind": "official",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-04T01:03:48+00:00",
+      "reviewed_at": "2026-12-04T14:39:36+00:00",
       "source": "nintendo_jp",
       "summary": "",
       "title": "ニンテンドーeショップ新作ソフト情報 12/4（金）号。",
@@ -2730,13 +2772,17 @@
       "url": "https://www.nintendolife.com/news/2026/12/pokemon-champions-version-1-3-0-update-now-live-heres-every-pokemon-included"
     },
     "567cd91c2db247b4fd55": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-04T05:59:03+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://assets.topics.apps-jp.nintendo.com/image/2026/12/02082904658780/1280/aadff3145c764af19dfed2fe204c7519.jpg",
       "kind": "official",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-04T01:05:40+00:00",
+      "reviewed_at": "2026-12-04T14:39:35+00:00",
       "source": "nintendo_jp",
       "summary": "",
       "title": "クリスマスプレゼントや、お子さまへのプレゼントにおすすめの「マイマリオ」のグッズをご紹介。",
@@ -2875,6 +2921,19 @@
       "title": "Mario Kart World Has Been Updated To Version 1.9.1, Here Are The Full Patch Notes",
       "url": "https://www.nintendolife.com/news/2026/12/mario-kart-world-has-been-updated-to-version-1-9-1-here-are-the-full-patch-notes"
     },
+    "5aa6fb6aa8cfdcfd919c": {
+      "first_seen": "2026-12-04T14:39:33+00:00",
+      "image_type": "feed_preview",
+      "image_url": "https://images.nintendolife.com/86c8d41ac9461/small.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-04T14:00:00+00:00",
+      "source": "nintendo_life",
+      "summary": "G-O-T-Why? 'Cos I gotta. December is upon us and the GOTY cometh. The bulk of 2026's video games are now out the door, so it's time to think back on those releases from the early months that couldn't possibly have come out this year...No, that can't be right... *quick google ... blimey, it did. Read the full article on nintendolife.com",
+      "title": "Community: It's Time To Rate Your Favourite Switch 1 & 2 Games This Year",
+      "url": "https://www.nintendolife.com/news/2026/12/community-its-time-to-rate-your-favourite-switch-1-and-2-games-this-year"
+    },
     "5ab39393be714e8f085e": {
       "analysis_status": "full_text",
       "candidate_count": 0,
@@ -2951,6 +3010,19 @@
       "summary": "Bandai Namco promised the Digimon Alysion card game would launch on mobile devices in 2026, and now it is already available on Android and iOS storefronts. It is free on both the Apple App Store and Google Play . Those familiar with the existing Digimon TCG may find themselves able to more quickly pick this up due to the similarities. This update comes a bit out of nowhere. One of the last updates appeared at the very end of October 2026. That’s when Bandai Namco confirmed pre-registration is open. The last update on that front noted that due to over 450,000 people signing up , a new reward had been added. So if someone does start playing today, here’s what you should find waiting for you as a gift: BD-01 Ticket x 10 BD-02 Ticket x 10 BD-03 Ticket x 10 BD-04 Ticket x 10 BD1-02 Gemmon card x 1 BT1-010 Aguman (Alt-Art) card x 1 BT1-025 WarGreymon card x 1 BT1-044 Metal Garurumon card x 1 BT1-084 Omnimon card x 1 SEC Decryption Ticket x 1 Go Ad-Free With Siliconera+ View the site with no ads, be able to provide direct feedback about what we cover, and be automatically entered into our monthly PC game giveaway. Join Siliconera+ Bandai Namco also confirmed the first booster packs that will be available to buy in-game will be BD-01 New Evolution, BD-02 Ultimate Power, BD-03 Union Impact, and BD-04 Great Legend. People can also buy Deck Missions Unlock Keys to get missions to unlock Starter and Entry Decks for 250 DigiGems each. People can also pay 750 DigiGems for a Premium Battle Pass and 1,700 DigiGems for that pass with an EXP Bonus. Here’s the list of all the Deck Missions Unlock Keys available: Deck Missions Unlock Key [ST-01 GAIA RED] Deck Missions Unlock Key [ST-02 COCYTUS BLUE] Deck Missions Unlock Key [ST-03 HEAVEN’S YELLOW] Deck Missions Unlock Key [ST-04 GIGA GREEN] Deck Missions Unlock Key [ST-05 MACHINE BLACK] Deck Missions Unlock Key [ST-06 VENOMOUS VIOLET] Deck Missions Unlock Key [EN-01 GALLANTMON] Deck Missions Unlock Key [EN-02 BIYOMON] Deck Missions Unlock Key [EN-03 ULFORCEVEEDRAMON] Deck Missions Unlock Key [EN-04 IMPERIALDRAMON] Deck Missions Unlock Key [EN-05 GOMAMON] Deck Missions Unlock Key [EN-06 SHINEGREYMON] Deck Missions Unlock Key [EN-07 PALMON] Deck Missions Unlock Key [EN-08 DEVIMON & MYOTISMON] Deck Missions Unlock Key [EN-09 DIABOROMON] Digimon Alysion can be found on Android and iOS mobile devices worldwide, and samples of the original Digimon LIberator light novel and web comicit connects to can be found on the official website for this game. We may earn a commission if you purchase from certain links. Learn more here .",
       "title": "Digimon Alysion Card Game Debuts on Mobile Devices",
       "url": "https://www.siliconera.com/digimon-alysion-card-game-debuts-on-mobile-devices/"
+    },
+    "5bcdb30782fec7099eed": {
+      "first_seen": "2026-12-04T14:39:33+00:00",
+      "image_type": "feed_preview",
+      "image_url": null,
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-04T06:42:06+00:00",
+      "source": "gematsu",
+      "summary": "Seoul-based developer Offbeat has announced Doom Breaker, a roguelike action game based on the original … Source",
+      "title": "Doom Breaker roguelike action game announced for PS5, Xbox Series, Switch 2, and PC",
+      "url": "https://www.gematsu.com/2026/12/doom-breaker-roguelike-action-game-announced-for-ps5-xbox-series-switch-2-and-pc"
     },
     "5bd6272ceffa4c19c1da": {
       "_render_category": "other",
@@ -4332,13 +4404,17 @@
       "url": "https://www.nintendolife.com/news/2026/11/doug-bowser-apologises-to-the-haters-of-his-icky-ai-generated-thanksgiving-post"
     },
     "842f824def1ab309e608": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-04T05:59:03+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/hyluq9xwoaebac.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-03T17:00:00+00:00",
+      "reviewed_at": "2026-12-04T14:39:36+00:00",
       "source": "siliconera",
       "summary": "Nintendo announced a new Pokemon Pokopia event for the December and January holiday season called Delibird’s Gift Swap. An informative page is already live on the Japanese site and seems to involve means to celebrate Christmas and New Year’s Eve and Day with Pokemon. The first part of the event runs between December 11-26, 2026, while the second part takes place between December 26, 2026 and January 10, 2027 in the Switch 2 game . As is common with these events, like the most recent Applin one , things start with Delibird wandering around outside a Pokemon Pokopia Pokemon Center. After talking to the character, they set up shop inside. You then need to collect certain items to trade for the items they’ll sell to do things like set up new habitats. This time, we’ll need to head to Dream Islands to collect either red or white gifts to swap with Delibird for the items. During the first half of the event, there will be a Cooking Pot to get, place, and use. For the second part, there will be a Poke Ball-shaped fireworks platform that will set them off for the new year. A number of screenshots appeared on the Japanese site that showed what this event will look like: Go Ad-Free With Siliconera+ View the site with no ads, be able to provide direct feedback about what we cover, and be automatically entered into our monthly PC game giveaway. Join Siliconera+ Images via Nintendo It’s unknown if any Pokemon other than Delibird will appear as part of this event or what habitats could be available after getting the new furniture pieces. Last time, we got Applin and the whole evolutionary line for it. Pokemon Pokopia is available for the Nintendo Switch 2 and gets its first Delibird holiday event that celebrates Christmas on December 11, 2026. The second event that gets into New Year’s activities begins December 26, 2026. We may earn a commission if you purchase from certain links. Learn more here .",
       "title": "Pokemon Pokopia Delibird Events Appear for Christmas and New Year’s",
@@ -4405,13 +4481,17 @@
       "url": "https://www.gematsu.com/2026/11/team-cherry-presents-and-rohan-fraser-announce-mystery-puzzle-adventure-game-blokkan-secret-of-the-walking-city-for-pc"
     },
     "891546be51e377d887e5": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-04T05:59:03+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/ROBOBASH_2026_12-03-26_016.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-03T21:07:29+00:00",
+      "reviewed_at": "2026-12-04T14:39:36+00:00",
       "source": "gematsu",
       "summary": "Publisher Devolver Digital and developer Peculiar Pixels have re-revealed ROBOBASH, its Y2K London-set eight-player sandbox … Source",
       "title": "Y2K London-set eight-player sandbox party game BOTSU re-revealed as ROBOBASH",
@@ -4626,6 +4706,23 @@
       "summary": "Monster Hunter! Rayman! Xenoblade! More! Just because it's the last month of the year, it doesn't mean that the deluge of winter releases shows any sign of slowing down! Yes, December is yet another bumper month, packed with interesting releases, big and small, to keep us entertained over the holidays. Read the full article on nintendolife.com",
       "title": "Video: 12 Exciting New Games Coming To Switch 1 & 2 In December 2026",
       "url": "https://www.nintendolife.com/news/2026/11/video-12-exciting-new-games-coming-to-switch-1-and-2-in-december-2026"
+    },
+    "914d4b7a23d434b56cb8": {
+      "analysis_status": "full_text",
+      "candidate_count": 1,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-04T14:39:33+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/952145c5a1871/1280x720.jpg",
+      "kind": "press",
+      "news_category": "collector",
+      "news_interest": 5,
+      "published_at": "2026-12-04T06:25:00+00:00",
+      "reviewed_at": "2026-12-04T14:39:34+00:00",
+      "source": "nintendo_life",
+      "summary": "Have you been able to secure the Special Edition yet? Metroid Ravenous for the Switch 2 is almost here, and in the US this week, Nintendo surprised fans with a restock of the Special Edition. This version comes with a copy of the game, a SteelBook and amiibo figure for $119.99 . Read the full article on nintendolife.com",
+      "title": "Metroid Ravenous Special Edition Gets Restocked In The US, And It's Already Sold Out",
+      "url": "https://www.nintendolife.com/news/2026/12/metroid-ravenous-special-edition-gets-restocked-in-the-us-and-its-already-sold-out"
     },
     "915fe36586c4a2a57b02": {
       "analysis_status": "full_text",
@@ -5015,6 +5112,23 @@
       "summary": "Available in the 1st and 2nd Chapters. Trails in the Sky 1st Chapter has rolled out a new update this week, bumping it up to Version 1.0.8 on the Switch and Switch 2. It comes with several fixes and improvements for both versions of the game. As noted on the official patch notes page , in the graphics and performance settings, there's now to lock the graphics mode at 30fps on the Switch 2. Read the full article on nintendolife.com",
       "title": "Trails In The Sky Switch 2 Updates Add 30fps Lock Option In Graphics Mode",
       "url": "https://www.nintendolife.com/news/2026/11/trails-in-the-sky-switch-2-updates-add-30fps-lock-option-in-graphics-mode"
+    },
+    "9d92f8da75b2db4aab16": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-04T14:39:33+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/f8fc840ee2e58/1280x720.jpg",
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "reviewed_at": "2026-12-04T14:39:34+00:00",
+      "source": "nintendo_life",
+      "summary": "Mecha exciting. Well, we thought this might happen at some point. AdHoc Studio has announced that the beloved superhero drama Dispatch is getting a 'Season 2' follow-up. The team made the announcement at last night's 'Dispatch: Night Shift' event in Los Angeles, celebrating the game's one-year anniversary. Read the full article on nintendolife.com",
+      "title": "Dispatch Will Serve Up More Superhero Drama In Upcoming 'Season 2'",
+      "url": "https://www.nintendolife.com/news/2026/12/dispatch-will-serve-up-more-superhero-drama-in-upcoming-season-2"
     },
     "9e280f3b79f0b6306031": {
       "analysis_status": "full_text",
@@ -6164,13 +6278,17 @@
       "url": "https://www.nintendolife.com/news/2026/11/pokemon-winds-and-waves-release-date-speculation-rises-from-gap-in-anime-scheduling"
     },
     "c2118fe41523639cd08e": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-04T05:59:03+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://assets.topics.apps-jp.nintendo.com/image/2026/11/18073626501100/1280/d7fd094f3e0f414ab470ce56473ced2e.jpg",
       "kind": "official",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-04T01:04:33+00:00",
+      "reviewed_at": "2026-12-04T14:39:35+00:00",
       "source": "nintendo_jp",
       "summary": "",
       "title": "Nintendo Switch 2 で新たな狩猟の世界へ。『モンスターハンターワイルズ』が本日発売。 ※本作の対象年齢は「15歳以上」です。",
@@ -6951,6 +7069,19 @@
       "title": "PlayStation Plus Game Catalog for November: Death Stranding 2: On the Beach, Like a Dragon: Pirate Yakuza in Hawaii, Atomfall, Dragon Quest III HD-2D Remake and more",
       "url": "https://blog.playstation.com/2026/11/10/playstation-plus-game-catalog-for-november-death-stranding-2-on-the-beach-like-a-dragon-pirate-yakuza-in-hawaii-atomfall-dragon-quest-iii-hd-2d-remake-and-more/"
     },
+    "dac63ac71969e24fd779": {
+      "first_seen": "2026-12-04T14:39:33+00:00",
+      "image_type": "feed_preview",
+      "image_url": "https://images.nintendolife.com/898e53bece0e6/small.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-04T13:30:00+00:00",
+      "source": "nintendo_life",
+      "summary": "Yep, another one. This is your friendly reminder that the European eShop 'Cyber Deals' sale ends this Sunday (6th December), so you only have a couple of days left to make the most of the discounts in this one! Now, we know what you're thinking. Hold on, didn't Nintendo just have a sale on the European eShop? Yes, that is correct. But that was the Black Friday savings, and now it's time for Cyber Monday. Read the full article on nintendolife.com",
+      "title": "Guide: Last Chance To Check Out These 24 Great Games In Nintendo's 'Cyber Deals' eShop Sale (Europe)",
+      "url": "https://www.nintendolife.com/guides/last-chance-to-check-out-these-24-great-games-in-nintendos-cyber-deals-eshop-sale-europe"
+    },
     "dc2add945404ae0e9caa": {
       "_render_category": "gaming",
       "_render_rank": 2,
@@ -7158,13 +7289,17 @@
       "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/thief-the-dark-project-remastered-nintendo-switch-2-edition"
     },
     "e3a6934a6548e9f22e5a": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-04T05:59:03+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/screenshot-1.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-03T22:01:00+00:00",
+      "reviewed_at": "2026-12-04T14:39:36+00:00",
       "source": "siliconera",
       "summary": "The creature-collection RPG Cassette Beasts 2002 got a release date during the 2026 PC Gaming Show: Most Wanted. We’ll see the new game appear on both consoles and PCs on March 4, 2027. There’s also a new trailer showing off the game. Like the original title, Cassette Beasts 2002 involves finding ourselves in another world, collecting monsters based on different elements by recording them to cassettes, and exploring alongside companions we can befriend and romance. This time there are over 250 critters to collect and fuse, more beastforms, and 12 folks who are tamers like us. Here’s the latest Cassette Beasts 2002 release date trailer from YouTube : Go Ad-Free With Siliconera+ View the site with no ads, be able to provide direct feedback about what we cover, and be automatically entered into our monthly PC game giveaway. Join Siliconera+ A number of screenshots also appeared showing some of the different locations, characters we can collect, and individuals we’ll meet. One of also showed the trading element, with a Carcinogel and V-Petit swap depicted. Images via Raw Fury The original Cassette Beasts game showed up about four years ago . It launched on PCs first in April 2023, before coming to the Switch, Xbox One, and Xbox Series X around year later. This second one, while a follow-up, is a stand-alone adventure that doesn’t require prior knowledge from the original game to enjoy. The Cassette Beasts 2002 release date is March 4, 2027, and we’ll see the game on the Switch 2, PS5, Xbox Series X, and PC.",
       "title": "Cassette Beasts 2002 Release Date Set",
@@ -7469,6 +7604,19 @@
       "title": "Girls’ Frontline: The Lunasia Covenant launches in 2027",
       "url": "https://www.gematsu.com/2026/11/girls-frontline-the-lunasia-covenant-launches-in-2027"
     },
+    "ea2beb786a7530e97a89": {
+      "first_seen": "2026-12-04T14:39:33+00:00",
+      "image_type": "feed_preview",
+      "image_url": null,
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-04T14:00:00+00:00",
+      "source": "siliconera",
+      "summary": "We always knew that HoYoVerse decided it would put together its own take on the Animal Crossing formula with Petit Planet , but I suppose I didn’t expect the final game to also be so similar to Hello Kitty Island Adventure. It’s an opportunity to head to a new place. To socialize. To be creative. But it’s also a game that can be very driven when it comes to finding things to do and earning income for items, even more so than the initial builds I tested suggested. Petit Planet begins in the same fashion as Animal Crossing: New Horizons . After creating a character, we talk a bit with Loomix steward Mobai to pick a planet and start a new life as a cultivator there. Fellow employee Elsasani, who acts as something of a chauffeur, and Glenn, who manages on the on-planet store, then accompany you to one of two possible selections. As you complete initial quests, a Loomix Mart opens up, your planet gets registered with the Galactic Bazaar, and Trixie and Kookoo appear as intern broadcasters for news updates, and Mors shows up as an Omni-Gallery for bug, fish, and sea creature collections. Screenshots by Siliconera I mentioned in a past preview that Petit Planet feels more goal-oriented than Animal Crossing, what with Mobai and the Loomix-affiliated characters giving quests, NPCs having their own missions tied to them, and the unlocking of the new planet and ecosystem elements via the Luca Arbor tree. There are a number of systems in place to provide currency types and income, with some tied to crafting food recipes or furniture for a GrubHub sort of scheme or to fill Glenn’s shop demand. And, as a result of the Luca Arbor itself, we’re constantly unlocking new gameplay elements like farming, weather systems, and new kinds of flora and fauna. As for the Hello Kitty Island Adventure similarities, that comes up for the Petit Planet neighbor characters. They’re far more talkative and interactive than the folks who will show up in Animal Crossing , though we are determining where they live in the same way we did in that game. Here our interactions can consist of gifts, making the aforementioned DoorDash-style deliveries, and actual storyline quests and errands. As we do, we unlock stories tied to them and see actual progression of what different tiers of the relationship unlock. It’s very close to the way friendship works in Hello Kitty: Island Adventure , making the development feel rewarding for putting in the time to get to know them and adding extra embellishments that result in them feeling more realized as “people.” I will say that I am disappointed HoYoVerse decided to implement the AI character element in Petit Planet . Considering the creativity we’ve seen in the company’s past games, it’s especially disheartening. It is possible to disable it and any LLM reporting in the options. Still, I’m sad to see it and feels it mars the experience by making me question what might not be the result of genuine human creativity. AI-inclusion aside, the other thing that frustrates me sometimes is the Petit Planet mobile control scheme. I went through things on an iPad without a controller. The “hold to pickup many” function is frustrating in that your charact",
+      "title": "Petit Planet 1.0 Feels Like Animal Crossing and Hello Kitty Island Adventure",
+      "url": "https://www.siliconera.com/petit-planet-1-0-feels-like-animal-crossing-and-hello-kitty-island-adventure/"
+    },
     "ea69f60d6ea5b117fae9": {
       "_render_category": "gaming",
       "_render_rank": 2,
@@ -7650,6 +7798,23 @@
       "summary": "Takara Tomy announced it will end its WIXOSS trading card game in 2027. Things will close out with one final expansion that releases on February 27, 2027. The WIXOSS Ceremony and Party events will still take place on April 30, 2027, and that’s also the date when Selector Point System (SPS) exchanges will end. In the meantime, it is still possible to find and purchase past and current cards at stores and online . In WIXOSS, players use LRIG character trading cards to fight and become the DIVA, with the LRIG and SIGNI ones used to reduce an opponent’s health until you win the game. You put together a 40-card Main Deck and 12-card LRIG Deck. It gets a bit complex, and the official English guide explains how the two are used to deploy units along the battlefield lines and attack. In addition to original characters, themed ones based on folks like Blue Archive heroines and Nijisanji Vtubers appear. Takara Tomy didn’t offer an explanation as to why WIXOSS is ending. However, this announcement does come about a year after the English version was shut down. That ran until November 30, 2026 . As with the Japanese version, the company did still hold the last planned Final Official Grandprix as announced even with support ending. Go Ad-Free With Siliconera+ View the site with no ads, be able to provide direct feedback about what we cover, and be automatically entered into our monthly PC game giveaway. Join Siliconera+ The WIXOSS trading card game final expansion launches on February 27, 2027 in Japan ahead of final events and SPS exchanges on April 30, 2027. Support for and sales of the English version of the game ended on November 30, 2025. Anime adaptations such as Selector Infected WIXOSS are available worldwide , though they don’t seem to be streaming anywhere following the Funimation and Crunchyroll merger. There are also manga adaptations available in Japan. We may earn a commission if you purchase from certain links. Learn more here .",
       "title": "WIXOSS Trading Card Game Ending in Japan",
       "url": "https://www.siliconera.com/wixoss-trading-card-game-ending-in-japan/"
+    },
+    "eefedb502fb03577a651": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-04T14:39:33+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/fea471aac64cc/1280x720.jpg",
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-12-04T11:45:00+00:00",
+      "reviewed_at": "2026-12-04T14:39:34+00:00",
+      "source": "nintendo_life",
+      "summary": "Could it appear at The Game Awards? It's been such an exceptionally busy year, it's easy to forget that Resident Evil Requiem hit shelves back in February. Yet as we gradually approach the game's one year anniversary, there's still no sign of its upcoming DLC expansion. In a new interview with Capcom producer Masato Kumazawa, however, it seems the new content is \"progressing smoothly\" (thanks, Destructoid ). Read the full article on nintendolife.com",
+      "title": "Resident Evil Requiem's DLC Expansion Is \"Progressing Smoothly\"",
+      "url": "https://www.nintendolife.com/news/2026/12/resident-evil-requiems-dlc-expansion-is-progressing-smoothly"
     },
     "efc6f85ad4da590f67ce": {
       "analysis_status": "full_text",
@@ -8083,6 +8248,19 @@
       "title": "Video: Need A Break Between GTA Reviews? Watch Us Rave About Zelda's Switch 2 Changes",
       "url": "https://www.nintendolife.com/news/2026/11/video-need-a-break-between-gta-reviews-watch-us-rave-about-zeldas-switch-2-changes"
     },
+    "fc639a869108ab20d9d7": {
+      "first_seen": "2026-12-04T14:39:33+00:00",
+      "image_type": "feed_preview",
+      "image_url": "https://images.nintendolife.com/6fba00070dfef/small.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-04T10:15:00+00:00",
+      "source": "nintendo_life",
+      "summary": "What is this? A crossover episode? After drip-feeding us information on it for the last couple of weeks, Square Enix has today released its latest update for Octopath Traveler 0 to celebrate the game's first anniversary. The ver. 1.0.9.0 update launched today, and it's a really rather sweet one. In case you missed the teasers of it so far, the patch includes new resident characters for your town (including crossovers from Octopath Traveler : Champions of the Continent, Octopath Traveler II and The Adventures of Elliot ), high-difficulty Monster Arena battles, and a bunch of smaller tweaks besides. Read the full article on nintendolife.com",
+      "title": "New Octopath Traveler 0 Update Adds New Residents & More, Here Are The Full Patch Notes",
+      "url": "https://www.nintendolife.com/news/2026/12/new-octopath-traveler-0-update-adds-new-residents-and-more-here-are-the-full-patch-notes"
+    },
     "fc829cf76d135ac069a8": {
       "analysis_status": "full_text",
       "candidate_count": 0,
@@ -8438,6 +8616,14 @@
         "https://www.siliconera.com/review-hello-kitty-party-land-is-a-gentle-mario-party-style-game/"
       ],
       "title": "Review: Hello Kitty Party Land Is a Gentle Mario Party Style Game"
+    },
+    "fa63f2dff26d3941a075": {
+      "first_seen": "2026-12-04T06:25:00+00:00",
+      "id": "fa63f2dff26d3941a075",
+      "source_urls": [
+        "https://www.nintendolife.com/news/2026/12/metroid-ravenous-special-edition-gets-restocked-in-the-us-and-its-already-sold-out"
+      ],
+      "title": "Metroid Ravenous Special Edition Gets Restocked In The US, And It's Already Sold Out"
     }
   },
   "opportunities": {
@@ -14497,7 +14683,31 @@
     "864972983d0aac2574c7": {
       "aliases": [],
       "competition": {
-        "status": "not_checked"
+        "checked_at": "2026-12-04T14:39:39+00:00",
+        "contextual_name_candidates": 0,
+        "coverage": "multi_query_search_samples_only_no_visual_confirmation",
+        "listings": [],
+        "name_only_candidates": 0,
+        "queries": [
+          "Grave Seasons blind keychain"
+        ],
+        "queries_failed": 0,
+        "queries_successful": 1,
+        "query_reports": [
+          {
+            "query": "Grave Seasons blind keychain",
+            "sample_size": 2,
+            "search_total": 2,
+            "status": "sampled"
+          }
+        ],
+        "sample_limit": 20,
+        "sample_size": 2,
+        "schema_version": 3,
+        "search_total": null,
+        "similar_name_candidates": 0,
+        "status": "sampled",
+        "verified_exact_count": null
       },
       "demand_evidence": [],
       "design_hypothesis": {
@@ -14544,15 +14754,14 @@
       "score": {
         "blockers": [
           "demand_not_checked",
-          "competition_not_checked",
           "fdm_geometry_not_tested",
           "originality_not_reviewed"
         ],
         "confidence": 25,
         "coverage": {
-          "checked": 1,
+          "checked": 2,
           "dimensions": {
-            "competition": false,
+            "competition": true,
             "demand": false,
             "event": true,
             "fdm": false,
@@ -14563,8 +14772,8 @@
         "decision": "WATCH",
         "dimensions": {
           "competition": {
-            "sampled": null,
-            "status": "not_checked",
+            "sampled": 2,
+            "status": "sampled",
             "verified_exact_count": null
           },
           "concept": {
@@ -14596,6 +14805,63 @@
         "score_version": "evidence-gates-v3",
         "upper": null
       },
+      "score_history": [
+        {
+          "blockers": [
+            "demand_not_checked",
+            "competition_not_checked",
+            "fdm_geometry_not_tested",
+            "originality_not_reviewed"
+          ],
+          "confidence": 25,
+          "coverage": {
+            "checked": 1,
+            "dimensions": {
+              "competition": false,
+              "demand": false,
+              "event": true,
+              "fdm": false,
+              "timing": false
+            },
+            "total": 5
+          },
+          "decision": "WATCH",
+          "dimensions": {
+            "competition": {
+              "sampled": null,
+              "status": "not_checked",
+              "verified_exact_count": null
+            },
+            "concept": {
+              "status": "untested"
+            },
+            "demand": {
+              "independent_hosts": 0,
+              "levels": [],
+              "status": "not_checked"
+            },
+            "fdm": {
+              "geometry_tested": false,
+              "risk": "low_provisional",
+              "status": "preliminary_only"
+            },
+            "timing": {
+              "date_source": "not_checked",
+              "status": "unknown"
+            }
+          },
+          "lower": null,
+          "missing_factors": [
+            "gap",
+            "demand",
+            "fdm",
+            "timing"
+          ],
+          "notes": "Search samples and editorial news are not verified buying demand.",
+          "score_version": "evidence-gates-v3",
+          "upper": null
+        }
+      ],
       "source_kind": "press",
       "timing_precheck": {
         "date_source": "not_checked",
@@ -16177,6 +16443,137 @@
         "status": "unknown"
       }
     },
+    "9e44a2361069bbb91bbe": {
+      "aliases": [],
+      "competition": {
+        "checked_at": "2026-12-04T14:39:37+00:00",
+        "contextual_name_candidates": 0,
+        "coverage": "multi_query_search_samples_only_no_visual_confirmation",
+        "listings": [],
+        "name_only_candidates": 0,
+        "queries": [
+          "SteelBook and amiibo figure"
+        ],
+        "queries_failed": 0,
+        "queries_successful": 1,
+        "query_reports": [
+          {
+            "query": "SteelBook and amiibo figure",
+            "sample_size": 10,
+            "search_total": 10,
+            "status": "sampled"
+          }
+        ],
+        "sample_limit": 20,
+        "sample_size": 10,
+        "schema_version": 3,
+        "search_total": null,
+        "similar_name_candidates": 0,
+        "status": "sampled",
+        "verified_exact_count": null
+      },
+      "demand_evidence": [],
+      "design_hypothesis": {
+        "demand_evidence": "not_checked",
+        "derived_from_product_id": "64dc4fdb6ad38f0fde50",
+        "id": "16619ac23fdcb40b8544",
+        "kind": "collectible_display_base",
+        "originality": "requires_human_review",
+        "status": "untested",
+        "title": "Original display base for collectible figurines"
+      },
+      "discovery_date": "2026-12-04T14:39:34+00:00",
+      "discovery_note": "Discovered during article analysis",
+      "document_first_seen": "2026-12-04T14:39:33+00:00",
+      "event_id": "fa63f2dff26d3941a075",
+      "evidence": [
+        {
+          "excerpt": "s with a restock of the Special Edition. This version comes with a copy of the game, a SteelBook and amiibo figure for $119.99 . Read the full article on nintendolife.com. Metroid Raven",
+          "extraction_confidence": 0.6,
+          "extraction_method": "named_object_in_source",
+          "source_span": "a SteelBook and amiibo figure",
+          "type": "press_article",
+          "url": "https://www.nintendolife.com/news/2026/12/metroid-ravenous-special-edition-gets-restocked-in-the-us-and-its-already-sold-out"
+        }
+      ],
+      "fdm_precheck": {
+        "geometry_tested": false,
+        "reason": "hair, arms and details need real geometry",
+        "risk": "unknown",
+        "status": "preliminary_only"
+      },
+      "first_signal_date": "2026-12-04T06:25:00+00:00",
+      "id": "9e44a2361069bbb91bbe",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/952145c5a1871/1280x720.jpg",
+      "kind": "figurine",
+      "language": "en",
+      "last_changed": "2026-12-04T14:39:34+00:00",
+      "name": "SteelBook and amiibo figure",
+      "origin": "Metroid Ravenous Special Edition Gets Restocked In The US, And It's Already Sold Out",
+      "product_id": "64dc4fdb6ad38f0fde50",
+      "region": "global",
+      "rights_status": "unverified",
+      "score": {
+        "blockers": [
+          "demand_not_checked",
+          "fdm_geometry_not_tested",
+          "originality_not_reviewed"
+        ],
+        "confidence": 25,
+        "coverage": {
+          "checked": 2,
+          "dimensions": {
+            "competition": true,
+            "demand": false,
+            "event": true,
+            "fdm": false,
+            "timing": false
+          },
+          "total": 5
+        },
+        "decision": "WATCH",
+        "dimensions": {
+          "competition": {
+            "sampled": 10,
+            "status": "sampled",
+            "verified_exact_count": null
+          },
+          "concept": {
+            "status": "untested"
+          },
+          "demand": {
+            "independent_hosts": 0,
+            "levels": [],
+            "status": "not_checked"
+          },
+          "fdm": {
+            "geometry_tested": false,
+            "risk": "unknown",
+            "status": "preliminary_only"
+          },
+          "timing": {
+            "date_source": "not_checked",
+            "status": "unknown"
+          }
+        },
+        "lower": null,
+        "missing_factors": [
+          "gap",
+          "demand",
+          "fdm",
+          "timing"
+        ],
+        "notes": "Search samples and editorial news are not verified buying demand.",
+        "score_version": "evidence-gates-v3",
+        "upper": null
+      },
+      "source_kind": "press",
+      "timing_precheck": {
+        "date_source": "not_checked",
+        "status": "unknown"
+      }
+    },
     "a71d81ec42e1c68d48a8": {
       "aliases": [],
       "competition": {
@@ -17160,7 +17557,10 @@
     "c45d9ee3537ffa8cde38": {
       "aliases": [],
       "competition": {
-        "status": "not_checked"
+        "checked_at": "2026-12-04T14:40:01+00:00",
+        "query_attempts": 1,
+        "reason": "api_or_response_error",
+        "status": "failed"
       },
       "demand_evidence": [],
       "design_hypothesis": {
@@ -17227,7 +17627,7 @@
         "dimensions": {
           "competition": {
             "sampled": null,
-            "status": "not_checked",
+            "status": "failed",
             "verified_exact_count": null
           },
           "concept": {
@@ -17259,6 +17659,63 @@
         "score_version": "evidence-gates-v3",
         "upper": null
       },
+      "score_history": [
+        {
+          "blockers": [
+            "demand_not_checked",
+            "competition_not_checked",
+            "fdm_geometry_not_tested",
+            "originality_not_reviewed"
+          ],
+          "confidence": 25,
+          "coverage": {
+            "checked": 1,
+            "dimensions": {
+              "competition": false,
+              "demand": false,
+              "event": true,
+              "fdm": false,
+              "timing": false
+            },
+            "total": 5
+          },
+          "decision": "WATCH",
+          "dimensions": {
+            "competition": {
+              "sampled": null,
+              "status": "not_checked",
+              "verified_exact_count": null
+            },
+            "concept": {
+              "status": "untested"
+            },
+            "demand": {
+              "independent_hosts": 0,
+              "levels": [],
+              "status": "not_checked"
+            },
+            "fdm": {
+              "geometry_tested": false,
+              "risk": "unknown",
+              "status": "preliminary_only"
+            },
+            "timing": {
+              "date_source": "not_checked",
+              "status": "unknown"
+            }
+          },
+          "lower": null,
+          "missing_factors": [
+            "gap",
+            "demand",
+            "fdm",
+            "timing"
+          ],
+          "notes": "Search samples and editorial news are not verified buying demand.",
+          "score_version": "evidence-gates-v3",
+          "upper": null
+        }
+      ],
       "source_kind": "press",
       "timing_precheck": {
         "date_source": "not_checked",
@@ -20828,6 +21285,21 @@
         "ba047dd2a222f852067c"
       ]
     },
+    "64dc4fdb6ad38f0fde50": {
+      "active": true,
+      "aliases": [],
+      "event_ids": [
+        "fa63f2dff26d3941a075"
+      ],
+      "evidence_status": "source_backed_only",
+      "first_seen": "2026-12-04T14:39:36+00:00",
+      "id": "64dc4fdb6ad38f0fde50",
+      "kind": "figurine",
+      "name": "SteelBook and amiibo figure",
+      "opportunity_ids": [
+        "9e44a2361069bbb91bbe"
+      ]
+    },
     "657b2a95945703df1380": {
       "active": true,
       "aliases": [],
@@ -21411,6 +21883,13 @@
       "sha256": "1ee84f52b15842ae60395bf4c28061836a353e8ef5ad24118d72509d38e679b0",
       "status": "saved"
     },
+    "2026-12-04": {
+      "created_at": "2026-12-04T14:40:01+00:00",
+      "mode": "scheduled",
+      "path": "reports/2026-12-04.html",
+      "sha256": "59a4701169666c40834e30efeb7300383da100e800d615f22dd10549f7cf6d51",
+      "status": "saved"
+    },
     "manual:2026-11-19:44428789206:1": {
       "created_at": "2026-11-19T00:25:07+00:00",
       "mode": "manual",
@@ -21465,18 +21944,18 @@
   "source_health": {
     "community_placeholder": {
       "kind": "community",
-      "last_checked": "2026-12-04T05:59:03+00:00",
+      "last_checked": "2026-12-04T14:39:33+00:00",
       "source_name": "Authorized community feed (configure before enabling)",
       "status": "disabled"
     },
     "gematsu": {
       "error": null,
-      "etag": "W/\"e9eeb88fe220d8e82611809614621495\"",
+      "etag": "W/\"67dd4c0c1853ac339ca801ab00f64d71\"",
       "items_seen": 20,
       "kind": "press",
-      "last_checked": "2026-12-04T05:59:03+00:00",
-      "last_modified": "Fri, 04 Dec 2026 05:56:31 GMT",
-      "last_success": "2026-12-04T05:59:03+00:00",
+      "last_checked": "2026-12-04T14:39:33+00:00",
+      "last_modified": "Fri, 04 Dec 2026 14:36:34 GMT",
+      "last_success": "2026-12-04T14:39:33+00:00",
       "source_name": "Gematsu - Japanese Gaming Announcements",
       "status": "ok"
     },
@@ -21485,9 +21964,9 @@
       "etag": null,
       "items_seen": 25,
       "kind": "official",
-      "last_checked": "2026-12-04T05:59:02+00:00",
-      "last_modified": "Fri, 04 Dec 2026 05:45:08 GMT",
-      "last_success": "2026-12-04T05:59:03+00:00",
+      "last_checked": "2026-12-04T14:39:32+00:00",
+      "last_modified": "Fri, 04 Dec 2026 14:30:09 GMT",
+      "last_success": "2026-12-04T14:39:33+00:00",
       "source_name": "Nintendo Japan",
       "status": "ok"
     },
@@ -21496,9 +21975,9 @@
       "etag": null,
       "items_seen": 25,
       "kind": "press",
-      "last_checked": "2026-12-04T05:59:03+00:00",
+      "last_checked": "2026-12-04T14:39:33+00:00",
       "last_modified": null,
-      "last_success": "2026-12-04T05:59:03+00:00",
+      "last_success": "2026-12-04T14:39:33+00:00",
       "source_name": "Nintendo Life - Games and Merchandise",
       "status": "ok"
     },
@@ -21507,31 +21986,31 @@
       "etag": "\"6b817db6e37dc9e80871c866487da244\"",
       "items_seen": 10,
       "kind": "official",
-      "last_checked": "2026-12-04T05:59:02+00:00",
+      "last_checked": "2026-12-04T14:39:32+00:00",
       "last_modified": "Fri, 04 Dec 2026 01:14:03 GMT",
-      "last_success": "2026-12-04T05:59:02+00:00",
+      "last_success": "2026-12-04T14:39:32+00:00",
       "source_name": "PlayStation Blog",
-      "status": "ok"
+      "status": "ok_not_modified"
     },
     "siliconera": {
       "error": null,
-      "etag": "W/\"215e62775995edaf2f64d9f4830a3223\"",
+      "etag": "W/\"7382b02e24571d88d3ae39321be29484\"",
       "items_seen": 15,
       "kind": "press",
-      "last_checked": "2026-12-04T05:59:03+00:00",
-      "last_modified": "Fri, 04 Dec 2026 03:00:39 GMT",
-      "last_success": "2026-12-04T05:59:03+00:00",
+      "last_checked": "2026-12-04T14:39:33+00:00",
+      "last_modified": "Fri, 04 Dec 2026 14:00:17 GMT",
+      "last_success": "2026-12-04T14:39:33+00:00",
       "source_name": "Siliconera - Japanese Gaming and Merchandise",
       "status": "ok"
     },
     "xbox_wire": {
       "error": null,
-      "etag": "W/\"1bc79fa01df175eca95ab5224fa5863d\"",
+      "etag": "W/\"3447ed7ccfa0e302a7f1f4595c02117f\"",
       "items_seen": 10,
       "kind": "official",
-      "last_checked": "2026-12-04T05:59:02+00:00",
-      "last_modified": "Thu, 03 Dec 2026 17:00:00 GMT",
-      "last_success": "2026-12-04T05:59:02+00:00",
+      "last_checked": "2026-12-04T14:39:32+00:00",
+      "last_modified": "Fri, 04 Dec 2026 14:00:00 GMT",
+      "last_success": "2026-12-04T14:39:32+00:00",
       "source_name": "Xbox Wire",
       "status": "ok"
     }
@@ -22403,6 +22882,14 @@
         "distinct_events": 1
       }
     ],
+    "64dc4fdb6ad38f0fde50": [
+      {
+        "cults_samples": 1,
+        "date": "2026-12-04",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      }
+    ],
     "657b2a95945703df1380": [
       {
         "cults_samples": 1,
@@ -23053,7 +23540,7 @@
     ],
     "b5f53b1649d8cae422c9": [
       {
-        "cults_samples": 0,
+        "cults_samples": 1,
         "date": "2026-12-04",
         "direct_evidence_links": 0,
         "distinct_events": 1
