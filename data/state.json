@@ -187,6 +187,23 @@
       "title": "Indie Selects for December 2026: Unwrap Six Fresh Adventures (and More!)",
       "url": "https://news.xbox.com/en-us/2026/12/02/indie-selects-december/"
     },
+    "04c70fe36341ecd0b225": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-05T14:25:22+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/evangelion-delta-cross-reflections-booth-at-virtual-market-2026-winter.png",
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-12-04T19:00:03+00:00",
+      "reviewed_at": "2026-12-05T14:25:24+00:00",
+      "source": "siliconera",
+      "summary": "Hikky has revealed that Evangelion: Delta – Cross Reflections will have a presence at Virtual Market 2026 Winter. The upcoming XR game will be the primary feature of Pixelity’s booth at the digital event. When the event launches online on December 5, 2026, people will be able to enter via VRChat and find Pixelity’s booth as one of the ten company booths in Parareal Yokohama. The booth will be located near a bridge, and the Evangelion Unit 01 will stand behind it. In addition to an early hands-on look, the booth will feature an entry test where visitors have to correctly answer all quiz questions given. Those who manage to do so will be able to win a NERV UN ID card with a profile photograph featuring the avatar they use during the event. Image courtesy of Pixelity and Hikky Pixelity has been gradually promoting its upcoming Evangelion XR game worldwide. The company has held preview events not only in Japan and the US , but also in other cities across the world, such as Shanghai, China , and Frankfurt, Germany . Evangelion: Delta – Cross Reflections will be available in 2027. A special event booth based on the Evangelion XR game will appear at Virtual Market 2026 Winter, which takes place online on December 5-20, 2026.",
+      "title": "Evangelion Cross Reflections Appears in Virtual Market 2026",
+      "url": "https://www.siliconera.com/evangelion-cross-reflections-appears-in-virtual-market-2026/"
+    },
     "0588ceaeef4ec889a482": {
       "_render_category": "other",
       "_render_rank": 1,
@@ -554,6 +571,19 @@
       "title": "Ahead Of Demon Tides, The Original Demon Turf Is Getting A Switch 2 Edition",
       "url": "https://www.nintendolife.com/news/2026/12/ahead-of-demon-tides-the-original-demon-turf-is-getting-a-switch-2-edition"
     },
+    "0f4b8aa6633b5be287fa": {
+      "first_seen": "2026-12-05T14:25:22+00:00",
+      "image_type": "feed_preview",
+      "image_url": null,
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-04T14:40:17+00:00",
+      "source": "gematsu",
+      "summary": "Sanitarium Enhanced, a modernized and improved version of DreamForge Intertainment’s award-winning 1998 cult horror adventure … Source",
+      "title": "Sanitarium Enhanced launches December 15 for PS5, Xbox Series, PS4, and PC, shortly after for Switch",
+      "url": "https://www.gematsu.com/2026/12/sanitarium-enhanced-launches-december-15-for-ps5-xbox-series-ps4-and-pc-shortly-after-for-switch"
+    },
     "0ffa51d254bb9417313b": {
       "_render_category": "other",
       "_render_rank": 0,
@@ -736,6 +766,19 @@
       "summary": "It’s been a year filled with excellent games. Long-awaited sequels, new blockbusters, must-play indies and more. To celebrate those releases, and the talent behind them, we’re announcing the PS Blog Game of the Year nominees for 2026. These shortlists highlight not only the best games of the year, but also the amazing work of creatives across multiple disciplines: art direction, audio design, story, and many more. Ultimately those chosen to walk away with the top nods across each category will be decided by you. Cast your vote in any of the 19 categories below before the polls close to help your favorite games receive recognition, with the titles earning the majority of votes by the time polls close will be recognized with Bronze, Silver, Gold, and Platinum PS Blog trophies when we reveal the results in a few weeks. You’ve also the choice via the write-in option in each to add a title that, for you, best represents that category this year. As ever, there are some guidelines regards the categories and their nominees: Cutoff for inclusion in this year’s awards is November 30. Any game released after this date is eligible for next year’s awards. Best Ongoing Game includes titles released in previous years, but which have seen new, large-scale content or game-changing updates drop during 2026. Best Rerelease refers to games that have been upgraded, ported, or remastered but are otherwise similar to their original game. This category does not include remakes of older titles, which are eligible in other categories. If a title won a Platinum Trophy in the Most Anticipated category any previous year, it won’t be eligible for inclusion this year to allow other titles a chance to shine. So, cast your vote in the polls below to support your favorite games and developers. Don’t delay though: voting closes next Wednesday, December 9 at 23.59pm PT. Good luck to all the nominees! Best New Character Best Story Best Graphical Showcase Best Art Direction Best Audio Design Best Soundtrack Best Accessibility Features Best Use of DualSense Best Rerelease (Remaster) Best Multiplayer Experience Best Ongoing Game Best Expansion Best Sports Game Best Independent Game Best PS VR2 Game Best PS4 Game Best PS5 Game Studio of the Year Most Anticipated Game of 2027 and Beyond",
       "title": "PlayStation Blog Game of the Year Awards 2026: nominees announced, voting polls open",
       "url": "https://blog.playstation.com/2026/12/01/playstation-blog-game-of-the-year-awards-2026-nominees-announced-voting-polls-open/"
+    },
+    "164ffe0098810f3cb201": {
+      "first_seen": "2026-12-05T14:25:22+00:00",
+      "image_type": "feed_preview",
+      "image_url": "https://images.nintendolife.com/c05864c773e5e/small.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-05T10:00:00+00:00",
+      "source": "nintendo_life",
+      "summary": "Train is beauty. As one Daniel Craig once so exhaustedly said, \"Ladies and gentlemen, the weekend\". It was a rather busy one in Nintendo Land this week, as we rejoiced at hearing Kirby and the World Beyond 's release date , got excited over its new set of tie-in Joy-Con , and then felt thoroughly disappointed to learn that it would all be coming out on a Game-Key Card . Read the full article on nintendolife.com",
+      "title": "Talking Point: What Are You Playing This Weekend? (5th December)",
+      "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-5th-december"
     },
     "1786cc2fe0d26101b900": {
       "analysis_status": "full_text",
@@ -1224,6 +1267,36 @@
       "title": "The Zelda Movie Had A Hard Time Finding Link, Even After A \"Massive Search\" Worldwide",
       "url": "https://www.nintendolife.com/news/2026/12/the-zelda-movie-had-a-hard-time-finding-link-even-after-a-massive-search-worldwide"
     },
+    "21ea8dd90bc3ea23d2b0": {
+      "first_seen": "2026-12-05T14:25:21+00:00",
+      "image_type": "feed_preview",
+      "image_url": null,
+      "kind": "official",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-04T23:00:00+00:00",
+      "source": "xbox_wire",
+      "summary": "Summary Out today on XBOX Series X|S with a 10% discount. Play solo or in online co-op with up to four players. Learn how the Machine, your base on wheels, went through four visual redesigns to reach perfection. I’m Jakub Zieliński, CEO of Grape Pickers, an indie studio based in Poland. In Survival Machine , you play solo or with up to three friends in online co-op. You explore a semi-procedural world, gather resources, craft gear, and build defenses. Your base is the Machine: a giant wheeled vehicle that acts as your shelter, workshop, and transport. At night, zombie hordes attack from all sides, and you defend the vehicle from its roof with bows, firearms, cannons, and traps. Building the Machine meant going through four visual redesigns, rebuilding the interior for every version, and dealing with the bugs that happen when your entire base drives around. Here is how that process went. Four Looks for One Machine We went through four visual versions of the Machine before it looked and felt right. The first version in the engine was basically a flat, dark deck with a smokestack and a ladder on the side. It didn’t look great, and players needed more deck space to build their own structures. We also wanted the Machine to feel massive before anyone placed a single wall on it. The second version looked like a steam train: two towers on top of a long hull, large spoked wheels connected by a coupling rod, and rows of smaller wheels at the back. Those moving drive rods looked cool in motion, but they made the Machine look too much like a train stuck on tracks. Neither our team nor our playtesters liked that direction. The second version, which looked like a steam train The third version got us much closer to the final design. We added wide windows to the towers and replaced the train wheels with heavy armored tires. That finally turned the Machine into the all-terrain vehicle we had planned from the start: a base that could drive anywhere on its own. The fourth version kept that shape and added the final colors, headlights, and orange smokestacks. The third version, untextured When Your Base Drives Away Putting your base on wheels created a few strange bugs. Here are three that our testers found in the summer of 2024. One tester deliberately walked under the front wheels of the moving Machine to see what would happen. Instead of getting hit, the character clipped inside the wheel and walked along without taking any damage. We fixed it, and now the wheel pushes players forward without hurting them. A player inside the Machine’s wheel, development build Another tester started climbing a ladder while the Machine was driving. The character froze mid-climb, and the Machine simply drove off without them. That report came in on June 21, 2024, and we fixed it the same day. A player left behind at the Machine’s ladder, development build Night is when the Machine matters most. Zombies have to climb the hull to reach you on the roof, and in one build they played their climbing animation a full meter away from the hull, clawing at empty air next to the Machine. We fixed that bug five days after it was reported. Zombies climbing a meter away from the hull, develo",
+      "title": "Survival Machine Arrives on XBOX: How We Built a Base on Wheels",
+      "url": "https://news.xbox.com/en-us/2026/12/04/survival-machine-arrives-on-xbox/"
+    },
+    "22bc22f1bd19821beda7": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-05T14:25:21+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Hero_F-fae3ed38a1a7da01d0c2.jpg",
+      "kind": "official",
+      "news_category": "collector",
+      "news_interest": 5,
+      "published_at": "2026-12-04T17:00:00+00:00",
+      "reviewed_at": "2026-12-05T14:25:23+00:00",
+      "source": "xbox_wire",
+      "summary": "Looking for the right gift for the player in your life? This year’s guide has something for every kind of gamer and every budget. You’ll find deals on custom controllers with XBOX Design Lab, limited editions inspired by Gears of War: E-Day and Forza Horizon 6 , and Designed for XBOX headsets, storage and charging gear from our partners. XBOX also turned 25 this year, so we’ve included anniversary gear for fans. You can surprise someone on your list or pick up something for your own setup. Happy holidays from all of us at XBOX. Gears of War: E-Day Design Lab Controller Shopping for a Gears fan this year? Build them a controller that’s unmistakably theirs with the Gears of War: E-Day Limited Edition with XBOX Design Lab . The custom top case has exclusive artwork by heavy metal illustrator Luke Preece: a skull on top of crossed Lancers, with more skulls and battle-worn details from the war between the COG and the Locust Horde. You can add metallic triggers and a D-pad, rubberized grips and a personal engraving. Give the gritty gift to a Gears fan who’s ready to take on the grubs. Want to add even more gears to your setup? Pair with the 8BitDo Ultimate Charging Dock for XBOX Controllers – Gears of War: E-Day. For our mouse and keyboard users, check out the 8BitDo Retro 87 Keyboard & Retro R8 Mouse – Gears of War: E-Day | 8BitDo . Inspired by the war-torn world of Gears of War, this special edition transforms the keyboard and mouse with the visual language of Emergence Day.From the chaos of the Locust emergence to the fight for survival, every detail pays tribute to the Emergence. XBOX Nano Controller Big play comes in a small package. Meet the XBOX Nano Controller, our newest and smallest XBOX controller yet. Compact, portable and easy to gift, Nano brings familiar XBOX controls to a smaller form factor made to play in more places. Find it this holiday at Microsoft.com and authorized retailers. And for those shopping for a new TV, select Samsung TVs come with an XBOX Nano Controller and two months of XBOX Game Pass Ultimate for new members through January 17. Designed for XBOX 25 th Anniversary Collection Give the gift of 25 years of XBOX with the Designed for XBOX 25th Anniversary Collection . A festive lineup inspired by the iconic colors of XBOX that have defined 25 years of play. Upgrade your PC setup with the Razer Basilisk V3 Pro 35K mouse paired with the Razer BlackWidow V4 75% keyboard and enjoy immersive sound with the Razer Hammerhead V3 X HyperSpeed earbuds. Keep your X25 controller powered up with the matching 8Bitdo Ultimate charging Dock X25 Special Edition . Or game on the go with the collectable Backbone Pro XBOX 25th Anniversary Edition or translucent green GameSir X5 Lite for XBOX . Lastly, need something to carry all of your amazing merch? Take it to go with the official XBOX 25 th anniversary PowerA XBOX Sling Bag . Designed for XBOX Cozy Collection Cozy gifts for every gamer on your list. Make their setup a little more magical this season with the Designed for XBOX Cozy collection. Add warmth to their PC setup with the 8BitDo Retro 87 Forest Wonder keyboard and matching Retro R8 mouse , or make a splash with the Ultimate 3 ",
+      "title": "Gear Up For The Holidays With XBOX Accessories",
+      "url": "https://news.xbox.com/en-us/2026/12/04/designed-for-xbox-holiday-gift-guide-2026/"
+    },
     "22c4dd022575e0306430": {
       "analysis_status": "full_text",
       "candidate_count": 0,
@@ -1603,6 +1676,23 @@
       "summary": "",
       "title": "「Hello! インディー」ソニックたちと力を合わせてゴールを目指せ『SONIC PICO PARK』",
       "url": "https://www.nintendo.com/jp/topics/article/5280ccbd-f23c-4820-8cbb-6f1e9bdf5998"
+    },
+    "2ebd1ee7d2e03f4b8baa": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-05T14:25:22+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/9de88e194254e/1280x720.jpg",
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-12-05T06:05:00+00:00",
+      "reviewed_at": "2026-12-05T14:25:24+00:00",
+      "source": "nintendo_life",
+      "summary": "Its online services shut down later this month. After more than seven years of battles, the fighting game Power Rangers: Battle for the Grid is getting delisted from the Switch eShop and every other digital storefront today. The game's online services will also be shut down on 31st December 2026 . In nWay's surprise announcement today, it noted how the timing of the game's removal \"may vary per platform\". This will also include the removal of \"all of its DLC\". When the game's online shut down follows later this month, it will include the discontinuation of ranked and casual matchmaking, online lobbies, crossplay, and leaderboards. Read the full article on nintendolife.com",
+      "title": "PSA: Power Rangers: Battle For The Grid Is Getting Delisted From The eShop Today",
+      "url": "https://www.nintendolife.com/news/2026/12/psa-power-rangers-battle-for-the-grid-is-getting-delisted-from-the-eshop-today"
     },
     "2f45296c2c22e957c36d": {
       "first_seen": "2026-11-19T00:31:30+00:00",
@@ -2065,6 +2155,19 @@
       "summary": "He's apparently still working at \"full throttle\". As we reflect on 25 years of Super Smash Bros. Melee , it seems game director Masahiro Sakurai is taking a moment to remind everyone that Kirby Air Riders has now been available for a year. As highlighted by Sakurai on social media , the Switch 2 exclusive is officially one year old as of this week. It's received multiple updates since launch and Nintendo recently rolled out the last two amiibo. Read the full article on nintendolife.com",
       "title": "Sakurai Celebrates Kirby Air Riders' First Anniversary And Seemingly Ponders His Future As A Game Creator",
       "url": "https://www.nintendolife.com/news/2026/11/sakurai-celebrates-kirby-air-riders-first-anniversary-and-seemingly-ponders-his-future-as-a-game-creator"
+    },
+    "3ed9f91e7890931ed097": {
+      "first_seen": "2026-12-05T14:25:22+00:00",
+      "image_type": "feed_preview",
+      "image_url": "https://images.nintendolife.com/39e81fca7318b/small.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-05T02:30:00+00:00",
+      "source": "nintendo_life",
+      "summary": "Here's what the critics had to say. Xenoblade Chronicles 3 officially arrived on the Switch 2 this week, and this paid upgrade comes loaded with a new mythical hero, new mode, improved resolution and performance, and additional voice dialogue. Alongside a bunch of reviews and impressions, we've shared our own thoughts, and while it's a great experience, admittedly, we're not so sure about the Heroes' Vault. Here's what we had to say: Read the full article on nintendolife.com",
+      "title": "Round Up: The First Impressions Of Xenoblade Chronicles 3 - Switch 2 Edition Are In",
+      "url": "https://www.nintendolife.com/news/2026/12/round-up-the-first-impressions-of-xenoblade-chronicles-3-switch-2-edition-are-in"
     },
     "418336a5af94c51e7d3c": {
       "analysis_status": "full_text",
@@ -2873,6 +2976,19 @@
       "summary": "Funghi Days, the newly announced console game celebrating the 15th anniversary of the Nameko / Source",
       "title": "Funghi Days launches April 22, 2027 for Switch 2",
       "url": "https://www.gematsu.com/2026/12/funghi-days-launches-april-22-2027-for-switch-2"
+    },
+    "5917d31be2f783716dc0": {
+      "first_seen": "2026-12-05T14:25:22+00:00",
+      "image_type": "feed_preview",
+      "image_url": null,
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-12-04T16:00:00+00:00",
+      "source": "siliconera",
+      "summary": "HoYoVerse shared a release date for the 7.3 Genshin Impact update and Tsaritsa Anastasya banner. Both the patch and Cryo Archon playable character will launch on December 16, 2026. There are also three codes to use in-game on December 4, 2026 in honor of the occasion for 300 total Primogems, which are “CRYOARCHONAFS,” THEHEADMAID,” and “THEWORLDSHELOVES.” As expected, the 7.3 update will pick up from the cliffhanger in 7.2. We’ll learn more about the nature of the world again and how the different Archons and heroes will respond to the latest dilemma facing Teyvat. The new Archon Quest is called “To a Dawn Unstained,” and it will also involve boss fights against Chimeric Shellspinner and Matrix of Eternally Transcendent Algorithms. We’ll also see two new characters the second the patch arrives on December 16, 2026. That’s when the Snezhnaya Tsaritsa Anastasya and Danica five-star banners will appear. The former is the Cryo Archon and uses a bow to attack. The latter is her maid and an Electro unit who uses a Claymore and can shield. The second half of the update will involve rerun banners of Hexenzirkel member Nicole “N” Reeyn and the Knights of Favonius Grand Master Varka . Here’s the trailer for the update. It does feature spoilers for the story so far, if you haven’t been keeping up. The new events for 7.3 also got their own dedicated video showing what to expect. The Wind’s Refrain, the Flower’s Name is the main activity, but some others will also appear during this latest version of the game. Finally, here’s the full Special Program for 7.3. Members of the development team talk about what’s happening during it. Genshin Impact is on the PS5, Xbox Series X, PC, and mobile devices, and the Tsaritsa Anastasya and 7.3 update arrive on December 16, 2026.",
+      "title": "Genshin Impact Gets Tsaritsa in 2 Weeks With 7.3",
+      "url": "https://www.siliconera.com/genshin-impact-gets-tsaritsa-in-2-weeks-with-7-3/"
     },
     "59b32c69a1b2009f75c3": {
       "analysis_status": "full_text",
@@ -3764,6 +3880,19 @@
       "title": "Boat Man Sets Sail in Mega Man: Dual Override",
       "url": "https://www.siliconera.com/boat-man-sets-sail-in-mega-man-dual-override/"
     },
+    "70b2a5b77648042c837c": {
+      "first_seen": "2026-12-05T14:25:22+00:00",
+      "image_type": "feed_preview",
+      "image_url": "https://images.nintendolife.com/5b81d0178f3c2/small.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-04T16:45:00+00:00",
+      "source": "nintendo_life",
+      "summary": "Gotta get those Christmas sales. Nintendo and financial technology firm Klarna have today announced a new partnership to bring more flexible payment options to customers in the US and Canada. With Christmas around the corner, the companies will be offering customers the option to split their purchase of a Switch 2 console into four interest-free payments. For larger purchases such as the Switch 2 + Mario Kart World bundle, additional financing options will be available. For this, terms will be presented upfront and will likely include interest fees. Read the full article on nintendolife.com",
+      "title": "Nintendo Introduces Flexible Payment Options For Switch 2 Purchases (US & Canada)",
+      "url": "https://www.nintendolife.com/news/2026/12/nintendo-introduces-flexible-payment-options-for-switch-2-purchases-us-and-canada"
+    },
     "712dcb0f55b570a5f0b0": {
       "first_seen": "2026-11-19T00:31:30+00:00",
       "image_type": "feed_preview",
@@ -3905,6 +4034,19 @@
       "title": "Grave Seasons Physical Release Launches Alongside The Cutest, Roundest Merch",
       "url": "https://www.nintendolife.com/news/2026/12/grave-seasons-physical-release-launches-alongside-the-cutest-roundest-merch"
     },
+    "7458cf288b0d193df7ca": {
+      "first_seen": "2026-12-05T14:25:22+00:00",
+      "image_type": "feed_preview",
+      "image_url": null,
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-12-04T17:00:00+00:00",
+      "source": "siliconera",
+      "summary": "Following the Final Fantasy XIV Letter From the Producer Live XCIV , Square Enix revealed the official FFXIV Evercold PC Benchmark Tool with character creator and when we can download it. It will be available via the official site starting on December 7, 2026. ( The Dawntrail Benchmark is still there now.) You won’t need an active subscription to test and see if your PC will be able to handle the expansion. This one will also support 5.1 channel surround sound and up to 4K resolution, just like the last one. The FFXIV Evercold Benchmark Tool will look familiar if you’ve ever used one of these programs before to check if your PC can handle Final Fantasy XIV . In addition to the test, it involves a character creator. You can import your own character or make a new one that can be exported. When you run the test, it will check things like your CPU, GPU, and OS to see if your system can handle the MMORPG. You’ll also see some cutscenes and be able to test graphics presets. You’ll also get a score once the benchmark finishes running that judges performance. A trailer is live now that goes over some of the scenes we’ll see and announce the upcoming FFXIV Benchmark Tool once it is available to download. It mainly showcases some cutscenes taken from the expansion that we should see once we test out the software on a PC. Final Fantasy XIV is out now on the Switch 2, PS4, PS5, Xbox Series X, and PC. The FFXIV Evercold expansion comes to every platform on February 23, 2027, but the official PC benchmark tool with character creator will be available to download on December 7, 2026. We may earn a commission if you purchase from certain links. Learn more here .",
+      "title": "FFXIV Evercold PC Benchmark Tool Download Date Set",
+      "url": "https://www.siliconera.com/ffxiv-evercold-pc-benchmark-tool-download-date-set/"
+    },
     "749c676fe62b40775092": {
       "first_seen": "2026-12-04T05:59:03+00:00",
       "image_type": "feed_preview",
@@ -3974,6 +4116,23 @@
       "title": "Nintendo Storeでホリデーキャンペーンを開催中。ダウンロードソフトを手渡しでプレゼントできる「ダウンロード版ギフトセット」も。",
       "url": "https://www.nintendo.com/jp/topics/article/4a65892c-ff07-4760-aae5-36c23f24b7dd"
     },
+    "7562aa2b6ada99cf6b6b": {
+      "analysis_status": "full_text",
+      "candidate_count": 1,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-05T14:25:22+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/9ba5fff5f265a/1280x720.jpg",
+      "kind": "press",
+      "news_category": "collector",
+      "news_interest": 5,
+      "published_at": "2026-12-05T01:15:00+00:00",
+      "reviewed_at": "2026-12-05T14:25:23+00:00",
+      "source": "nintendo_life",
+      "summary": "Available now at Pokémon Centers in Japan. Pokémon Winds & Waves will introduce a new generation of Pokémon, and as usual, you can expect all sorts of merchandise to follow. With this in mind, The Pokémon Company has this week announced plush toys based on the three new starters - Browt (Grass), Pombon (Fire) and Gecqua (Water). Read the full article on nintendolife.com",
+      "title": "Pokémon Winds & Waves Starter Pokémon Plush Revealed, Worldwide Release Confirmed",
+      "url": "https://www.nintendolife.com/news/2026/12/pokemon-winds-and-waves-starter-pokemon-plush-revealed-worldwide-release-confirmed"
+    },
     "766c706f55239cba6168": {
       "analysis_status": "full_text",
       "candidate_count": 0,
@@ -4003,6 +4162,23 @@
       "summary": "Dragon Quest Monsters: The Withered World for PlayStation 5, Xbox Series, Switch 2, Switch, and … Source",
       "title": "This Week’s Japanese Game Releases: Dragon Quest Monsters: The Withered World, Monster Hunter Wilds for Switch 2, more",
       "url": "https://www.gematsu.com/2026/11/this-weeks-japanese-game-releases-dragon-quest-monsters-the-withered-world-monster-hunter-wilds-for-switch-2-more"
+    },
+    "77b3485980f2a3679b47": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-05T14:25:22+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/screenshot-2026-12-03-at-102121pm.png",
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-12-04T20:00:00+00:00",
+      "reviewed_at": "2026-12-05T14:25:24+00:00",
+      "source": "siliconera",
+      "summary": "There will be a sequel to Dispatch as Season 2 is now confirmed. It came up during the Dispatch : Night Shift concert that was held at Avalon Hollywood in Los Angeles, California on December 3, 2026. There’s no release window for it yet. Because this is such a recent development and reveal, AdHoc Studio didn’t share too many details about what to expect yet. Aaron Paul was part of this reveal and will reprise his role as Robert “Mecha Man Blue” Robertson III in the game. This will also be a direct continuation of the first adventure so, if you did play the first Dispatch your save will influence the story in the sequel. Critical Role, which is working on the animated series and other tie-ins, will still be involved with this new entry too. However, a few important decisions weren’t revealed. We don’t know platforms for this installment yet. It appeared on all current generation ones and the Switch the first time around. AdHoc also didn’t note if it will be episodic. When the game first appeared on the PS5 and PC, we basically got two episodes at a time. So the first two showed up on October 22, 2025, then we got the next two on October 29, 2025, and so on until all eight were available. We’ve seen a lot of activity around Dispatch this year. Both Switch and Switch 2 versions of the game showed up in January 2026. Then, the Xbox Series X launch happened in July 2026. Next up is a mobile release. The adventure will be on Android and iOS devices starting on December 9, 2026. Dispatch is out on the Switch, Switch 2, PS5, Xbox Series X, and PC, devices worldwide, and the sequel Dispatch Season 2 is in development for unspecified platforms. The mobile version of the original game launches on Android and iOS devices on December 9, 2026.",
+      "title": "Dispatch Season 2 Sequel in Development",
+      "url": "https://www.siliconera.com/dispatch-season-2-sequel-in-development/"
     },
     "77f168689ad3252cc332": {
       "first_seen": "2026-11-26T15:21:10+00:00",
@@ -4222,6 +4398,23 @@
       "summary": "A worthy Rayturn? After being hit with a little delay earlier this year, Rayman Legends Retold finally launches tomorrow. With just one day to go until we can all get our hands on the remake and find out what Ubisoft has done to mix things up, the reviews have started to come in, so we can get an idea of what to expect. Read the full article on nintendolife.com",
       "title": "Round Up: The Reviews Are In For Rayman Legends Retold",
       "url": "https://www.nintendolife.com/news/2026/12/round-up-the-reviews-are-in-for-rayman-legends-retold"
+    },
+    "7b9e0669931b43eafe8c": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-05T14:25:21+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://blog.playstation.com/tachyon/2026/12/9e314a6bdb284d29e661e1e1b9589eea0d5fae6d.png",
+      "kind": "official",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-12-04T17:00:05+00:00",
+      "reviewed_at": "2026-12-05T14:25:24+00:00",
+      "source": "playstation_blog",
+      "summary": "Last week, we asked you to jump high in your favorite games using #PSshare #PSBlog for a chance to be featured. Here are this week’s highlights: call_me_xavii shared Leon riding through the sky in Resident Evil Requiem itsaPinky_fn shared their character jumping against a bright backdrop in Fortnite Gib84G shared Astro leaping over lava wearing a Gran Turismo suit in Astro Bot Shogun_Spider shared Dylan jumping in front of a Resonant location in Control Resonant AkiraAoyama_VP shares Kena jumping over foliage in Kena: Bridge of Spirits John_Varela_R shares Aloy jumping and gliding through a Cauldron in Horizon Forbidden West Search #PSshare #PSBlog on Twitter or Instagram to see more entries to this week’s theme, or be inspired by other great games featuring Photo Mode . Want to be featured in the next Share of the Week? THEME: Grand Theft Auto VI SUBMIT BY: 11:59 PM PT on December 9, 2026 Next week, share moments exploring Leonida in Grand Theft Auto VI using #PSshare #PSBlog for a chance to be featured.",
+      "title": "Share of the Week: Jump",
+      "url": "https://blog.playstation.com/2026/12/04/share-of-the-week-jump/"
     },
     "7c778a78605576356afb": {
       "first_seen": "2026-11-20T01:56:55+00:00",
@@ -4617,6 +4810,23 @@
       "title": "Shinovi Nexus: Senran Kagura Delayed, Pachislot Announced",
       "url": "https://www.siliconera.com/shinovi-nexus-senran-kagura-delayed-pachislot-announced/"
     },
+    "8e5d4f4b855cc47918ea": {
+      "analysis_status": "full_text",
+      "candidate_count": 3,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-05T14:25:22+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/frieren-and-himmel-espresto-figures-wear-matching-flower-crowns.jpg",
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-12-04T22:00:00+00:00",
+      "reviewed_at": "2026-12-05T14:25:24+00:00",
+      "source": "siliconera",
+      "summary": "Bandai Namco announced it will release a pair of matching Frieren and Himmel Espresto figures of both characters from the anime and manga wearing flower crowns. They’ll show up in Japan first as arcade prizes. Both currently have a January 2027 release window. The Himmel one isn’t showing up in the Banpresto Amazon storefront yet. However, the Frieren one is already there with a $30 price tag and March 19, 2027 North American release date. Both of the characters aren’t a specific scale, but are designed to be the proper heights based on their appearances in the series. Himmel is the slightly taller of the two Espresto figures, sitting at almost six inches tall, while Frieren is just slightly over five inches. Both characters are sitting in similar positions and wearing the flower crowns on their heads. This pair is designed to be a reference of events that happened early in the manga and first season of the anime. In the series, she remembered a time when she created a field of flowers and Himmel then used them to make a flower crown that he gave her. The one he’s wearing here is made up of his favorite blue-moon weed flowers. (In-series, Frieren later made a crown of these and placed it on one of the statues of him.) Here’s how the new Bandai Namco figures of the two will look both alone or alongside each other. They don’t come with any bases, since both are seated: Go Ad-Free With Siliconera+ View the site with no ads, be able to provide direct feedback about what we cover, and be automatically entered into our monthly PC game giveaway. Join Siliconera+ In the past, we’ve seen other matching figures of the two from the company before. Some were in the Glasscape line and featured the characters sitting in front of stained glass windows of each other. The Frieren and Himmel Espresto flower crown figures will show up in Japanese arcades in January 2027, and it looks like we’ll see them both worldwide shortly after that. However, only the Frieren one currently has a March 19, 2027 US release date. The anime is streaming on Crunchyroll, and the manga is handled by Viz Media. We may earn a commission if you purchase from certain links. Learn more here .",
+      "title": "Frieren and Himmel Espresto Figures Wear Matching Flower Crowns",
+      "url": "https://www.siliconera.com/frieren-and-himmel-espresto-figures-wear-matching-flower-crowns/"
+    },
     "8f3d81a6b7dd06112f34": {
       "first_seen": "2026-12-03T05:05:37+00:00",
       "image_type": "feed_preview",
@@ -4796,6 +5006,23 @@
       "title": "Next Punk Hatsune Miku Figure Is FIGURIZMα Midnight",
       "url": "https://www.siliconera.com/next-punk-hatsune-miku-figure-is-figurizm%ce%b1-midnight/"
     },
+    "949dc0367de1a851a908": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-05T14:25:22+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/4ce5d6910a27d/1280x720.jpg",
+      "kind": "press",
+      "news_category": "collector",
+      "news_interest": 5,
+      "published_at": "2026-12-05T00:45:00+00:00",
+      "reviewed_at": "2026-12-05T14:25:23+00:00",
+      "source": "nintendo_life",
+      "summary": "\"For now we wanted to make it only available to Retold\". Ubisoft revived Rayman this week with Rayman Legends Retold and it also came bundled with Rayman Origins: Enhanced Edition . If you were hoping to pick up a standalone copy of the Enhanced Edition, \"for now\" it will apparently remain exclusive to Retold. In saying this, Ubisoft won't be removing the version that already existed on storefronts prior to this. Read the full article on nintendolife.com",
+      "title": "Ubisoft Won't Offer Rayman Origins: Enhanced Edition Separately",
+      "url": "https://www.nintendolife.com/news/2026/12/ubisoft-wont-offer-rayman-origins-enhanced-edition-separately"
+    },
     "94cb650675abfec07f0b": {
       "analysis_status": "full_text",
       "candidate_count": 0,
@@ -4825,6 +5052,23 @@
       "summary": "Hope you’re not afraid of clowns. Putting the laughter in slaughter, The Terrifier steps into Dead by Daylight as the hit horror multiplayer’s latest Killer. A serial murderer fueled by a sick sense of humor, Art the Clown met his end at the hands of Sienna Shaw. Rising from the dead with a thirst for vengeance, Art’s dogged pursuit of his favorite final girl has led the two straight into the claws of The Entity and Dead by Daylight’s endless cycle of Trials. Known for his unpredictable nature and ecstatic violence, The Terrifier makes a clear fit for Dead by Daylight ‘s fiendish roster. But with that chaos comes the challenge of making humor and horror blend together into a compelling gameplay loop for Killers and Survivors alike. Players beware – it’s all fun and games until the clown pulls out a gun. A Work of Art Joining the likes of Jason Voorhees and Freddy Krueger, Art the Clown is the latest addition to Dead by Daylight ‘s unmatched repertoire of horror legends. While past slashers were the killers that many grew up fearing, Art the Clown represents a more modern (and extreme) horror icon for a new generation of fans. “I think the thing that attracts people to Art is how fun he is,” reflects Dave Richard, Dead by Daylight ‘s Creative Director. “He’s an absolute menace taking his time to torture and tease his victims before going all in for a big kill. We really wanted to lean into that fantasy when designing his kit.” With his Power, Bag of Toys, Art reaches into his trash bag for a random selection of weapons including a flail, a flamethrower, a firearm, a beer bottle full of acid, and even his signature bike horn. Each successful hit with a toy builds its deadliness, eventually letting Art down injured Survivors and execute them with murderous glee. A serial murderer fueled by a sick sense of humor, Art the Clown met his end at the hands of Sienna Shaw. With a unique Mini-Mori for each weapon alongside two additional finishers, Art has a mind-blowing total of seven executions: a new record for the series! This clown’s creativity really knows no bounds. Art’s kit is as unpredictable as his film counterpart’s antics, making you adapt on the fly to whichever tools you pull from his bag. The gun is great for shooting targets at a distance but is a bit shaky when aiming in close quarters. No choice is a bad choice, however, and in a skilled players hand, every tool can spell death for the most daring Survivors. Clowning on Survivors Never speaking a word in “The Terrifier” films, Art instead relies on big gestures and huge facial expressions, a signature part of his character. Principal Killer Designer Janick Neveu knew that incorporating Art’s overly emotive nature would be key to bringing him to life in-game. “We knew right from the start that we wanted to have an emote system in place for Art. The idea of hooking a Survivor and then immediately pointing and laughing at them was too good to resist.” A first for any Killer in the series, Art’s emotes range from a mocking laugh and an eerie wave to straight up flipping the bird at his opponents. More than just a means of self-expression, Art’s emotes play an essential part in his kit as ",
       "title": "Dead by Daylight: Terrifier’s New Killer is No Laughing Matter",
       "url": "https://news.xbox.com/en-us/2026/11/24/dead-by-daylight-terrifiers-new-killer-is-no-laughing-matter/"
+    },
+    "9506625274f0264f394a": {
+      "analysis_status": "full_text",
+      "candidate_count": 2,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-05T14:25:22+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/e996bfc97c687/1280x720.jpg",
+      "kind": "press",
+      "news_category": "collector",
+      "news_interest": 5,
+      "published_at": "2026-12-04T16:00:00+00:00",
+      "reviewed_at": "2026-12-05T14:25:23+00:00",
+      "source": "nintendo_life",
+      "summary": "A fine way to celebrate its 20th anniversary. If you, like me, are eagerly waiting for news on Clovers' upcoming Okami sequel, then Fangamer's new merch range may help tide you over. Celebrating the 20th anniversary of Okami's original release on PS2, this range is available now in the US (with some items selling fast) and pre-orders for \"Q4 2026\" available via the Fangamer Europe store. Read the full article on nintendolife.com",
+      "title": "Gallery: Okami Fans Will Go Nuts Over Fangamer's Latest Merch Drop",
+      "url": "https://www.nintendolife.com/news/2026/12/gallery-okami-fans-will-go-nuts-over-fangamers-latest-merch-drop"
     },
     "952131623359fc7a9206": {
       "first_seen": "2026-11-30T16:58:11+00:00",
@@ -5412,6 +5656,19 @@
       "title": "Japanese Charts: No Prizes For Guessing What Has Overtaken Zelda & Switch 2 This Week",
       "url": "https://www.nintendolife.com/news/2026/11/japanese-charts-no-prizes-for-guessing-what-has-overtaken-zelda-and-switch-2-this-week"
     },
+    "a4e936022848e5677aaa": {
+      "first_seen": "2026-12-05T14:25:21+00:00",
+      "image_type": "feed_preview",
+      "image_url": null,
+      "kind": "official",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-12-04T16:00:00+00:00",
+      "source": "xbox_wire",
+      "summary": "Summary Jiangnan Expansion: The game’s largest expansion introduces Hangzhou as the first of three planned sub-regions. A living Song-era city: Hangzhou features more than 15,000 NPCs, 50+ regional activities, and 100+ hours of exploration. Its visual design was developed with Oscar-winning art director Tim Yip. New stories and combat: The expansion introduces the Memories of Jiangnan main chapter and the folk-horror campaign Blood and Silk . On January 14, 2027, the Panlong Staff and the bamboo-forest campaign Into the Green will follow. Launching in Where Winds Meet globally for free on December 25 (UTC), the Jiangnan expansion isn’t just another region on the map. Beneath drifting mist and lantern-lit bridges, it looks like a painted dream – until steel flashes in the rain. As the game’s largest expansion since launch, Jiangnan breaks new ground across exploration, storytelling, martial arts combat, and gameplay polish—pushing the boundaries of open-world freedom and immersion. It brings a breathing water metropolis to life with Oscar-caliber art direction – setting the stage for an ambitious 2027 slate featuring Academy Award winner Michelle Yeoh and crossovers with three iconic game titles. Welcome to Jiangnan – and its First Gateway, Hangzhou To craft Jiangnan’s multi-layered water realm, we partnered with Tim Yip, the Academy Award- and BAFTA-winning art director behind Crouching Tiger, Hidden Dragon and Red Cliff . Renowned for shaping modern Wuxia cinema’s visual language, Yip helped build an atmospheric world where serene canals conceal a Web of Fate shaped by your choices. Spanning three planned sub-regions and a themed bonus area, your journey begins in Hangzhou. When crafting the city of Hangzhou, We drew inspiration from the artworks on classical scrolls like Pleasant Scenery of the West Lake and archives dating back to the Wuyue Kingdom, and built it as a living slice of Song Dynasty history. Fully unlocked, it rivals the existing Kaifeng region – covering over one million square meters across 12 districts beside the nearly 1.2-million-square-meter West Lake. Over 15,000 NPCs and 200 boats across a dozen vessel types keep the city pulsing day and night, from singing boatmen and flower sellers to lotus pickers, lone fishermen, and tea-drinking scholars. Kicking off with the new main chapter, Memories of Jiangnan , Hangzhou pulls you straight into its daily rhythm. Sudden downpours send locals under umbrellas; help a neighbor gather drying laundry to earn future gratitude, or stumble into the wrong encounter and spark a gang brawl. Beyond 50+ regional activities and over 100 hours of exploration await, but beware, the city’s calm surface hides darker undercurrents. Starting December 25, square off against fan-wielding field boss Chen Zixi – then step into his younger self’s shoes in Blood and Silk , our largest Campaign yet. Spanning six distinct areas, this folk-horror mystery weaves silkworm folklore into a 20-year-old clan massacre, uncovering early ties to Uncle Jiang and hidden relics boosting exclusive remedies and Silver Needle martial arts. Bringing Wuxia Cinema to Life in Your Hands Jiangnan’s rollout continues January 1",
+      "title": "Beneath the Misty Canals: Where Winds Meet’s Biggest Expansion Jiangnan Arrives December 25",
+      "url": "https://news.xbox.com/en-us/2026/12/04/where-winds-meets-biggest-expansion-jiangnan-arrives-december-25/"
+    },
     "a62a1fc314ef7c7d5897": {
       "analysis_status": "full_text",
       "candidate_count": 0,
@@ -5695,6 +5952,19 @@
       "title": "Deltarune Chapter 6 ‘Can Be Played From Beginning to End’",
       "url": "https://www.siliconera.com/deltarune-chapter-6-can-be-played-from-beginning-to-end/"
     },
+    "b04477e0b2395c08b91c": {
+      "first_seen": "2026-12-05T14:25:21+00:00",
+      "image_type": "feed_preview",
+      "image_url": null,
+      "kind": "official",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-04T17:24:57+00:00",
+      "source": "playstation_blog",
+      "summary": "Email us at PSPodcast@sony.com ! Subscribe via Apple Podcasts , Spotify , or download here Hey, y’all! O’Dell and Kristen are back this week to break down their holiday gaming plans, tackle some of the year’s biggest games they missed, and explore how gaming difficulty comes in many forms. Also, Gillen and Jim sit down with Housemarque Creative Director Greg Louden and Actor Rahul Kohli for a special Saros spoilercast. Stuff We Talked About Next week’s release highlights: Don’t Fret | PS5 (December 8) Guns of Eschaton | PS5 (December 8) Attack on Titan 3 | PS5 (December 10) Stage Tour | PS5 (December 10) Path of Exile 2 | PS5 (December 11) PlayStation Blog GOTY nominees — The polls are now open for voting on the best games from 2026 — everything from the greatest new character to the coveted Game of the Year and everything in between. Make sure to support your favorites. Helldivers 2 Essential Warbond — Get ready for life behind the wheel as Fast Recon Vehicles (FRVs) are added to the game. Zoom to objectives in your new rides and grab a new weapon along the way, like the LAS-22 Shear, a high-torque laser rifle. RuneScape: Dragonwilds new update — The Timeless Treasures Collector’s Pack and the 1.1 update, Luminance, celebrate 25 years of RuneScape and feature retro armor, gilded mount skins, and more, on December 8. Queen’s Domain developer interview — We sat down with the team at Freshly Baked Games to unpack their indie hit, inspired by the classic King’s Field, and how they created a vast, dense world filled with secrets and a playstyle of yesteryear for the modern era. Marvel’s Wolverine December update out today — Jump into expanded combat options, Permadeath mode, new Nightmare Trials, the new Bone Claw Animated Suit inspired by the second season of X-Men ‘97, and more. The Cast View and download image Download the image Close Download this image O’Dell Harmon Jr. – Content Communications Specialist, SIE View and download image Download the image Close Download this image Kristen Zitani – Content Communications Manager, SIE Thanks to Dormilón for our rad theme song and show music. [Editor’s note: PSN game release dates are subject to change without notice. Game details are gathered from press releases from their individual publishers and/or ESRB rating descriptions.]",
+      "title": "Official PlayStation Podcast Episode 554: Hard Mode",
+      "url": "https://blog.playstation.com/2026/12/04/official-playstation-podcast-episode-554-hard-mode/"
+    },
     "b0a49c0eb72962430194": {
       "analysis_status": "full_text",
       "candidate_count": 0,
@@ -5956,6 +6226,36 @@
       "title": "Gecco Silent Hill f Hinako Figure Includes Beast Arm and Fox Mask",
       "url": "https://www.siliconera.com/gecco-silent-hill-f-hinako-figure-includes-beast-arm-and-fox-mask/"
     },
+    "b703254b5bf49197f78a": {
+      "first_seen": "2026-12-05T14:25:21+00:00",
+      "image_type": "feed_preview",
+      "image_url": null,
+      "kind": "official",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-12-04T15:00:00+00:00",
+      "source": "xbox_wire",
+      "summary": "Welcome to Next Week on XBOX! In this weekly feature we cover all the games coming soon to XBOX Series X|S, XBOX One, XBOX on PC, and Game Pass! Get more details on these upcoming games below and click their profiles for further info (release dates subject to change). Let’s jump in! Attack on Titan 3 KOEI TECMO AMERICA ☆ ☆ ☆ ☆ ☆ 28 ★ ★ ★ ★ ★ Get it now Attack on Titan 3 – December 10 This title is a compilation of the Attack on Titan game series, allowing you to experience the story from its beginning to its conclusion. The game features brand-new story developments in addition to intense new battles against the Nine Titans, who make their first in-game appearance here. Memorable scenes from previous titles have also been rebuilt to offer a fresh experience. STAGE TOUR REDOCTANE GAMES LLC. ☆ ☆ ☆ ☆ ☆ ★ ★ ★ ★ ★ $39.99 $35.99 Pre-order STAGE TOUR – December 10 XBOX Play Anywhere Stage Tour is the next evolution of music rhythm games. Build your band, hit the stage, and go on tour. Featuring one of the largest launch soundtracks in the history of the genre, there’s never been a better time to step into the spotlight. Path of Exile 2 (Game Preview) Grinding Gear Games ☆ ☆ ☆ ☆ ☆ 1401 ★ ★ ★ ★ ★ Get it now Path of Exile 2 (1.0) – December 11 Path of Exile 2 is a next-generation free-to-play Action RPG created by Grinding Gear Games. Journey across the deadly continent of Wraeclast, meeting multiple immersive cultures while facing off against evil in many forms. Path of Exile 2 features twelve character classes, 240 Skill Gems, hundreds of equipment base types, a six-act campaign, more than a hundred unique boss fights, a deep endgame system and so much more. Play with your friends without losing any progress with couch co-op, cross-play and cross-progression on all available platforms. Don't Fret Digital Pajamas ☆ ☆ ☆ ☆ ☆ ★ ★ ★ ★ ★ Get it now Don’t Fret – December 8 Game Pass / XBOX Play Anywhere You wake as Fret, a sentient guitar trapped at Harmonic Heights, a prestigious music school with a dark secret. Evade the enemies hunting you, use music to complete puzzles and uncover hidden memories that explain why you’re here. Use stealth, logic and an evolving guitar tuner to survive long enough to piece together your past and escape the school. There are No Ghosts at the Grand (Game Preview) Friday Sundae ☆ ☆ ☆ ☆ ☆ ★ ★ ★ ★ ★ Get it now There Are No Ghosts at the Grand (Game Preview) – December 9 Game Pass Welcome to the Grand. There Are No Ghosts at the Grand is a musical, Lovecraftian renovation adventure. Restore a crumbling English hotel by day and face the ghosts that haunt it by night. We’re a small indie team bringing this ambitious story to life one chapter at a time. Game Preview includes the opening set of missions for Chapter One, with more missions planned over the coming months and the final two chapters planned for 2027. Schedule I (Game Preview) TVGS ☆ ☆ ☆ ☆ ☆ ★ ★ ★ ★ ★ Get it now Schedule I (Game Preview) – December 10 Game Pass You’re a small-time drug dealer rolling into a fresh town with no cash, no product, and no connections. Build your drug empire from the ground up in the grungy west-coast city of Hyland Point. Contend against int",
+      "title": "Next Week on XBOX: New Games for December 7 to 11",
+      "url": "https://news.xbox.com/en-us/2026/12/04/next-week-on-xbox-new-games-for-december-7-to-11/"
+    },
+    "b70b01c9b7a00f011478": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-05T14:25:22+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/christmas-vocaloid-header-12032026.png",
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-12-04T18:00:00+00:00",
+      "reviewed_at": "2026-12-05T14:25:24+00:00",
+      "source": "siliconera",
+      "summary": "Priroll is offering Christmas cakes featuring Vocaloid characters like Hatsune Miku decked out in festive fashion. Each cake costs 5886 JPY ($36.55) and comes with either a pin or an illustration card of the same design, so you can memorialize the cake even after eating it. There are six characters and twelve variations. You can get a Christmas cake of Hatsune Miku, Kagamine Rin, Kagamine Len, Megurine Luka, Meiko, or Kaito. Each cake has either a version that’s mostly centered around the face or a version that shows the whole design. Whether you get the pin (closer to the face) or the illustration card (which shows the entire design) depends on what kind of cake you get. Here are images of the pins and the cakes: Images via Priroll As for the actual cake, it’s a sponge cake with whipped or chocolate cream and fruit. The Vocaloid characters are drawn on with edible ink, so you can eat them as well. The cakes will be kept frozen, and they will also arrive frozen. Priroll’s website asks that customers spend four to six hours thawing the cake and to eat the cake within twenty-four hours after that. The Vocaloid Christmas cakes for 2026 are available to pre-order via Priroll. Those who wish to receive their cakes on the 24th will need to put in their orders before the 17th.",
+      "title": "2026 Hatsune Miku and Vocaloid Character Christmas Cakes Revealed",
+      "url": "https://www.siliconera.com/2026-hatsune-miku-and-vocaloid-character-christmas-cakes-revealed/"
+    },
     "b7460fd07c87aba2c24b": {
       "first_seen": "2026-11-26T15:21:10+00:00",
       "image_type": "feed_preview",
@@ -6093,6 +6393,19 @@
       "title": "The Outer Worlds 2’s first DLC arrives December 2",
       "url": "https://blog.playstation.com/2026/11/10/the-outer-worlds-2s-first-dlc-arrives-december-2/"
     },
+    "bceba37a38b5f5782115": {
+      "first_seen": "2026-12-05T14:25:22+00:00",
+      "image_type": "feed_preview",
+      "image_url": null,
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-05T14:00:00+00:00",
+      "source": "siliconera",
+      "summary": "Early access games can be a bit of a gamble, given these are in-development builds and the titles might be bug-ridden messes. Our Life: Now and Forever, the latest GB Patch visual novel with dating sim elements, is one of those fortunate releases that feels good to go right away. Yes, it stops at the halfway point, but for a project where the base game will be free and the developers are supported by optional $6 expansions for each “step” of the story, I find it already pretty impressive. Like Our Life: Beginnings and Always, Now and Forever starts with a 10-year-old moving to a new town. They and their mother end up in a home in the middle of a three-house cul-de-sac. They won’t be alone, however. In the other two homes live Qiu Lin and Tamarack Baumann. The build available now via the November 2026 early access launch lets us see what our story with these two neighbors is like when the characters are 10 and 14 years old, with young adulthood and grown-up steps arriving in 2027 alongside a wedding update. Images via GB Patch As is common with the Our Life series, Now and Forever features customizable and evolving relationships and decisions that can affect other characters’ storylines and lives. So even though it is a visual novel, there are a lot of things to influence. For example, at the start of different steps of life, you determine your relationship and how you respond. So you can set if you are “just” neighbors, friends, or crushes (possibly mutual). This can also change via events that determine if you’re crushes or BFFs. You can also note if you or the other person are deferring/teamworking/contesting, praising/unassuming/teasing, and admiring/accepting/doting. Dialogue responses are a multi-page affair with different tones and elements, with some even being nonverbal options. This lends a bit more nuance to the story, which is already evident in these first two steps. I’ve stumbled upon a number of scenarios in the base game that seemed like you’d only encounter certain follow-up responses or actions in different, connected scenes that happen if you make certain choices or establish specific relationships. It almost made me feel like it’d be to my benefit to have multiple saves for different types of relationship perspectives. (In a nice touch, you can name the tabs for the save files in the menu, which helps with keeping track.) Images via GB Patch What I also appreciate about Our Life: Now and Forever in this early access phase is that GB Patch drafted the script in such a way that I can see how it connects to past titles and the potential for DLC. In both the base game and the (absolutely already worth it) step 1 and 2 expansions, there are moments I can see characters like Darren/Ren, Serenity, and Vianca being teased as possible additional routes. (I could even see some Baxter teasing, though we already got that in Our Life: Beginnings and Always. ) There’s also a fun XOXO Droplets reference you can catch, if you make the right choices. I also do think the step 1 and 2 expansion DLC already feels worth it for Our Life: Now and Forever . Each of these additional four moments are fleshed out. These also tend to involve some scen",
+      "title": "Preview: Our Life: Now and Forever Already Feels Good to Go",
+      "url": "https://www.siliconera.com/preview-our-life-now-and-forever-already-feels-good-to-go/"
+    },
     "bd0fdf5891e5cae5dc3e": {
       "analysis_status": "full_text",
       "candidate_count": 0,
@@ -6122,6 +6435,23 @@
       "summary": "A monster mash. The Monster Hunter franchise just feels right on a handheld. With nearly 30 years of success behind it, some of the biggest breakout moments came from portable entries, with Capcom seeing huge success when it squeezed the gargantuan IP onto the PSP, the 3DS, and, of course, Rise on Switch. However, more often than not these entries were designed for a smaller device first. Now, with Monster Hunter Wilds , we’re seeing one of the few examples of a demanding Monster Hunter title being scaled down onto a handheld. It’s pretty astonishing what Capcom has achieved here, but depending on your personal expectations, the results are also decidedly mixed. Read the full article on nintendolife.com",
       "title": "Review: Monster Hunter Wilds (Switch 2) - A Wild Port Filled With Capcom's Seikret Sauce",
       "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/monster-hunter-wilds"
+    },
+    "be366e6ba9f1ae60f618": {
+      "analysis_status": "full_text",
+      "candidate_count": 1,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-05T14:25:22+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/unnamed.png",
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-12-04T21:00:00+00:00",
+      "reviewed_at": "2026-12-05T14:25:24+00:00",
+      "source": "siliconera",
+      "summary": "Pocketpair announced we’ll soon get to add more Palworld human characters like Zoe as playable allies as a Side by Side update will add tower boss recruitment later this month. It will be part of patch 1.1. Anyone who picked up a copy will get to add more people to their parties on December 15, 2026. As a reminder, here’s a list of the human tower bosses who appear in Palworld as of time of writing and should be eligible for recruitment after the Side by Side update launches. Auri Axel Travers Bjorn Seligsson Lily Everhart Marcus Dryden Saya Kurosaki Victor Ashford Zenara Zoe Rayne Of those, Zoe proved popular when it comes to the Palworld human characters. Pocketpair committed to making her playable back in March 2025 after she won a popularity poll. She also ended up being voted most popular human in the game in a 2026 player survey . We’ve also seen her appear via merchandise like cards in the card game and as a MakeShip plush. There’s also a video going over the human characters from the game ahead of the update. It highlights them and their signature Pals. There is also a batch of new screenshots showing some of the Tower Boss characters from Palworld . Images via Pocketpair Palworld is on the PS5, Xbox Series X, and PC, and the Side by Side update with tower boss recruitment arrives on December 15, 2026. We may earn a commission if you purchase from certain links. Learn more here .",
+      "title": "Palworld Side by Side Update Adds Human Tower Boss Recruitment",
+      "url": "https://www.siliconera.com/palworld-side-by-side-update-adds-human-tower-boss-recruitment/"
     },
     "be7cf07d21ca646a567a": {
       "analysis_status": "full_text",
@@ -6213,6 +6543,19 @@
       "title": "FuRyu announces Soulslike action game ASTERCORD for PC",
       "url": "https://www.gematsu.com/2026/12/furyu-announces-soulslike-action-game-astercord-for-pc"
     },
+    "c0048cc5cd282d32497b": {
+      "first_seen": "2026-12-05T14:25:22+00:00",
+      "image_type": "feed_preview",
+      "image_url": null,
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-04T16:12:56+00:00",
+      "source": "gematsu",
+      "summary": "Publisher Sony Interactive Entertainment and developer Insomniac Games have released a free update for Marvel’s … Source",
+      "title": "Marvel’s Wolverine update now available, adds new suit, expanded combat options, Permadeath mode, and more",
+      "url": "https://www.gematsu.com/2026/12/marvels-wolverine-update-now-available-adds-new-suit-expanded-combat-options-permadeath-mode-and-more"
+    },
     "c07effa7b11d8d175c6a": {
       "analysis_status": "full_text",
       "candidate_count": 0,
@@ -6229,6 +6572,19 @@
       "summary": "Here's what you can expect... The Pokémon Company has announced the free-to-play Switch and mobile game Pokémon Champions is getting a balance update next month on 2nd December 2026 . This balance update will include move updates and adjustments. Here's the rundown about the moves certain Pokémon will now have access to. Along with this are details about the adjustments to select moves ( via Nintendo Everything ). Read the full article on nintendolife.com",
       "title": "Pokémon Champions Is Getting A Balance Patch Next Month",
       "url": "https://www.nintendolife.com/news/2026/11/pokemon-champions-is-getting-a-balance-patch-next-month"
+    },
+    "c09e205bba37ec5dd860": {
+      "first_seen": "2026-12-05T14:25:22+00:00",
+      "image_type": "feed_preview",
+      "image_url": "https://images.nintendolife.com/92e2dbe984b43/small.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-04T15:30:00+00:00",
+      "source": "nintendo_life",
+      "summary": "A true gentleman keeps his lips sealed, apparently. With mere days to go before Professor Layton and The New World of Steam finally arrives on Switch and Switch 2, Level-5 has shared its updated guidelines on what we all are and are not allowed to talk about once the game goes live. By the looks of it, you won't be able to find any puzzle solutions online (if the dev has its way, that is). As brought to our attention on Bluesky by Stephen Totilo , the guidelines state that \"Posting puzzles, hints, or solutions from the game is prohibited, regardless of where they are posted (including walkthrough websites, blogs, and social media)\". Read the full article on nintendolife.com",
+      "title": "Sharing Any New Layton Puzzle Solution Is Strictly \"Prohibited\", Says Level-5",
+      "url": "https://www.nintendolife.com/news/2026/12/sharing-any-new-layton-puzzle-solution-is-strictly-prohibited-says-level-5"
     },
     "c0a6de981fef2871622d": {
       "analysis_status": "full_text",
@@ -6877,6 +7233,19 @@
       "title": "Kirby And The World Beyond Release Date Revealed In Stunning New Trailer",
       "url": "https://www.nintendolife.com/news/2026/12/kirby-and-the-world-beyond-release-date-revealed-in-stunning-new-trailer"
     },
+    "d6a72acca147c58b65ed": {
+      "first_seen": "2026-12-05T14:25:22+00:00",
+      "image_type": "feed_preview",
+      "image_url": null,
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-04T15:00:00+00:00",
+      "source": "siliconera",
+      "summary": "Level-5 updated the website for Professor Layton and the New World of Steam with streaming and sharing guidelines and says people can’t post “puzzles, hints, or solutions from the game.” It said this mandate applies to both screenshots taken from the game, streams and videos, and written notes online. Also, images and streaming and general can only show elements from the first chapter. Website-related monetization is not allowed, but things like Twitch Affiliate Program and YouTube Partner Program monetization is. [Thanks, Neat on Resetera !] When bringing up the guidelines and restrictions, Level-5 noted this applies to everyone everywhere. So the Professor Layton and the New World of Steam puzzle solutions and story spoilers ban applies to “video-sharing platforms, social media, walkthrough sites, and other public websites.” Tips and vague guides are allowed, but no exact solutions can appear. Level-5 also noted the exact cut-off point for any screenshots and videos. People apparently need to stop sharing after a cutscene during “Luke’s Predicament” after “The Party Crasher” puzzle. That marks the end of the first chapter. Anything after that is forbidden. Likewise, sharing anything in the Secret Content menu is off-limits for showing off. People apparently can’t even show anything related to the 11-song Layton Series Soundtrack Selection download you can get for pre-ordering. However, Level-5 did offer some assets people can use for streams and articles on the official site. Some appear on the guidelines page , while others are in the official streamer kit . In addition to the already confirmed puzzles in Professor Layton and the New World of Steam to solve, there will be even more appearing over a year. That’s because Daily Puzzles will appear . Level-5 promised to provide those until December 9, 2027. Professor Layton and the New World of Steam will come to the Switch, Switch 2, PS5, and PC on December 10, 2026 , and digital pre-orders are open on every platform. Downloading it by December 9, 2026 nets you the 11-song Layton Series Soundtrack Selection as a bonus.",
+      "title": "Level-5 Forbids Professor Layton and the New World of Steam Puzzle Solution Sharing",
+      "url": "https://www.siliconera.com/level-5-forbids-professor-layton-and-the-new-world-of-steam-puzzle-solution-sharing/"
+    },
     "d6d8262217b63f4fb958": {
       "first_seen": "2026-11-26T15:21:10+00:00",
       "image_type": "feed_preview",
@@ -7223,6 +7592,36 @@
       "summary": "Serafini Productions will publish Yamaitachi-developed third-person survival horror game Ugly Within when it launches or … Source",
       "title": "Third-person survival horror game Ugly Within to be published by Serafini Productions for PS5, Xbox Series, Switch 2, and PC",
       "url": "https://www.gematsu.com/2026/11/third-person-survival-horror-game-ugly-within-to-be-published-by-serafini-productions-for-ps5-xbox-series-switch-2-and-pc"
+    },
+    "e31a4c6a510d4194231a": {
+      "first_seen": "2026-12-05T14:25:22+00:00",
+      "image_type": "feed_preview",
+      "image_url": "https://images.nintendolife.com/27a3a61d25a0d/small.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-04T14:45:00+00:00",
+      "source": "nintendo_life",
+      "summary": "It ain't looking good, folks. Nintendo's confirmation that Kirby and the World Beyond is going to be a Game-Key Card went down like a lead balloon this week. It seems, however, that the company might be leaning further toward the controversial format even more in the future, confirming in a recent statement that it determines \"the most suitable format for each game based on its content\". This seems to be a stark contrast to its earlier stance in which it said that Nintendo-developed games would be on full cartridges. Read the full article on nintendolife.com",
+      "title": "Report Indicates That Physical Switch 2 Games Are Very Expensive To Produce",
+      "url": "https://www.nintendolife.com/news/2026/12/report-indicates-that-physical-switch-2-games-are-very-expensive-to-produce"
+    },
+    "e341ca79c682d26a464c": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-05T14:25:21+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/VS_Keyart_1d_horz-529b0ad2322e82c2b92d.jpg",
+      "kind": "official",
+      "news_category": "collector",
+      "news_interest": 5,
+      "published_at": "2026-12-04T20:30:00+00:00",
+      "reviewed_at": "2026-12-05T14:25:23+00:00",
+      "source": "xbox_wire",
+      "summary": "Summary Invincible VS Season 3 is coming December 8, bringing new content, challenges and the newest playable fighter, Agent Spider. The interdimensional superhero brings a unique fighting style built around web-slinging mobility, wall-crawling, gadgets and tricky setups. Watch an exclusive XBOX Wire gameplay deep dive for a behind-the-scenes look at how the development team brought Agent Spider’s abilities and mechanics to life. Get ready to swing into action! Invincible VS Season 3 arrives December 8, bringing new content, challenges and its newest playable fighter, Agent Spider. The interdimensional superhero joins the game’s growing roster with web-slinging abilities, high-tech gadgets and an unpredictable fighting style. Ahead of his arrival, we’re giving you an exclusive look at the latest fighter with a brand-new gameplay deep dive, available first on XBOX Wire. Featuring Agent Spider in action and insights from our development team, the video explores how we brought his distinctive movement, gadgets and combat mechanics to life in Invincible VS . A superhero from another dimension, Agent Spider first crossed paths with Invincible while fighting Angstrom Levy. Carefree, funny and compassionate, he’s never short on a wisecrack, but he’s more than capable of holding his own in a fight. Alongside an arsenal of gadgets, Agent Spider has the physical abilities you’d expect from a spider: web-slinging, wall-crawling and a heightened sense of danger. But how do you translate all those abilities into a fighting game? When we started working on Agent Spider, we knew there were some pretty big expectations to live up to. He’s a fan-favorite character, and we’d been hearing requests from the community to add him to the roster for a while. We wanted to make sure he felt true to what players know and love about him, while also finding some unexpected ways to bring his abilities into the game. Translating a character like Agent Spider into a fighting game comes with its own set of challenges. He’s a twist on a familiar superhero archetype, with a long history of appearances across games and other media, so we wanted to make sure his interpretation felt distinct while still incorporating some familiar nods and homages that fans would appreciate. From a gameplay perspective, his acrobatics gave us plenty of opportunities to push his visual identity and create movement that feels uniquely his. We spent a lot of time figuring out how to make his web-slinging, wall-crawling and gadgets work together in a 3v3 fighting game, giving him some of the zippiest movement in the roster while making sure each ability had a purpose in combat. A big part of that process was finding the right balance between his mobility and his ability to control the fight. Agent Spider can use web-based gadgets to set traps, harass opponents and create openings, while his unique movement options let him approach from unexpected angles or quickly reposition. His wall-crawling and especially his air dash give him unique ways to approach opponents and keep them guessing. We also had a lot of fun bringing his personality into the game through his animations and character interactions. ",
+      "title": "Invincible VS: Get an Exclusive, Behind-the-Scenes Look at Agent Spider Ahead of His December 8 Debut",
+      "url": "https://news.xbox.com/en-us/2026/12/04/invincible-vs-agent-spider/"
     },
     "e35dc66fe0dcedfa5e7b": {
       "analysis_status": "full_text",
@@ -8201,6 +8600,19 @@
       "title": "Burning Sword: Death Sun now available in Early Access",
       "url": "https://www.gematsu.com/2026/11/burning-sword-death-sun-now-available-in-early-access"
     },
+    "fc0cc46309432da0267d": {
+      "first_seen": "2026-12-05T14:25:21+00:00",
+      "image_type": "feed_preview",
+      "image_url": null,
+      "kind": "official",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-04T15:00:17+00:00",
+      "source": "playstation_blog",
+      "summary": "Saros initially presents Arjun Devraj as a familiar action hero: gruff, capable, determined and ready to fight his way across a mysterious planet. That image slowly fractures as players discover his reasons for coming to the planet aren’t as clear cut as they first appear. Across almost three years of collaboration, Rahul Kohli and Housemarque Creative Director Greg Louden continued to revisit Arjun’s motivations and dialogue as their own understanding of him grew. Spoiler Alert: Major spoilers for the full story and ending of Saros follow. Arjun evolved throughout the production “I had an opinion about who he was based on the information from Greg and the scripts,” Kohli explains. “One of the beauties of game development is that you spend so much longer with the character.” “I changed over those three years, so even my opinions on him: how they evolved, how the voice evolved…they did fluctuate. I definitely feel like who he was at the beginning was different to who he was by the time we went gold.” Housemarque knew the broad outline of the story from the start, but the person completing that journey was found through the collaboration with the cast. “We weren’t just looking for an actor,” Louden says. “We were looking for a collaborator and a storyteller.” “I think it just makes the game and the story so much more powerful for players by doing this investigative character study work together on who Arjun was. It was super fun and I think the results speak for itself…It’s special to get to go this deeply into a character and really add these nuances to it all.” Arjun and Nitya’s history was built on the performance capture stage Kohli and Shunori Ramanthan, the actor playing Nitya, first worked together in Helsinki and Warsaw, capturing the teaser trailer, the beach sequence and the game’s endings. Before blocking a scene, the performers and Louden would sit together and work through the dialogue line by line. Kohli and Ramanthan then joined the wider ensemble cast in Los Angeles around six months later. “It was nice that Shunori and I already had that experience together, away from everyone, so we kind of came in as a couple, so to speak.” says Kohli. “It was really wonderful to watch the collab and the sparks.” adds Louden. “We did maybe seven takes for the sequence where Nitya leaves [Arjun], and it just kept escalating and getting better and better. It felt so authentic and so real. What Shunori brought, what you brought, and just the emotion of where it went. The flashbacks let players peel back the layers Rather than presenting Arjun and Nitya’s history as a chunk of exposition, Housemarque cherrypicked decisive memories for the playable flashbacks. Players see them together as children, revisit the violent events of future London and experience the collapse of Arjun and Nitya’s relationship. “‘Come Back Stronger’ isn’t just about gameplay,” Louden explains. “It is about Arjun as a person, coming back from his mistakes.” Arjun’s memories of the hotel and alleyway are shaped by his perspective, perhaps even by what he wishes had happened. Later, control passes to Nitya as the colour drains from the scene, laid out literally in black and ",
+      "title": "Saros: how Rahul Kohli and Housemarque brought Arjun Devraj to life",
+      "url": "https://blog.playstation.com/2026/12/04/saros-how-rahul-kohli-and-housemarque-brought-arjun-devraj-to-life/"
+    },
     "fc0fc926bb37ad9f5c7d": {
       "analysis_status": "full_text",
       "candidate_count": 0,
@@ -8406,6 +8818,19 @@
       "title": "Incremental mining and blacksmithing game Mello & Omega announced for PC",
       "url": "https://www.gematsu.com/2026/11/incremental-mining-and-blacksmithing-game-mello-omega-announced-for-pc"
     },
+    "ffabfb3f77b4478c87f4": {
+      "first_seen": "2026-12-05T14:25:21+00:00",
+      "image_type": "feed_preview",
+      "image_url": null,
+      "kind": "official",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-04T16:00:45+00:00",
+      "source": "playstation_blog",
+      "summary": "Hey everyone! We just dropped a fresh update for Marvel’s Wolverine that brings exciting features to the game, including a new Suit, Nightmare Trials, The Death of Wolverine mode, expanded combat updates, and Quality-of-Life improvements. These inclusions follow recent updates to Senses based on player feedback, including visibility toggles to Scent Trails, Audio Cues, and Nightmare Door roots. In recent weeks, Marvel’s Wolverine was updated to use QSSR , bringing sharp improvements to image details and image stability on PS5. We have tons of new details to share with you about our December Update, so let’s crack this open… Play Video New suit and looks Kicking things off, we’ve added a new suit to Marvel’s Wolverine, further expanding our list of suits in the base game. Bone Claw Animated: Inspired by the second season of X-Men ’97, the Bone Claw Animated suit makes its way to Marvel’s Wolverine. Complete our newest Nightmare Trials to unlock pieces of it; more on that below! New Nightmare Trials In this update, we included four new Nightmare Trials in Marvel’s Wolverine to test your mettle. These include an Endless trial, a Boss Rush trial, a Team Up trial, and a Destructive trial. Playing through most of our trials will grant you pieces of the Bone Claw Animated suit required to fully unlock it. We Only Got Forever : Go the distance with our highly requested Endless Gauntlet, featuring a never-ending onslaught of enemies. The more waves you shred through, the tougher things get. Choose between different Idols, including new ones that spawn allies, and add buffs and debuffs as you progress through different tiers. In the Endless Gauntlet, we’re mixing things up by transporting Wolverine to different locations after completing a fixed number of waves. These locales may open some helpful opportunities to take down opponents – or hinder you. Ultimately, work with what you got to get through hordes of foes and tally up points. But it doesn’t end there. We also have a surprise lurking around for players as they tread deeper into the Endless Gauntlet’s higher echelons, and let’s just say getting past it…. ain’t no small “feet.” Rogue’s Gallery: Draw your adamantium claws against three of Marvel’s Wolverine’s deadliest bosses in back-to-back-to-back fights. Prove your resilience, endurance, and fury to pass this trial and show everyone why Logan truly is the best there is. With Friends Like These: In this hectic trial, fight alongside Jean Grey, Mystique, and Sabretooth in ruthless scraps across different arenas. Gain a new ally each wave and work as a pack to survive against increasingly aggressive crowds. Strategize your approach with allies that grant Logan specific buffs that’ll help propel him through each fight. Rage Room: Break stuff. Crack open this new Nightmare Trial and work your way through acres of destructible objects. Leap through crates and objects to quickly destroy props or use your Special Techniques to burst through breakables. Whatever the method, rack up enough damage before the timer runs out to gain the highest score possible… and perhaps let off a little steam in the process. The Death of Wolverine – Permadeath mode Can yo",
+      "title": "Marvel’s Wolverine December update out today, brings expanded combat options, Permadeath mode, and more",
+      "url": "https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/"
+    },
     "ffe3169cf5c08aaaec03": {
       "analysis_status": "full_text",
       "candidate_count": 0,
@@ -8432,6 +8857,14 @@
         "https://news.xbox.com/en-us/2026/11/30/season-2-legacy-gears-of-war-e-day-xbox/"
       ],
       "title": "Season 2: Legacy Brings 20 Years of Gears to Gears of War: E-Day"
+    },
+    "1f04343aeee6c5bc19ec": {
+      "first_seen": "2026-12-05T01:15:00+00:00",
+      "id": "1f04343aeee6c5bc19ec",
+      "source_urls": [
+        "https://www.nintendolife.com/news/2026/12/pokemon-winds-and-waves-starter-pokemon-plush-revealed-worldwide-release-confirmed"
+      ],
+      "title": "Pokémon Winds & Waves Starter Pokémon Plush Revealed, Worldwide Release Confirmed"
     },
     "203912deefde9eeb089a": {
       "first_seen": "2026-11-29T13:00:00+00:00",
@@ -8497,6 +8930,14 @@
       ],
       "title": "Kingdom Hearts Oathkeeper and Oblivion Keyblade Replicas Light Up"
     },
+    "55d8cf619e6e5a7c5822": {
+      "first_seen": "2026-12-04T16:00:00+00:00",
+      "id": "55d8cf619e6e5a7c5822",
+      "source_urls": [
+        "https://www.nintendolife.com/news/2026/12/gallery-okami-fans-will-go-nuts-over-fangamers-latest-merch-drop"
+      ],
+      "title": "Gallery: Okami Fans Will Go Nuts Over Fangamer's Latest Merch Drop"
+    },
     "6544387758667d08286c": {
       "first_seen": "2026-11-26T20:00:00+00:00",
       "id": "6544387758667d08286c",
@@ -8536,6 +8977,14 @@
         "https://news.xbox.com/en-us/2026/11/17/world-of-fallout-expansion/"
       ],
       "title": "World of Fallout Exhibit at the Las Vegas Atomic Museum Expands – and It’s Full of Easter Eggs for Fans"
+    },
+    "859fefe3c8734263e9ef": {
+      "first_seen": "2026-12-04T22:00:00+00:00",
+      "id": "859fefe3c8734263e9ef",
+      "source_urls": [
+        "https://www.siliconera.com/frieren-and-himmel-espresto-figures-wear-matching-flower-crowns/"
+      ],
+      "title": "Frieren and Himmel Espresto Figures Wear Matching Flower Crowns"
     },
     "980b536edfb0c8049c78": {
       "first_seen": "2026-11-18T19:00:00+00:00",
@@ -8616,6 +9065,14 @@
         "https://www.siliconera.com/review-hello-kitty-party-land-is-a-gentle-mario-party-style-game/"
       ],
       "title": "Review: Hello Kitty Party Land Is a Gentle Mario Party Style Game"
+    },
+    "eb48c0dd84a7af8efcfd": {
+      "first_seen": "2026-12-04T21:00:00+00:00",
+      "id": "eb48c0dd84a7af8efcfd",
+      "source_urls": [
+        "https://www.siliconera.com/palworld-side-by-side-update-adds-human-tower-boss-recruitment/"
+      ],
+      "title": "Palworld Side by Side Update Adds Human Tower Boss Recruitment"
     },
     "fa63f2dff26d3941a075": {
       "first_seen": "2026-12-04T06:25:00+00:00",
@@ -10292,7 +10749,7 @@
       "timing_precheck": {
         "assumed_lead_days": 14,
         "date_source": "seasonal_heuristic_not_product_release",
-        "days_remaining": 21,
+        "days_remaining": 20,
         "estimated_peak": "2026-12-25",
         "season": "winter_holiday",
         "status": "time_available"
@@ -11267,6 +11724,114 @@
           "upper": null
         }
       ],
+      "source_kind": "press",
+      "timing_precheck": {
+        "date_source": "not_checked",
+        "status": "unknown"
+      }
+    },
+    "31046d8802d4256152eb": {
+      "aliases": [],
+      "competition": {
+        "status": "not_checked"
+      },
+      "demand_evidence": [],
+      "design_hypothesis": {
+        "demand_evidence": "not_checked",
+        "derived_from_product_id": "f5049e6883e93d941e38",
+        "id": "529868ff4ada00e74c33",
+        "kind": "collectible_organizer",
+        "originality": "requires_human_review",
+        "status": "untested",
+        "title": "Original shelf organizer for soft-toy collections"
+      },
+      "discovery_date": "2026-12-05T14:25:23+00:00",
+      "discovery_note": "Discovered during article analysis",
+      "document_first_seen": "2026-12-05T14:25:22+00:00",
+      "event_id": "55d8cf619e6e5a7c5822",
+      "evidence": [
+        {
+          "excerpt": "d up in that thing like a cocoon in the Winter months. So let's check out the range. Amaterasu and Issun Plush This may look like any old cuddly toy on the surface, but there are actual",
+          "extraction_confidence": 0.6,
+          "extraction_method": "named_object_in_source",
+          "source_span": "Amaterasu and Issun Plush",
+          "type": "press_article",
+          "url": "https://www.nintendolife.com/news/2026/12/gallery-okami-fans-will-go-nuts-over-fangamers-latest-merch-drop"
+        }
+      ],
+      "fdm_precheck": {
+        "geometry_tested": false,
+        "reason": "plush textile is not an STL geometry",
+        "risk": "not_applicable",
+        "status": "preliminary_only"
+      },
+      "first_signal_date": "2026-12-04T16:00:00+00:00",
+      "id": "31046d8802d4256152eb",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/e996bfc97c687/1280x720.jpg",
+      "kind": "plush",
+      "language": "en",
+      "last_changed": "2026-12-05T14:25:23+00:00",
+      "name": "Amaterasu and Issun Plush",
+      "origin": "Gallery: Okami Fans Will Go Nuts Over Fangamer's Latest Merch Drop",
+      "product_id": "f5049e6883e93d941e38",
+      "region": "global",
+      "rights_status": "unverified",
+      "score": {
+        "blockers": [
+          "demand_not_checked",
+          "competition_not_checked",
+          "fdm_geometry_not_tested",
+          "originality_not_reviewed"
+        ],
+        "confidence": 25,
+        "coverage": {
+          "checked": 1,
+          "dimensions": {
+            "competition": false,
+            "demand": false,
+            "event": true,
+            "fdm": false,
+            "timing": false
+          },
+          "total": 5
+        },
+        "decision": "WATCH",
+        "dimensions": {
+          "competition": {
+            "sampled": null,
+            "status": "not_checked",
+            "verified_exact_count": null
+          },
+          "concept": {
+            "status": "untested"
+          },
+          "demand": {
+            "independent_hosts": 0,
+            "levels": [],
+            "status": "not_checked"
+          },
+          "fdm": {
+            "geometry_tested": false,
+            "risk": "not_applicable",
+            "status": "preliminary_only"
+          },
+          "timing": {
+            "date_source": "not_checked",
+            "status": "unknown"
+          }
+        },
+        "lower": null,
+        "missing_factors": [
+          "gap",
+          "demand",
+          "fdm",
+          "timing"
+        ],
+        "notes": "Search samples and editorial news are not verified buying demand.",
+        "score_version": "evidence-gates-v3",
+        "upper": null
+      },
       "source_kind": "press",
       "timing_precheck": {
         "date_source": "not_checked",
@@ -12650,6 +13215,144 @@
         "status": "unknown"
       }
     },
+    "4d35eb945c03db5d11f0": {
+      "aliases": [],
+      "competition": {
+        "checked_at": "2026-12-05T14:25:48+00:00",
+        "contextual_name_candidates": 0,
+        "coverage": "multi_query_search_samples_only_no_visual_confirmation",
+        "listings": [],
+        "name_only_candidates": 0,
+        "queries": [
+          "Bandai Namco figures",
+          "Bandai Namco"
+        ],
+        "queries_failed": 0,
+        "queries_successful": 2,
+        "query_reports": [
+          {
+            "query": "Bandai Namco figures",
+            "sample_size": 10,
+            "search_total": 10,
+            "status": "sampled"
+          },
+          {
+            "query": "Bandai Namco",
+            "sample_size": 20,
+            "search_total": 176,
+            "status": "sampled"
+          }
+        ],
+        "sample_limit": 20,
+        "sample_size": 30,
+        "schema_version": 3,
+        "search_total": null,
+        "similar_name_candidates": 0,
+        "status": "sampled",
+        "verified_exact_count": null
+      },
+      "demand_evidence": [],
+      "design_hypothesis": {
+        "demand_evidence": "not_checked",
+        "derived_from_product_id": "5eaddfa98ce423b3cca1",
+        "id": "4b66a2c0e77293b8ab2f",
+        "kind": "collectible_display_base",
+        "originality": "requires_human_review",
+        "status": "untested",
+        "title": "Original display base for collectible figurines"
+      },
+      "discovery_date": "2026-12-05T14:25:24+00:00",
+      "discovery_note": "Discovered during article analysis",
+      "document_first_seen": "2026-12-05T14:25:22+00:00",
+      "event_id": "859fefe3c8734263e9ef",
+      "evidence": [
+        {
+          "excerpt": "eren later made a crown of these and placed it on one of the statues of him.) Here’s how the new Bandai Namco figures of the two will look both alone or alongside each other. They don’t",
+          "extraction_confidence": 0.6,
+          "extraction_method": "named_object_in_source",
+          "source_span": "how the new Bandai Namco figures",
+          "type": "press_article",
+          "url": "https://www.siliconera.com/frieren-and-himmel-espresto-figures-wear-matching-flower-crowns/"
+        }
+      ],
+      "fdm_precheck": {
+        "geometry_tested": false,
+        "reason": "hair, arms and details need real geometry",
+        "risk": "unknown",
+        "status": "preliminary_only"
+      },
+      "first_signal_date": "2026-12-04T22:00:00+00:00",
+      "id": "4d35eb945c03db5d11f0",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/frieren-and-himmel-espresto-figures-wear-matching-flower-crowns.jpg",
+      "kind": "figurine",
+      "language": "en",
+      "last_changed": "2026-12-05T14:25:24+00:00",
+      "name": "Bandai Namco figures",
+      "origin": "Frieren and Himmel Espresto Figures Wear Matching Flower Crowns",
+      "product_id": "5eaddfa98ce423b3cca1",
+      "region": "japan_global",
+      "rights_status": "unverified",
+      "score": {
+        "blockers": [
+          "demand_not_checked",
+          "fdm_geometry_not_tested",
+          "originality_not_reviewed"
+        ],
+        "confidence": 25,
+        "coverage": {
+          "checked": 2,
+          "dimensions": {
+            "competition": true,
+            "demand": false,
+            "event": true,
+            "fdm": false,
+            "timing": false
+          },
+          "total": 5
+        },
+        "decision": "WATCH",
+        "dimensions": {
+          "competition": {
+            "sampled": 30,
+            "status": "sampled",
+            "verified_exact_count": null
+          },
+          "concept": {
+            "status": "untested"
+          },
+          "demand": {
+            "independent_hosts": 0,
+            "levels": [],
+            "status": "not_checked"
+          },
+          "fdm": {
+            "geometry_tested": false,
+            "risk": "unknown",
+            "status": "preliminary_only"
+          },
+          "timing": {
+            "date_source": "not_checked",
+            "status": "unknown"
+          }
+        },
+        "lower": null,
+        "missing_factors": [
+          "gap",
+          "demand",
+          "fdm",
+          "timing"
+        ],
+        "notes": "Search samples and editorial news are not verified buying demand.",
+        "score_version": "evidence-gates-v3",
+        "upper": null
+      },
+      "source_kind": "press",
+      "timing_precheck": {
+        "date_source": "not_checked",
+        "status": "unknown"
+      }
+    },
     "53a3c1a6678aa78c8d61": {
       "aliases": [],
       "competition": {
@@ -13498,6 +14201,137 @@
         "status": "unknown"
       }
     },
+    "65673d9a73ed06ff2ce9": {
+      "aliases": [],
+      "competition": {
+        "checked_at": "2026-12-05T14:25:48+00:00",
+        "contextual_name_candidates": 0,
+        "coverage": "multi_query_search_samples_only_no_visual_confirmation",
+        "listings": [],
+        "name_only_candidates": 0,
+        "queries": [
+          "MakeShip plush"
+        ],
+        "queries_failed": 0,
+        "queries_successful": 1,
+        "query_reports": [
+          {
+            "query": "MakeShip plush",
+            "sample_size": 2,
+            "search_total": 2,
+            "status": "sampled"
+          }
+        ],
+        "sample_limit": 20,
+        "sample_size": 2,
+        "schema_version": 3,
+        "search_total": null,
+        "similar_name_candidates": 0,
+        "status": "sampled",
+        "verified_exact_count": null
+      },
+      "demand_evidence": [],
+      "design_hypothesis": {
+        "demand_evidence": "not_checked",
+        "derived_from_product_id": "ff47e15fd1d8cf629d09",
+        "id": "836995b7dc308d8a3e06",
+        "kind": "collectible_organizer",
+        "originality": "requires_human_review",
+        "status": "untested",
+        "title": "Original shelf organizer for soft-toy collections"
+      },
+      "discovery_date": "2026-12-05T14:25:24+00:00",
+      "discovery_note": "Discovered during article analysis",
+      "document_first_seen": "2026-12-05T14:25:22+00:00",
+      "event_id": "eb48c0dd84a7af8efcfd",
+      "evidence": [
+        {
+          "excerpt": "26 player survey . We’ve also seen her appear via merchandise like cards in the card game and as a MakeShip plush. There’s also a video going over the human characters from the game ahe",
+          "extraction_confidence": 0.6,
+          "extraction_method": "named_object_in_source",
+          "source_span": "game and as a MakeShip plush",
+          "type": "press_article",
+          "url": "https://www.siliconera.com/palworld-side-by-side-update-adds-human-tower-boss-recruitment/"
+        }
+      ],
+      "fdm_precheck": {
+        "geometry_tested": false,
+        "reason": "plush textile is not an STL geometry",
+        "risk": "not_applicable",
+        "status": "preliminary_only"
+      },
+      "first_signal_date": "2026-12-04T21:00:00+00:00",
+      "id": "65673d9a73ed06ff2ce9",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/unnamed.png",
+      "kind": "plush",
+      "language": "en",
+      "last_changed": "2026-12-05T14:25:24+00:00",
+      "name": "MakeShip plush",
+      "origin": "Palworld Side by Side Update Adds Human Tower Boss Recruitment",
+      "product_id": "ff47e15fd1d8cf629d09",
+      "region": "japan_global",
+      "rights_status": "unverified",
+      "score": {
+        "blockers": [
+          "demand_not_checked",
+          "fdm_geometry_not_tested",
+          "originality_not_reviewed"
+        ],
+        "confidence": 25,
+        "coverage": {
+          "checked": 2,
+          "dimensions": {
+            "competition": true,
+            "demand": false,
+            "event": true,
+            "fdm": false,
+            "timing": false
+          },
+          "total": 5
+        },
+        "decision": "WATCH",
+        "dimensions": {
+          "competition": {
+            "sampled": 2,
+            "status": "sampled",
+            "verified_exact_count": null
+          },
+          "concept": {
+            "status": "untested"
+          },
+          "demand": {
+            "independent_hosts": 0,
+            "levels": [],
+            "status": "not_checked"
+          },
+          "fdm": {
+            "geometry_tested": false,
+            "risk": "not_applicable",
+            "status": "preliminary_only"
+          },
+          "timing": {
+            "date_source": "not_checked",
+            "status": "unknown"
+          }
+        },
+        "lower": null,
+        "missing_factors": [
+          "gap",
+          "demand",
+          "fdm",
+          "timing"
+        ],
+        "notes": "Search samples and editorial news are not verified buying demand.",
+        "score_version": "evidence-gates-v3",
+        "upper": null
+      },
+      "source_kind": "press",
+      "timing_precheck": {
+        "date_source": "not_checked",
+        "status": "unknown"
+      }
+    },
     "68021828fd188ffe3828": {
       "competition": {
         "reason": "missing_api_credentials",
@@ -14267,6 +15101,114 @@
       "source_kind": "press",
       "status": "superseded",
       "superseded_reason": "Merged or removed by object extraction v3",
+      "timing_precheck": {
+        "date_source": "not_checked",
+        "status": "unknown"
+      }
+    },
+    "78471c5ed7d285f01c2a": {
+      "aliases": [],
+      "competition": {
+        "status": "not_checked"
+      },
+      "demand_evidence": [],
+      "design_hypothesis": {
+        "demand_evidence": "not_checked",
+        "derived_from_product_id": "e0788fe7422a1bb1bc45",
+        "id": "d6822746a4a6d8c94fa3",
+        "kind": "collectible_organizer",
+        "originality": "requires_human_review",
+        "status": "untested",
+        "title": "Original shelf organizer for soft-toy collections"
+      },
+      "discovery_date": "2026-12-05T14:25:23+00:00",
+      "discovery_note": "Discovered during article analysis",
+      "document_first_seen": "2026-12-05T14:25:22+00:00",
+      "event_id": "1f04343aeee6c5bc19ec",
+      "evidence": [
+        {
+          "excerpt": "n Waves games exclusively on Nintendo Switch 2, get a first look at upcoming Pokémon Center plush featuring the game’s new first partner Pokémon: Browt, the Bean Chick Pokémon; Pombon, ",
+          "extraction_confidence": 0.6,
+          "extraction_method": "named_object_in_source",
+          "source_span": "Center plush",
+          "type": "press_article",
+          "url": "https://www.nintendolife.com/news/2026/12/pokemon-winds-and-waves-starter-pokemon-plush-revealed-worldwide-release-confirmed"
+        }
+      ],
+      "fdm_precheck": {
+        "geometry_tested": false,
+        "reason": "plush textile is not an STL geometry",
+        "risk": "not_applicable",
+        "status": "preliminary_only"
+      },
+      "first_signal_date": "2026-12-05T01:15:00+00:00",
+      "id": "78471c5ed7d285f01c2a",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/9ba5fff5f265a/1280x720.jpg",
+      "kind": "plush",
+      "language": "en",
+      "last_changed": "2026-12-05T14:25:23+00:00",
+      "name": "Center plush",
+      "origin": "Pokémon Winds & Waves Starter Pokémon Plush Revealed, Worldwide Release Confirmed",
+      "product_id": "e0788fe7422a1bb1bc45",
+      "region": "global",
+      "rights_status": "unverified",
+      "score": {
+        "blockers": [
+          "demand_not_checked",
+          "competition_not_checked",
+          "fdm_geometry_not_tested",
+          "originality_not_reviewed"
+        ],
+        "confidence": 25,
+        "coverage": {
+          "checked": 1,
+          "dimensions": {
+            "competition": false,
+            "demand": false,
+            "event": true,
+            "fdm": false,
+            "timing": false
+          },
+          "total": 5
+        },
+        "decision": "WATCH",
+        "dimensions": {
+          "competition": {
+            "sampled": null,
+            "status": "not_checked",
+            "verified_exact_count": null
+          },
+          "concept": {
+            "status": "untested"
+          },
+          "demand": {
+            "independent_hosts": 0,
+            "levels": [],
+            "status": "not_checked"
+          },
+          "fdm": {
+            "geometry_tested": false,
+            "risk": "not_applicable",
+            "status": "preliminary_only"
+          },
+          "timing": {
+            "date_source": "not_checked",
+            "status": "unknown"
+          }
+        },
+        "lower": null,
+        "missing_factors": [
+          "gap",
+          "demand",
+          "fdm",
+          "timing"
+        ],
+        "notes": "Search samples and editorial news are not verified buying demand.",
+        "score_version": "evidence-gates-v3",
+        "upper": null
+      },
+      "source_kind": "press",
       "timing_precheck": {
         "date_source": "not_checked",
         "status": "unknown"
@@ -15110,7 +16052,7 @@
       "timing_precheck": {
         "assumed_lead_days": 14,
         "date_source": "seasonal_heuristic_not_product_release",
-        "days_remaining": 21,
+        "days_remaining": 20,
         "estimated_peak": "2026-12-25",
         "season": "winter_holiday",
         "status": "time_available"
@@ -16574,6 +17516,146 @@
         "status": "unknown"
       }
     },
+    "9f806ba7b81a4e2bf03c": {
+      "aliases": [
+        "Espresto figures"
+      ],
+      "competition": {
+        "checked_at": "2026-12-05T14:25:47+00:00",
+        "contextual_name_candidates": 0,
+        "coverage": "multi_query_search_samples_only_no_visual_confirmation",
+        "listings": [],
+        "name_only_candidates": 0,
+        "queries": [
+          "Frieren and Himmel Espresto Figures",
+          "Espresto figures"
+        ],
+        "queries_failed": 0,
+        "queries_successful": 2,
+        "query_reports": [
+          {
+            "query": "Frieren and Himmel Espresto Figures",
+            "sample_size": 20,
+            "search_total": 112,
+            "status": "sampled"
+          },
+          {
+            "query": "Espresto figures",
+            "sample_size": 20,
+            "search_total": 30,
+            "status": "sampled"
+          }
+        ],
+        "sample_limit": 20,
+        "sample_size": 40,
+        "schema_version": 3,
+        "search_total": null,
+        "similar_name_candidates": 0,
+        "status": "sampled",
+        "verified_exact_count": null
+      },
+      "demand_evidence": [],
+      "design_hypothesis": {
+        "demand_evidence": "not_checked",
+        "derived_from_product_id": "3176605be0f5e1459ce6",
+        "id": "ada99147f885ebade086",
+        "kind": "collectible_display_base",
+        "originality": "requires_human_review",
+        "status": "untested",
+        "title": "Original display base for collectible figurines"
+      },
+      "discovery_date": "2026-12-05T14:25:24+00:00",
+      "discovery_note": "Discovered during article analysis",
+      "document_first_seen": "2026-12-05T14:25:22+00:00",
+      "event_id": "859fefe3c8734263e9ef",
+      "evidence": [
+        {
+          "excerpt": "Frieren and Himmel Espresto Figures Wear Matching Flower Crowns. Bandai Namco announced it will rele",
+          "extraction_confidence": 0.6,
+          "extraction_method": "named_object_in_source",
+          "source_span": "Frieren and Himmel Espresto Figures",
+          "type": "press_article",
+          "url": "https://www.siliconera.com/frieren-and-himmel-espresto-figures-wear-matching-flower-crowns/"
+        }
+      ],
+      "fdm_precheck": {
+        "geometry_tested": false,
+        "reason": "hair, arms and details need real geometry",
+        "risk": "unknown",
+        "status": "preliminary_only"
+      },
+      "first_signal_date": "2026-12-04T22:00:00+00:00",
+      "id": "9f806ba7b81a4e2bf03c",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/frieren-and-himmel-espresto-figures-wear-matching-flower-crowns.jpg",
+      "kind": "figurine",
+      "language": "en",
+      "last_changed": "2026-12-05T14:25:24+00:00",
+      "name": "Frieren and Himmel Espresto Figures",
+      "origin": "Frieren and Himmel Espresto Figures Wear Matching Flower Crowns",
+      "product_id": "3176605be0f5e1459ce6",
+      "region": "japan_global",
+      "rights_status": "unverified",
+      "score": {
+        "blockers": [
+          "demand_not_checked",
+          "fdm_geometry_not_tested",
+          "originality_not_reviewed"
+        ],
+        "confidence": 25,
+        "coverage": {
+          "checked": 2,
+          "dimensions": {
+            "competition": true,
+            "demand": false,
+            "event": true,
+            "fdm": false,
+            "timing": false
+          },
+          "total": 5
+        },
+        "decision": "WATCH",
+        "dimensions": {
+          "competition": {
+            "sampled": 40,
+            "status": "sampled",
+            "verified_exact_count": null
+          },
+          "concept": {
+            "status": "untested"
+          },
+          "demand": {
+            "independent_hosts": 0,
+            "levels": [],
+            "status": "not_checked"
+          },
+          "fdm": {
+            "geometry_tested": false,
+            "risk": "unknown",
+            "status": "preliminary_only"
+          },
+          "timing": {
+            "date_source": "not_checked",
+            "status": "unknown"
+          }
+        },
+        "lower": null,
+        "missing_factors": [
+          "gap",
+          "demand",
+          "fdm",
+          "timing"
+        ],
+        "notes": "Search samples and editorial news are not verified buying demand.",
+        "score_version": "evidence-gates-v3",
+        "upper": null
+      },
+      "source_kind": "press",
+      "timing_precheck": {
+        "date_source": "not_checked",
+        "status": "unknown"
+      }
+    },
     "a71d81ec42e1c68d48a8": {
       "aliases": [],
       "competition": {
@@ -17071,6 +18153,114 @@
       },
       "status": "superseded",
       "superseded_reason": "Merged or removed by object extraction v3"
+    },
+    "b29bb1b6032889c6faaa": {
+      "aliases": [],
+      "competition": {
+        "status": "not_checked"
+      },
+      "demand_evidence": [],
+      "design_hypothesis": {
+        "demand_evidence": "not_checked",
+        "derived_from_product_id": "738f2b23c21a4fc2560d",
+        "id": "8cd9ed4ba65b91fef782",
+        "kind": "functional_keychain",
+        "originality": "requires_human_review",
+        "status": "untested",
+        "title": "Original practical themed keychain"
+      },
+      "discovery_date": "2026-12-05T14:25:23+00:00",
+      "discovery_note": "Discovered during article analysis",
+      "document_first_seen": "2026-12-05T14:25:22+00:00",
+      "event_id": "55d8cf619e6e5a7c5822",
+      "evidence": [
+        {
+          "excerpt": "a small percentage of the sale. Please read our FTC Disclosure for more information. Traveler's Charm Keychain It's rare that you get keychains of this quality, and to be honest, I'm a ",
+          "extraction_confidence": 0.6,
+          "extraction_method": "named_object_in_source",
+          "source_span": "Traveler's Charm Keychain",
+          "type": "press_article",
+          "url": "https://www.nintendolife.com/news/2026/12/gallery-okami-fans-will-go-nuts-over-fangamers-latest-merch-drop"
+        }
+      ],
+      "fdm_precheck": {
+        "geometry_tested": false,
+        "reason": "thin loops need engineering validation",
+        "risk": "low_provisional",
+        "status": "preliminary_only"
+      },
+      "first_signal_date": "2026-12-04T16:00:00+00:00",
+      "id": "b29bb1b6032889c6faaa",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/e996bfc97c687/1280x720.jpg",
+      "kind": "keychain",
+      "language": "en",
+      "last_changed": "2026-12-05T14:25:23+00:00",
+      "name": "Traveler's Charm Keychain",
+      "origin": "Gallery: Okami Fans Will Go Nuts Over Fangamer's Latest Merch Drop",
+      "product_id": "738f2b23c21a4fc2560d",
+      "region": "global",
+      "rights_status": "unverified",
+      "score": {
+        "blockers": [
+          "demand_not_checked",
+          "competition_not_checked",
+          "fdm_geometry_not_tested",
+          "originality_not_reviewed"
+        ],
+        "confidence": 25,
+        "coverage": {
+          "checked": 1,
+          "dimensions": {
+            "competition": false,
+            "demand": false,
+            "event": true,
+            "fdm": false,
+            "timing": false
+          },
+          "total": 5
+        },
+        "decision": "WATCH",
+        "dimensions": {
+          "competition": {
+            "sampled": null,
+            "status": "not_checked",
+            "verified_exact_count": null
+          },
+          "concept": {
+            "status": "untested"
+          },
+          "demand": {
+            "independent_hosts": 0,
+            "levels": [],
+            "status": "not_checked"
+          },
+          "fdm": {
+            "geometry_tested": false,
+            "risk": "low_provisional",
+            "status": "preliminary_only"
+          },
+          "timing": {
+            "date_source": "not_checked",
+            "status": "unknown"
+          }
+        },
+        "lower": null,
+        "missing_factors": [
+          "gap",
+          "demand",
+          "fdm",
+          "timing"
+        ],
+        "notes": "Search samples and editorial news are not verified buying demand.",
+        "score_version": "evidence-gates-v3",
+        "upper": null
+      },
+      "source_kind": "press",
+      "timing_precheck": {
+        "date_source": "not_checked",
+        "status": "unknown"
+      }
     },
     "ba047dd2a222f852067c": {
       "aliases": [],
@@ -17859,6 +19049,144 @@
       "source_kind": "press",
       "status": "superseded",
       "superseded_reason": "Merged or removed by object extraction v3"
+    },
+    "c626b4ebaae69e817aef": {
+      "aliases": [],
+      "competition": {
+        "checked_at": "2026-12-05T14:25:41+00:00",
+        "contextual_name_candidates": 0,
+        "coverage": "multi_query_search_samples_only_no_visual_confirmation",
+        "listings": [],
+        "name_only_candidates": 0,
+        "queries": [
+          "Himmel Espresto flower crown figures",
+          "Himmel Espresto flower crown"
+        ],
+        "queries_failed": 0,
+        "queries_successful": 2,
+        "query_reports": [
+          {
+            "query": "Himmel Espresto flower crown figures",
+            "sample_size": 2,
+            "search_total": 2,
+            "status": "sampled"
+          },
+          {
+            "query": "Himmel Espresto flower crown",
+            "sample_size": 2,
+            "search_total": 2,
+            "status": "sampled"
+          }
+        ],
+        "sample_limit": 20,
+        "sample_size": 4,
+        "schema_version": 3,
+        "search_total": null,
+        "similar_name_candidates": 0,
+        "status": "sampled",
+        "verified_exact_count": null
+      },
+      "demand_evidence": [],
+      "design_hypothesis": {
+        "demand_evidence": "not_checked",
+        "derived_from_product_id": "3a32d7b77eba2b331732",
+        "id": "9dda54c1fa101470bac3",
+        "kind": "collectible_display_base",
+        "originality": "requires_human_review",
+        "status": "untested",
+        "title": "Original display base for collectible figurines"
+      },
+      "discovery_date": "2026-12-05T14:25:24+00:00",
+      "discovery_note": "Discovered during article analysis",
+      "document_first_seen": "2026-12-05T14:25:22+00:00",
+      "event_id": "859fefe3c8734263e9ef",
+      "evidence": [
+        {
+          "excerpt": " the characters sitting in front of stained glass windows of each other. The Frieren and Himmel Espresto flower crown figures will show up in Japanese arcades in January 2027, and it lo",
+          "extraction_confidence": 0.6,
+          "extraction_method": "named_object_in_source",
+          "source_span": "and Himmel Espresto flower crown figures",
+          "type": "press_article",
+          "url": "https://www.siliconera.com/frieren-and-himmel-espresto-figures-wear-matching-flower-crowns/"
+        }
+      ],
+      "fdm_precheck": {
+        "geometry_tested": false,
+        "reason": "hair, arms and details need real geometry",
+        "risk": "unknown",
+        "status": "preliminary_only"
+      },
+      "first_signal_date": "2026-12-04T22:00:00+00:00",
+      "id": "c626b4ebaae69e817aef",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/frieren-and-himmel-espresto-figures-wear-matching-flower-crowns.jpg",
+      "kind": "figurine",
+      "language": "en",
+      "last_changed": "2026-12-05T14:25:24+00:00",
+      "name": "Himmel Espresto flower crown figures",
+      "origin": "Frieren and Himmel Espresto Figures Wear Matching Flower Crowns",
+      "product_id": "3a32d7b77eba2b331732",
+      "region": "japan_global",
+      "rights_status": "unverified",
+      "score": {
+        "blockers": [
+          "demand_not_checked",
+          "fdm_geometry_not_tested",
+          "originality_not_reviewed"
+        ],
+        "confidence": 25,
+        "coverage": {
+          "checked": 2,
+          "dimensions": {
+            "competition": true,
+            "demand": false,
+            "event": true,
+            "fdm": false,
+            "timing": false
+          },
+          "total": 5
+        },
+        "decision": "WATCH",
+        "dimensions": {
+          "competition": {
+            "sampled": 4,
+            "status": "sampled",
+            "verified_exact_count": null
+          },
+          "concept": {
+            "status": "untested"
+          },
+          "demand": {
+            "independent_hosts": 0,
+            "levels": [],
+            "status": "not_checked"
+          },
+          "fdm": {
+            "geometry_tested": false,
+            "risk": "unknown",
+            "status": "preliminary_only"
+          },
+          "timing": {
+            "date_source": "not_checked",
+            "status": "unknown"
+          }
+        },
+        "lower": null,
+        "missing_factors": [
+          "gap",
+          "demand",
+          "fdm",
+          "timing"
+        ],
+        "notes": "Search samples and editorial news are not verified buying demand.",
+        "score_version": "evidence-gates-v3",
+        "upper": null
+      },
+      "source_kind": "press",
+      "timing_precheck": {
+        "date_source": "not_checked",
+        "status": "unknown"
+      }
     },
     "cc4c90ff26fa73aed0e3": {
       "aliases": [
@@ -21124,6 +22452,23 @@
         "c45d9ee3537ffa8cde38"
       ]
     },
+    "3176605be0f5e1459ce6": {
+      "active": true,
+      "aliases": [
+        "Espresto figures"
+      ],
+      "event_ids": [
+        "859fefe3c8734263e9ef"
+      ],
+      "evidence_status": "source_backed_only",
+      "first_seen": "2026-12-05T14:25:24+00:00",
+      "id": "3176605be0f5e1459ce6",
+      "kind": "figurine",
+      "name": "Frieren and Himmel Espresto Figures",
+      "opportunity_ids": [
+        "9f806ba7b81a4e2bf03c"
+      ]
+    },
     "31d50d72a3f21b6a419b": {
       "active": true,
       "aliases": [],
@@ -21167,6 +22512,21 @@
       "name": "Pokemon characters and Sanrio mascots",
       "opportunity_ids": [
         "5647d3df9fba724a633e"
+      ]
+    },
+    "3a32d7b77eba2b331732": {
+      "active": true,
+      "aliases": [],
+      "event_ids": [
+        "859fefe3c8734263e9ef"
+      ],
+      "evidence_status": "source_backed_only",
+      "first_seen": "2026-12-05T14:25:24+00:00",
+      "id": "3a32d7b77eba2b331732",
+      "kind": "figurine",
+      "name": "Himmel Espresto flower crown figures",
+      "opportunity_ids": [
+        "c626b4ebaae69e817aef"
       ]
     },
     "3e93668216d642c061c5": {
@@ -21278,6 +22638,21 @@
         "c30d540f7aa0184119e7"
       ]
     },
+    "5eaddfa98ce423b3cca1": {
+      "active": true,
+      "aliases": [],
+      "event_ids": [
+        "859fefe3c8734263e9ef"
+      ],
+      "evidence_status": "source_backed_only",
+      "first_seen": "2026-12-05T14:25:24+00:00",
+      "id": "5eaddfa98ce423b3cca1",
+      "kind": "figurine",
+      "name": "Bandai Namco figures",
+      "opportunity_ids": [
+        "4d35eb945c03db5d11f0"
+      ]
+    },
     "649dca5a4e19e2a27e25": {
       "active": true,
       "aliases": [],
@@ -21351,6 +22726,21 @@
       "name": "Rebuild of Evangelion Figurizma figure",
       "opportunity_ids": [
         "e162fbffec11f5b787dd"
+      ]
+    },
+    "738f2b23c21a4fc2560d": {
+      "active": true,
+      "aliases": [],
+      "event_ids": [
+        "55d8cf619e6e5a7c5822"
+      ],
+      "evidence_status": "source_backed_only",
+      "first_seen": "2026-12-05T14:25:24+00:00",
+      "id": "738f2b23c21a4fc2560d",
+      "kind": "keychain",
+      "name": "Traveler's Charm Keychain",
+      "opportunity_ids": [
+        "b29bb1b6032889c6faaa"
       ]
     },
     "7cdb44eedd644f016293": {
@@ -21759,6 +23149,21 @@
         "0602b18fa0f674587030"
       ]
     },
+    "e0788fe7422a1bb1bc45": {
+      "active": true,
+      "aliases": [],
+      "event_ids": [
+        "1f04343aeee6c5bc19ec"
+      ],
+      "evidence_status": "source_backed_only",
+      "first_seen": "2026-12-05T14:25:24+00:00",
+      "id": "e0788fe7422a1bb1bc45",
+      "kind": "plush",
+      "name": "Center plush",
+      "opportunity_ids": [
+        "78471c5ed7d285f01c2a"
+      ]
+    },
     "e211c311e0b709d85d80": {
       "active": true,
       "aliases": [],
@@ -21806,6 +23211,21 @@
         "e2eac6d8e4bdb8133e2b"
       ]
     },
+    "f5049e6883e93d941e38": {
+      "active": true,
+      "aliases": [],
+      "event_ids": [
+        "55d8cf619e6e5a7c5822"
+      ],
+      "evidence_status": "source_backed_only",
+      "first_seen": "2026-12-05T14:25:24+00:00",
+      "id": "f5049e6883e93d941e38",
+      "kind": "plush",
+      "name": "Amaterasu and Issun Plush",
+      "opportunity_ids": [
+        "31046d8802d4256152eb"
+      ]
+    },
     "f7a5dd503d1f82b28ecb": {
       "active": true,
       "aliases": [],
@@ -21819,6 +23239,21 @@
       "name": "Asuka Shikinami Langley Figurizma figure",
       "opportunity_ids": [
         "d5a4053f05f57e707ef9"
+      ]
+    },
+    "ff47e15fd1d8cf629d09": {
+      "active": true,
+      "aliases": [],
+      "event_ids": [
+        "eb48c0dd84a7af8efcfd"
+      ],
+      "evidence_status": "source_backed_only",
+      "first_seen": "2026-12-05T14:25:24+00:00",
+      "id": "ff47e15fd1d8cf629d09",
+      "kind": "plush",
+      "name": "MakeShip plush",
+      "opportunity_ids": [
+        "65673d9a73ed06ff2ce9"
       ]
     }
   },
@@ -21952,18 +23387,18 @@
   "source_health": {
     "community_placeholder": {
       "kind": "community",
-      "last_checked": "2026-12-04T14:39:33+00:00",
+      "last_checked": "2026-12-05T14:25:22+00:00",
       "source_name": "Authorized community feed (configure before enabling)",
       "status": "disabled"
     },
     "gematsu": {
       "error": null,
-      "etag": "W/\"67dd4c0c1853ac339ca801ab00f64d71\"",
+      "etag": "W/\"c054975af931b73d38f5fbce30ffcc26\"",
       "items_seen": 20,
       "kind": "press",
-      "last_checked": "2026-12-04T14:39:33+00:00",
-      "last_modified": "Fri, 04 Dec 2026 14:36:34 GMT",
-      "last_success": "2026-12-04T14:39:33+00:00",
+      "last_checked": "2026-12-05T14:25:22+00:00",
+      "last_modified": "Sat, 05 Dec 2026 04:56:18 GMT",
+      "last_success": "2026-12-05T14:25:22+00:00",
       "source_name": "Gematsu - Japanese Gaming Announcements",
       "status": "ok"
     },
@@ -21972,9 +23407,9 @@
       "etag": null,
       "items_seen": 25,
       "kind": "official",
-      "last_checked": "2026-12-04T14:39:32+00:00",
-      "last_modified": "Fri, 04 Dec 2026 14:30:09 GMT",
-      "last_success": "2026-12-04T14:39:33+00:00",
+      "last_checked": "2026-12-05T14:25:21+00:00",
+      "last_modified": "Sat, 05 Dec 2026 14:15:09 GMT",
+      "last_success": "2026-12-05T14:25:22+00:00",
       "source_name": "Nintendo Japan",
       "status": "ok"
     },
@@ -21983,42 +23418,42 @@
       "etag": null,
       "items_seen": 25,
       "kind": "press",
-      "last_checked": "2026-12-04T14:39:33+00:00",
+      "last_checked": "2026-12-05T14:25:22+00:00",
       "last_modified": null,
-      "last_success": "2026-12-04T14:39:33+00:00",
+      "last_success": "2026-12-05T14:25:22+00:00",
       "source_name": "Nintendo Life - Games and Merchandise",
       "status": "ok"
     },
     "playstation_blog": {
       "error": null,
-      "etag": "\"6b817db6e37dc9e80871c866487da244\"",
+      "etag": "\"e8968410581cecd713a614378a715d92\"",
       "items_seen": 10,
       "kind": "official",
-      "last_checked": "2026-12-04T14:39:32+00:00",
-      "last_modified": "Fri, 04 Dec 2026 01:14:03 GMT",
-      "last_success": "2026-12-04T14:39:32+00:00",
+      "last_checked": "2026-12-05T14:25:21+00:00",
+      "last_modified": "Fri, 04 Dec 2026 17:25:03 GMT",
+      "last_success": "2026-12-05T14:25:21+00:00",
       "source_name": "PlayStation Blog",
-      "status": "ok_not_modified"
+      "status": "ok"
     },
     "siliconera": {
       "error": null,
-      "etag": "W/\"7382b02e24571d88d3ae39321be29484\"",
+      "etag": "W/\"81bc073f454d6f9665cb648c284f4bd9\"",
       "items_seen": 15,
       "kind": "press",
-      "last_checked": "2026-12-04T14:39:33+00:00",
-      "last_modified": "Fri, 04 Dec 2026 14:00:17 GMT",
-      "last_success": "2026-12-04T14:39:33+00:00",
+      "last_checked": "2026-12-05T14:25:22+00:00",
+      "last_modified": "Sat, 05 Dec 2026 14:00:12 GMT",
+      "last_success": "2026-12-05T14:25:22+00:00",
       "source_name": "Siliconera - Japanese Gaming and Merchandise",
       "status": "ok"
     },
     "xbox_wire": {
       "error": null,
-      "etag": "W/\"3447ed7ccfa0e302a7f1f4595c02117f\"",
+      "etag": "W/\"47bea7b86366e8184989bfae0c933e22\"",
       "items_seen": 10,
       "kind": "official",
-      "last_checked": "2026-12-04T14:39:32+00:00",
-      "last_modified": "Fri, 04 Dec 2026 14:00:00 GMT",
-      "last_success": "2026-12-04T14:39:32+00:00",
+      "last_checked": "2026-12-05T14:25:21+00:00",
+      "last_modified": "Fri, 04 Dec 2026 23:07:09 GMT",
+      "last_success": "2026-12-05T14:25:21+00:00",
       "source_name": "Xbox Wire",
       "status": "ok"
     }
@@ -22084,6 +23519,12 @@
         "date": "2026-12-04",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "030bbb0d06cb50660daf": [
@@ -22142,6 +23583,12 @@
         "date": "2026-12-04",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "081782d8936d1a828422": [
@@ -22192,6 +23639,12 @@
         "date": "2026-12-04",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "0ac0af0f31fc0b653d70": [
@@ -22220,6 +23673,12 @@
         "date": "2026-12-04",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "0e88317690eafa33762c": [
@@ -22244,6 +23703,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-04",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -22300,6 +23765,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-04",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -22362,6 +23833,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-04",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -22434,6 +23911,12 @@
         "date": "2026-12-04",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "2d037ac73ce7ae0ed732": [
@@ -22484,6 +23967,12 @@
         "date": "2026-12-04",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "2ddb72ec1c22f21fd452": [
@@ -22504,12 +23993,32 @@
         "date": "2026-12-04",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "3022b09057b5d3c7ebd5": [
       {
         "cults_samples": 0,
         "date": "2026-12-04",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 0,
+        "date": "2026-12-05",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      }
+    ],
+    "3176605be0f5e1459ce6": [
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -22574,6 +24083,12 @@
         "date": "2026-12-04",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "334c10c73589915d5447": [
@@ -22592,6 +24107,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-04",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -22630,6 +24151,20 @@
       {
         "cults_samples": 1,
         "date": "2026-12-04",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      }
+    ],
+    "3a32d7b77eba2b331732": [
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -22694,6 +24229,12 @@
         "date": "2026-12-04",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "434c19c64654764b8cc7": [
@@ -22712,6 +24253,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-04",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -22740,6 +24287,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-04",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -22790,6 +24343,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-04",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -22848,12 +24407,26 @@
         "date": "2026-12-04",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "5bd5794da33533371ac3": [
       {
         "cults_samples": 1,
         "date": "2026-11-20",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      }
+    ],
+    "5eaddfa98ce423b3cca1": [
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -22888,12 +24461,24 @@
         "date": "2026-12-04",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "64dc4fdb6ad38f0fde50": [
       {
         "cults_samples": 1,
         "date": "2026-12-04",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -22914,6 +24499,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-04",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -22978,6 +24569,12 @@
         "date": "2026-12-04",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "73778ae3cebf166c1d9e": [
@@ -23040,6 +24637,20 @@
         "date": "2026-12-04",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      }
+    ],
+    "738f2b23c21a4fc2560d": [
+      {
+        "cults_samples": 0,
+        "date": "2026-12-05",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "7cdb44eedd644f016293": [
@@ -23068,6 +24679,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-04",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -23132,6 +24749,12 @@
         "date": "2026-12-04",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "88245552f3194a1b648a": [
@@ -23192,6 +24815,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-04",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -23256,12 +24885,24 @@
         "date": "2026-12-04",
         "direct_evidence_links": 0,
         "distinct_events": 2
+      },
+      {
+        "cults_samples": 2,
+        "date": "2026-12-05",
+        "direct_evidence_links": 0,
+        "distinct_events": 2
       }
     ],
     "8ddd078f6dc51583f4af": [
       {
         "cults_samples": 1,
         "date": "2026-12-04",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -23326,6 +24967,12 @@
         "date": "2026-12-04",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "a0c5c8de86642c5580c8": [
@@ -23386,6 +25033,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-04",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -23450,6 +25103,12 @@
         "date": "2026-12-04",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "ae2ed4017484b23b7d2a": [
@@ -23506,6 +25165,12 @@
         "date": "2026-12-04",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "aea91b928177c879f668": [
@@ -23544,6 +25209,12 @@
         "date": "2026-12-04",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "b5f53b1649d8cae422c9": [
@@ -23552,12 +25223,24 @@
         "date": "2026-12-04",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "b65e7643dded9633ae5a": [
       {
         "cults_samples": 1,
         "date": "2026-12-04",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -23622,6 +25305,12 @@
         "date": "2026-12-04",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "c81e0cd15884af034701": [
@@ -23684,6 +25373,12 @@
         "date": "2026-12-04",
         "direct_evidence_links": 0,
         "distinct_events": 2
+      },
+      {
+        "cults_samples": 2,
+        "date": "2026-12-05",
+        "direct_evidence_links": 0,
+        "distinct_events": 2
       }
     ],
     "c92f2b29d70f809962b3": [
@@ -23698,6 +25393,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-04",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -23746,6 +25447,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-04",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -23810,6 +25517,12 @@
         "date": "2026-12-04",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "dc3c3c68a3bfae71b3f6": [
@@ -23872,12 +25585,32 @@
         "date": "2026-12-04",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      }
+    ],
+    "e0788fe7422a1bb1bc45": [
+      {
+        "cults_samples": 0,
+        "date": "2026-12-05",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "e211c311e0b709d85d80": [
       {
         "cults_samples": 1,
         "date": "2026-12-04",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -23942,6 +25675,12 @@
         "date": "2026-12-04",
         "direct_evidence_links": 0,
         "distinct_events": 2
+      },
+      {
+        "cults_samples": 2,
+        "date": "2026-12-05",
+        "direct_evidence_links": 0,
+        "distinct_events": 2
       }
     ],
     "f3ee1cfbbcc752a16c54": [
@@ -24004,6 +25743,20 @@
         "date": "2026-12-04",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      }
+    ],
+    "f5049e6883e93d941e38": [
+      {
+        "cults_samples": 0,
+        "date": "2026-12-05",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "f7a5dd503d1f82b28ecb": [
@@ -24064,6 +25817,20 @@
       {
         "cults_samples": 1,
         "date": "2026-12-04",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      }
+    ],
+    "ff47e15fd1d8cf629d09": [
+      {
+        "cults_samples": 1,
+        "date": "2026-12-05",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
