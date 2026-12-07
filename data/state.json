@@ -144,6 +144,19 @@
       "title": "Mouse: P.I. For Hire Unveils 'The Invincible Trio' DLC, Out February 2027",
       "url": "https://www.nintendolife.com/news/2026/12/mouse-p-i-for-hire-unveils-the-invincible-trio-dlc-out-february-2027"
     },
+    "02e14b409ab3b678069d": {
+      "first_seen": "2026-12-07T17:04:04+00:00",
+      "image_type": "feed_preview",
+      "image_url": null,
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-07T10:30:09+00:00",
+      "source": "gematsu",
+      "summary": "Publisher Secret Mode and developer Fuse Games have released the Star Wars: Galactic Racer “Speed … Source",
+      "title": "Star Wars: Galactic Racer ‘Speed Legends’ update now available",
+      "url": "https://www.gematsu.com/2026/12/star-wars-galactic-racer-speed-legends-update-now-available"
+    },
     "031a1d75f04c78621a12": {
       "first_seen": "2026-12-01T23:55:27+00:00",
       "image_type": "feed_preview",
@@ -592,6 +605,32 @@
       "title": "『星のカービィ ワールドビヨンド』を2027年3月4日に発売。カービィデザインのJoy-Con 2 も同日発売。",
       "url": "https://www.nintendo.com/jp/topics/article/3ec8a6a9-24c5-400d-b280-27c3a92770d6"
     },
+    "0e3c8586a257fa617b1a": {
+      "first_seen": "2026-12-07T17:04:04+00:00",
+      "image_type": "feed_preview",
+      "image_url": null,
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-06T18:23:32+00:00",
+      "source": "gematsu",
+      "summary": "Attack on Titan 3 for PlayStation 5, Xbox Series, Switch 2, and PC, and Professor … Source",
+      "title": "This Week’s Japanese Game Releases: Attack on Titan 3, Professor Layton and the New World of Steam, more",
+      "url": "https://www.gematsu.com/2026/12/this-weeks-japanese-game-releases-attack-on-titan-3-professor-layton-and-the-new-world-of-steam-more"
+    },
+    "0e5d20aad15efd67b264": {
+      "first_seen": "2026-12-07T17:04:04+00:00",
+      "image_type": "feed_preview",
+      "image_url": null,
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-07T12:15:14+00:00",
+      "source": "gematsu",
+      "summary": "Publisher Fireshine Games and developer Weird Beluga Studio have released the free downloadable content “Coliseum” … Source",
+      "title": "Duskfade free DLC ‘Coliseum’ now available for PC, coming soon for consoles",
+      "url": "https://www.gematsu.com/2026/12/duskfade-free-dlc-coliseum-now-available-for-pc-coming-soon-for-consoles"
+    },
     "0f16e2b3b32ccc175e3c": {
       "analysis_status": "full_text",
       "candidate_count": 2,
@@ -1009,6 +1048,23 @@
       "summary": "In this era of nostalgia-mining and remakes, there is one series I never see mentioned often enough: Dark Cloud . These games captivated me since playing them as a child. (I was immediately traumatized by a purple genie eating someone alive in the opening cutscene.) But beyond simple nostalgia, the series displayed novel ideas and the fantastical charm developer Level-5 would later become known for. Thankfully, both games are available to play through the PS Store, but the series is just crying out for a remake or a new entry with expanded mechanics. Image via Sony and Level-5 The first Dark Cloud was actually Level-5’s debut game, and took the form of a dungeon-crawling RPG in a fairytale fantasy world. Other than the lovely ambience and music, there were two standout mechanics: weapon evolutions and the Georama system. Weapons in Dark Cloud could gain experience, and be given stat-boosting attachments that got absorbed when they leveled up. These boosted weapons could then evolve into a new form when certain thresholds were met, or melted down into attachments themselves to supercharge another weapon’s stats. It’s a fun, if grindy, system that rewards planning ahead and gives the number perverts something to sink their teeth into. The Georama system, on the other hand, is a lot simpler but more thematic. As you venture into the dungeons you’ll encounter orbs that contain buildings, furniture, and even people that can all brought back to the surface and used to rebuild a destroyed town (or in later areas, hidden memories and a giant robot). As you do so, the townsfolk will reward you with items and open new shops, as once-empty plains become pleasantly populated as you progress through an area. Together these systems made for a compelling game, even if other parts like the story or combat could be rather basic. Image via Sony and Level-5 Thankfully the sequel ( Dark Cloud 2 or Dark Chronicle depending on your region) would expand these mechanics as well as massively improve the feel of the gameplay. The Georama system gets expanded with more tools and the ability to step into the future to see how your towns develop. But perhaps the most interesting system, in either game, is the inventions. The technology level of the world is now firmly into magical-steampunk territory, and protagonist Max can take photos of objects all around the world to get ideas for new inventions, including new components for his customizable mech! Now every Georama item or prop in the world is also a potential ingredient for new inventions, giving you a real motivation to pore over the game’s environments. Even as other games have attempted things like combining dungeon-crawling and base-building, I don’t think I’ve seen a mechanic like this as part of an RPG. If you’re interested in more of a deep-dive into the games, Youtuber Majuular offers a pretty exhaustive one , but suffice to say I think the Dark Cloud series has interesting ideas and distinctive charm enough to be worth resurrecting even after over 20 years. Just as long as Level-5 don’t decide to use AI in development . Dark Cloud and Dark Cloud 2 are available for PS4 and PS5 via the Playstation Store.",
       "title": "The Dark Cloud Series Deserves a Revival",
       "url": "https://www.siliconera.com/the-dark-cloud-series-deserves-a-revival/"
+    },
+    "1b159439058b061ed97f": {
+      "analysis_status": "full_text",
+      "candidate_count": 1,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-07T17:04:05+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/2b7748805920e/1280x720.jpg",
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-12-07T14:00:00+00:00",
+      "reviewed_at": "2026-12-07T17:04:07+00:00",
+      "source": "nintendo_life",
+      "summary": "Get these meeces their cheeses. Remember when the Wii launched and every developer bent over backwards to build their games around its newfangled motion controls? After Nintendo officially revealed Switch 2's Mouse Mode, I fully expected the same thing to happen again in this next generation. And yet, aside from some first-person shooters, the odd crawbarred minigame, or anomalies like Drag x Drive , Switch 2 hasn't been inundated with waves of Mouse Mode-based party collections. Read the full article on nintendolife.com",
+      "title": "Review: Mouse Work (Switch 2) - Co-Op Or Solo, This Mouse Mode Cheesefest Oozes Charm",
+      "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/mouse-work"
     },
     "1b739ef3919d05c38636": {
       "analysis_status": "full_text",
@@ -1697,6 +1753,19 @@
       "title": "Kingdom Hearts Oathkeeper and Oblivion Keyblade Replicas Light Up",
       "url": "https://www.siliconera.com/kingdom-hearts-oathkeeper-and-oblivion-keyblade-replicas-light-up/"
     },
+    "2a8a8c63b08f57a5082e": {
+      "first_seen": "2026-12-07T17:04:05+00:00",
+      "image_type": "feed_preview",
+      "image_url": "https://images.nintendolife.com/9be87f4bd3983/small.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-07T14:30:00+00:00",
+      "source": "nintendo_life",
+      "summary": "Select games have also been discounted. Nintendo has announced that it is discounting another Switch 2 console bundle in the US ahead of Christmas. This time, you can save $30 on the Nintendo Switch 2 + Nintendo Switch Sports Resort bundle, with retailers selling it for $499.99 . With a suggested retail price of $529.99, Nintendo states that this is essentially a total saving of $57.98. Read the full article on nintendolife.com",
+      "title": "Nintendo Discounts Another Switch 2 Bundle Just In Time For Christmas (US)",
+      "url": "https://www.nintendolife.com/news/2026/12/nintendo-discounts-another-switch-2-bundle-just-in-time-for-christmas-us"
+    },
     "2ad1611ba96a2e97c3f7": {
       "first_seen": "2026-12-04T05:59:03+00:00",
       "image_type": "feed_preview",
@@ -1984,6 +2053,23 @@
       "title": "Stranger Than Heaven Minami Trailer Shows Ado’s Character",
       "url": "https://www.siliconera.com/stranger-than-heaven-minami-trailer-shows-ados-character/"
     },
+    "3648884500fc4fb54891": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-07T17:04:05+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/0993e12e4f6f7/1280x720.jpg",
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-12-07T11:45:00+00:00",
+      "reviewed_at": "2026-12-07T17:04:07+00:00",
+      "source": "nintendo_life",
+      "summary": "Remake will appear at The Game Awards. After its announcement back in June, it seems Resident Evil Veronica may get a firm release date at its expected appearance at this week's The Game Awards 2026 event. Currently scheduled to launch at some point in 2027 , new information from Dusk Golem – an individual known for their accurate Resident Evil leaks and info – has indicated that the game will release at some point between August and November. Read the full article on nintendolife.com",
+      "title": "Resident Evil Requiem Feedback Reportedly Pushed Veronica's Release Date",
+      "url": "https://www.nintendolife.com/news/2026/12/resident-evil-requiem-feedback-reportedly-pushed-veronicas-release-date"
+    },
     "36ddc7cb92aaf9cf235c": {
       "analysis_status": "full_text",
       "candidate_count": 0,
@@ -2239,6 +2325,23 @@
       "summary": "Publisher Koei Tecmo and developer Kou Shibusawa have canceled the previously announced Switch version of … Source",
       "title": "Nobunaga’s Ambition: Hishou for Switch canceled",
       "url": "https://www.gematsu.com/2026/11/nobunagas-ambition-hishou-for-switch-canceled"
+    },
+    "3cbae522759fb4f1f8bc": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-07T17:04:05+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/262e9fba05ee8/1280x720.jpg",
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-12-07T15:15:00+00:00",
+      "reviewed_at": "2026-12-07T17:04:06+00:00",
+      "source": "nintendo_life",
+      "summary": "Team try outs. Inazuma Eleven: Victory Road felt like a long time coming between its 2018 reveal and eventual 2025 release date, so it's only fitting that Level-5 would wait even longer to launch a free demo. The company shared on the Inazuma website that the Victory Road demo will arrive next week on 14th December , letting you try out the opening section of the game's story and a couple of other modes before choosing if you want to pick up the full release. Read the full article on nintendolife.com",
+      "title": "Inazuma Eleven Victory Road Finally Scores A Free Demo, Over A Year After Release",
+      "url": "https://www.nintendolife.com/news/2026/12/inazuma-eleven-victory-road-finally-scores-a-free-demo-over-a-year-after-release"
     },
     "3d1b35e215cea1871b87": {
       "analysis_status": "full_text",
@@ -3000,6 +3103,36 @@
       "title": "Erosion launches April 2, 2027",
       "url": "https://www.gematsu.com/2026/12/erosion-launches-april-2-2027"
     },
+    "53d49b0a960a297928a8": {
+      "first_seen": "2026-12-07T17:04:04+00:00",
+      "image_type": "feed_preview",
+      "image_url": null,
+      "kind": "official",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-12-07T01:32:36+00:00",
+      "source": "nintendo_jp",
+      "summary": "",
+      "title": "Nintendo Switch 2 ソフト『ゼルダの伝説 時のオカリナ』のCM「時の勇者篇」を公開しました。",
+      "url": "https://www.nintendo.com/jp/games/switch2/aa9ja/index.html"
+    },
+    "53fae9758ab49ae4e314": {
+      "analysis_status": "full_text",
+      "candidate_count": 1,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-07T17:04:05+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/23ee8465c081f/1280x720.jpg",
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-12-07T17:00:00+00:00",
+      "reviewed_at": "2026-12-07T17:04:05+00:00",
+      "source": "nintendo_life",
+      "summary": "Darling, it's better, down where it's wetter. Ever since Stardew Valley launched about 10 (!) years ago, farm sims have seen something of a resurgence as player interest in the cosy genre expanded. Some, such as Atomicrops or Graveyard Keeper , endeavour to take the traditional gameplay in an innovative and weird new direction, while others like My Time at Sandrock and Fields of Mistria , refine the existing formula with more modest adjustments and quality-of-life improvements. Coral Island falls more in the latter group, trading the generic rural setting for an Indonesian-themed one and building upon many of the traditional gameplay mechanics you all know and love with modest additions like bug-catching and diving. This one started in early access in 2023 and has grown and changed quite a bit over the years, shaping up into a mature, content-rich, and (most importantly) charming game. Read the full article on nintendolife.com",
+      "title": "Review: Coral Island (Switch 2) - An Addictive, Well-Written Farm Sim With A Few Hiccups",
+      "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/coral-island"
+    },
     "544d662940355ef21edb": {
       "_render_category": "collector",
       "_render_rank": 5,
@@ -3076,6 +3209,19 @@
       "summary": "Ubisoft has laid off 166 staff across its Ubisoft Montreal and Ubisoft Quebec studios, the … Source",
       "title": "Ubisoft lays off 166 staff at Montreal and Quebec studios",
       "url": "https://www.gematsu.com/2026/11/ubisoft-lays-off-166-staff-at-montreal-and-quebec-studios"
+    },
+    "5786f8a358f41077ad76": {
+      "first_seen": "2026-12-07T17:04:04+00:00",
+      "image_type": "feed_preview",
+      "image_url": null,
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-07T09:05:27+00:00",
+      "source": "gematsu",
+      "summary": "LEVEL-5 will release a “content-packed demo” for soccer RPG Inazuma Eleven: Victory Road on December … Source",
+      "title": "Inazuma Eleven: Victory Road ‘Content-Packed Demo’ launches December 14",
+      "url": "https://www.gematsu.com/2026/12/inazuma-eleven-victory-road-content-packed-demo-launches-december-14"
     },
     "57aad9b3e3b800cafd83": {
       "first_seen": "2026-12-04T05:59:03+00:00",
@@ -3380,6 +3526,23 @@
       "summary": "",
       "title": "『カラオケJOYSOUND for Nintendo Switch』のNintendo Switch 2 向け無料アップデートを本日より配信。本体の内蔵マイクで、別売のマイクがなくてもカラオケが楽しめる。",
       "url": "https://www.nintendo.com/jp/topics/article/9e9fce02-b4d6-4f31-a6ad-efced93a24d7"
+    },
+    "5ce2a045479b01832a95": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-07T17:04:04+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/STRANGER-THAN-HEAVEN_12-07-26.jpg",
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-12-07T16:02:15+00:00",
+      "reviewed_at": "2026-12-07T17:04:06+00:00",
+      "source": "gematsu",
+      "summary": "Publisher SEGA and developer RGG Studio have released the “Act 4: Atami / Act 5… Source",
+      "title": "STRANGER THAN HEAVEN ‘Act 4: Atami / Act 5: Shinjuku’ story trailer",
+      "url": "https://www.gematsu.com/2026/12/stranger-than-heaven-act-4-atami-act-5-shinjuku-story-trailer"
     },
     "5cfad78c85a14f8c417a": {
       "first_seen": "2026-11-26T15:21:10+00:00",
@@ -3928,6 +4091,19 @@
       "title": "Chasing Kaleidorider closed ‘Doki Test’ begins December 17",
       "url": "https://www.gematsu.com/2026/11/chasing-kaleidorider-closed-doki-test-begins-december-17"
     },
+    "6c1f26870c75505c8ed7": {
+      "first_seen": "2026-12-07T17:04:04+00:00",
+      "image_type": "feed_preview",
+      "image_url": null,
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-07T02:58:08+00:00",
+      "source": "gematsu",
+      "summary": "Grasshopper Manufacture filed a trademark for “Remote Control Dandy” on November 26 in Japan, which … Source",
+      "title": "Grasshopper Manufacture trademarks Remote Control Dandy in Japan",
+      "url": "https://www.gematsu.com/2026/12/grasshopper-manufacture-trademarks-remote-control-dandy-in-japan"
+    },
     "6c564c817adae8f93a14": {
       "analysis_status": "full_text",
       "candidate_count": 0,
@@ -4179,6 +4355,19 @@
       "summary": "A demo for publisher Koei Tecmo and developer Omega Force’s Attack on Titan 3 will … Source",
       "title": "Attack on Titan 3 demo launches December 1",
       "url": "https://www.gematsu.com/2026/11/attack-on-titan-3-demo-launches-december-1"
+    },
+    "71fdc0c877b90fd9acb3": {
+      "first_seen": "2026-12-07T17:04:03+00:00",
+      "image_type": "feed_preview",
+      "image_url": null,
+      "kind": "official",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-07T16:00:00+00:00",
+      "source": "xbox_wire",
+      "summary": "Starting this week, creating an account with XBOX is twice as fast. With new sign-in options, getting started is fast and simple. This is just the start of our work and you should expect more improvements in the new year. Eligible adults can now create a new XBOX account using the Apple or Google account you already have. These new sign-in options work across XBOX on console, PC, web, and mobile, including Minecraft on PC and console. How it works: When you create a new account: Select ‘Continue with Apple’ or ‘Continue with Google’ Sign in to your Apple or Google account Review what will be shared and select Continue Finish setting up your XBOX account Start playing Next time, just sign in the same way. We’re rolling this out gradually, so you might not see it right away. It will reach more players over the next few days. Apple and Google sign-up is available for eligible adults to start, and we’re working to bring it to all new accounts early next year. In the meantime, you can still sign up and sign in with one just like you do today. We want to make getting started on XBOX easier. This is one step, and we’ll keep working to make the experience easy for players. If you need a hand, XBOX Support can help. The post Faster, Simpler Ways to Sign In with XBOX appeared first on XBOX Wire .",
+      "title": "Faster, Simpler Ways to Sign In with XBOX",
+      "url": "https://news.xbox.com/en-us/2026/12/07/xbox-sign-in-faster-simpler-apple-google/"
     },
     "7249cb6983befa8c20bc": {
       "first_seen": "2026-12-01T23:55:27+00:00",
@@ -4540,6 +4729,23 @@
       "title": "Another Eden Getting SaGa Characters and Crossover",
       "url": "https://www.siliconera.com/another-eden-getting-saga-characters-and-crossover/"
     },
+    "79ca6cca9d22f14b1714": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-07T17:04:04+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/petit-planet-gigo-header-12042026.png",
+      "kind": "press",
+      "news_category": "collector",
+      "news_interest": 5,
+      "published_at": "2026-12-07T17:00:00+00:00",
+      "reviewed_at": "2026-12-07T17:04:05+00:00",
+      "source": "siliconera",
+      "summary": "GiGo Entertainment announced it will already hold a Petit Planet character merchandise campaign, even though the game just came out on December 4, 2026. The event will run from December 19, 2026 to January 24, 2027 in GiGO stores all across Japan, as well as in GiGO Online Crane. During the campaign, you’ll have the chance to win limited Petit Planet prizes. You can get carabiner-attached clear cases, die-cut cushions, and acrylic photo props. For every 500 JPY you spend on crane games with Petit Planet prizes in them, you can get a free novelty sticker. You cannot choose what you get, as it’s completely random. Finally, you can get taiyaki in the shapes of the Petit Planet characters. With each taiyaki you get, you can get a random coaster. You can also get one if you order a drink. Here’s how some of the first pieces of Petit Planet character merchandise will look. Images via GiGO and HoYoVerse Petit Planet is a new HoYoVerse gacha game. Unlike its previous and more famous projects, this is a cozy game that’s a mix between Animal Crossing and Hello Kitty Island Adventure . You can catch bugs, farm, and perform quests that have you socializing with the in-game roster of NPCs. Petit Planet is available on Windows PCs and mobile devices. A Switch 2 version will appear in 2027. The Petit Planet campaign at GiGO will run from December 19, 2026 to January 24, 2027.",
+      "title": "Petit Planet Character Merchandise Already Heading to GiGO",
+      "url": "https://www.siliconera.com/gigo-will-have-petit-planet-prizes-and-more/"
+    },
     "7a570c9cb709fc8bd8c8": {
       "first_seen": "2026-11-21T13:30:06+00:00",
       "image_type": "feed_preview",
@@ -4659,6 +4865,19 @@
       "summary": "Last week, we asked you to jump high in your favorite games using #PSshare #PSBlog for a chance to be featured. Here are this week’s highlights: call_me_xavii shared Leon riding through the sky in Resident Evil Requiem itsaPinky_fn shared their character jumping against a bright backdrop in Fortnite Gib84G shared Astro leaping over lava wearing a Gran Turismo suit in Astro Bot Shogun_Spider shared Dylan jumping in front of a Resonant location in Control Resonant AkiraAoyama_VP shares Kena jumping over foliage in Kena: Bridge of Spirits John_Varela_R shares Aloy jumping and gliding through a Cauldron in Horizon Forbidden West Search #PSshare #PSBlog on Twitter or Instagram to see more entries to this week’s theme, or be inspired by other great games featuring Photo Mode . Want to be featured in the next Share of the Week? THEME: Grand Theft Auto VI SUBMIT BY: 11:59 PM PT on December 9, 2026 Next week, share moments exploring Leonida in Grand Theft Auto VI using #PSshare #PSBlog for a chance to be featured.",
       "title": "Share of the Week: Jump",
       "url": "https://blog.playstation.com/2026/12/04/share-of-the-week-jump/"
+    },
+    "7c5939ccf4231d92b47d": {
+      "first_seen": "2026-12-07T17:04:04+00:00",
+      "image_type": "feed_preview",
+      "image_url": null,
+      "kind": "official",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-12-07T01:04:51+00:00",
+      "source": "nintendo_jp",
+      "summary": "",
+      "title": "『ファイアーエムブレム 万紫千紅 エキスパンション・パス』追加コンテンツ第2弾の配信が12月16日に決定。新たな仲間「アンナ」の加入やコラボアクセサリーが手に入る無料アップデートも同日配信。 ※本作の対象年齢は「15歳以上」です。",
+      "url": "https://www.nintendo.com/jp/topics/article/b5c040d8-7f95-460f-a1a4-e3dfcbc77c7e"
     },
     "7c778a78605576356afb": {
       "first_seen": "2026-11-20T01:56:55+00:00",
@@ -5027,6 +5246,19 @@
       "summary": "Hello, PlayStation players! Today, we’re thrilled to share a first look at Jiangnan, the largest expansion for Where Winds Meet since launch. Opening its gates on December 25 with its first gateway, Hangzhou, Jiangnan invites you into an “Eastern Venice”-style living metropolis built on water – a world as poetic as it is unpredictable. Play Video Before you set sail, mark your calendar for our year-end flagship livestream, Where Winds Meet – Beyond Showcase 2027, airing December 4, where we’ll pull back the curtain on even bigger surprises ahead. Evolving the Wuxia open world In Jiangnan, water isn’t just scenery – it shapes the rhythm of life, the thrill of exploration, and the currents of destiny. With this expansion, we set out to rethink the Wuxia open world through multi-layered aquatic exploration, a unique cinematic Eastern aesthetic, and truly player-driven consequences. A living water metropolis Your journey into Jiangnan begins in Hangzhou, a boundless water city where every canal, dock, and rooftop tells a story. Across the city’s multi-layered water towns, more than 15,000 reactive NPCs carry out their daily lives – trading, gathering, and responding organically to your presence – while over 500 boats navigate its waterways. Whether you’re weaving through crowded canalside markets or drifting across open waters, every corner of Hangzhou breathes with constant, living motion. Mastercrafted Eastern aesthetic To bring Jiangnan’s unmistakable visual identity to life, we collaborated with Oscar-winning production designer Tim Yip. Empowered by PS5’s visual immersion, the world unfolds like a living martial arts film: morning mist rolling over tranquil lakes, lantern-lit water towns mirrored on quiet ripples, swaying bamboo groves, and intricately composed classical Eastern gardens. Every frame is crafted to draw you deeper into the poetic soul of the Jianghu. A web of fate shaped by your choices Yet beneath Jiangnan’s serene surface, unseen currents are always stirring. Jiangnan introduces a deeply interconnected narrative structure where no decision happens in isolation. A single choice – who you trust, when you intervene, or what you leave behind – can ripple outward across the region, actively redirecting storylines, shifting relationships, and rewriting ultimate outcomes. Here, the legend of Jiangnan unfolds actively by your hand. Elevated campaigns on the Horizon Beyond Hangzhou’s bustling canals, darker trials await across two aesthetically elevated Campaigns: • Blood and Silk: Blending silkworm folklore with eerie folk horror, this haunting tale draws you into an unsettling mountain village to unravel a 20-year-old massacre. • Into the Green: Walk into a deadly bamboo-forest ambush featuring concept art by Tim Yip. Chart your own path across the mysterious bamboo zones, leaping between swaying stalks with a new aerial Mystic Art as you face Jiangnan’s deadliest assassin. Where Winds Meet – Beyond Showcase 2027 Want an even closer look before launch? Tune in to our year-end flagship livestream, Where Winds Meet – Beyond Showcase 2027, airing December 4 at 12:30 PM (UTC) on the official YouTube, X and Twitch channels. “Beyond” rep",
       "title": "Where Winds Meet’s Jiangnan expansion launches Dec 25",
       "url": "https://blog.playstation.com/2026/11/30/where-winds-meets-jiangnan-expansion-launches-dec-25/"
+    },
+    "8d0fe76bc6fd7f03fbb1": {
+      "first_seen": "2026-12-07T17:04:05+00:00",
+      "image_type": "feed_preview",
+      "image_url": "https://images.nintendolife.com/915d2fe6217c7/small.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-07T09:30:00+00:00",
+      "source": "nintendo_life",
+      "summary": "Time to go wild. Developer and publisher Wombat Brawler has announced that its sequel to Cast n Chill , appropriately titled Wild n Chill , will be making its way to Switch 1 & 2 in August 2027 . While the first game focused on fishing, Wild n Chill is a laidback jaunt into the wilderness; a survival game in which you forage, hunt, and craft to thrive in a stunning pixel art world. You can play on your own, but Wild n Chill also supports co-op for up to four players. Read the full article on nintendolife.com",
+      "title": "Cast N Chill Sequel Is Venturing Onto Switch 1 & 2 In 2027",
+      "url": "https://www.nintendolife.com/news/2026/12/cast-n-chill-sequel-is-venturing-onto-switch-1-and-2-in-2027"
     },
     "8d2d3e234474c014223e": {
       "first_seen": "2026-12-03T05:05:37+00:00",
@@ -5840,6 +6072,23 @@
       "title": "Pokémon Pokopia Embraces The Festive Season In Next Limited-Time Event",
       "url": "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-embraces-the-festive-season-in-next-limited-time-event"
     },
+    "a1ae4870b323f46a3c7b": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-07T17:04:04+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/being-in-love-with-the-space-dinosaur-zetton-winter-episode-dating-sim.png",
+      "kind": "press",
+      "news_category": "collector",
+      "news_interest": 5,
+      "published_at": "2026-12-07T16:00:11+00:00",
+      "reviewed_at": "2026-12-07T17:04:05+00:00",
+      "source": "siliconera",
+      "summary": "Tsuburaya Productions announced that it has launched a new dating sim that stars Zetton from the Ultraman series. The new entry, titled Uchuu Kyouryuu -Zetton- ni Koi shite (Being in Love With Zetton the Space Dinosaur) , is available to play via web browsers for a limited time until the end of January 2027. This is the third entry in the series of dating sims that Tsuburaya originally made for promotional purposes. The original dating sim launched on March 28, 2026, as part of promotions for the seventh booster pack of Ultraman Card Game . Despite this, the game’s popularity resulted in Tsuburaya launching the After Episode sequel the following month, on April 27, 2026. Although the company took down both entries on May 31, 2026, it brought them back with the new release of this third entry. Just like the first two entries, Winter Episode has multiple story branches that can lead to eight different endings. The new entry also has an original theme song titled “Peapod pop pop.” Whereas the first entry had a more comedic theme and After Episode a sad theme, Tsuburaya notes that Winter Episode has a touching story about pure romance. The Uchuu Kyouryuu -Zetton- ni Koi shite dating sim series, including the newest Winter Episode entry, is available via web browsers on PC and mobile devices until January 31, 2027.",
+      "title": "Ultraman’s Zetton Stars in a New Dating Sim",
+      "url": "https://www.siliconera.com/ultramans-zetton-stars-in-a-new-dating-sim/"
+    },
     "a1bce7e8a162a3f4369d": {
       "analysis_status": "full_text",
       "candidate_count": 0,
@@ -6015,6 +6264,23 @@
       "title": "Grand Theft Auto VI tops $3.79 billion in day one retail sales after 32.5 million pre-orders",
       "url": "https://www.gematsu.com/2026/11/grand-theft-auto-vi-tops-3-79-billion-in-day-one-retail-sales-after-32-5-million-pre-orders"
     },
+    "a80719737c3b07ae2c17": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-07T17:04:04+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/11/preview-honkai-nexus-anima-encourages-diversification.jpg",
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-12-07T14:00:00+00:00",
+      "reviewed_at": "2026-12-07T17:04:06+00:00",
+      "source": "siliconera",
+      "summary": "During the Honkai: Nexus Anima Evolution Test , we saw a beta that suggested a RTS sort of approach to a creature-catching RPG with the same sort of story elements and character designs as Genshin Impact and Honkai: Star Rail. Now that the Final Closed Beta launched, things feel more ready for launch. Part of that also means that the battle system and array of available characters makes it feel like diversifying and relying on certain traits with bonuses you find helpful is critical. It also made me appreciate that HoYoVerse is giving a five-star Anima to a player any time they get an Eidos character like Hungrille or Otto. Instead of elements in Honkai: Nexus Anima , the Anima creatures all are tied to an aspect and, if you have enough of them equipped, you get certain bonuses for all characters of that element on the field. Think of it as being akin to the Genshin Impact Artifact or Honkai: Star Rail Relic equipment effects. The Satiation line, a personal favorite, starts to get Riceblooms that offer health regen and boost their attack and MP if you have two on the field, with things scaling once you get four, six, or eight deployed. While it is possible things will change, due to this being a beta version of the game, it feels like building up teams within your team based on Aspects and their Trait (roles like tanks or attackers) is encouraged already. Screenshots by Siliconera This means that once you unlock the ability to deploy a full eight characters in a fight, it feels like HoYoVerse is setting up Honkai: Nexus Anima to be a game where even though rarity value of the creatures will matter, ensuring you get 2/4/6/8 representatives of an Aspect on the field will matter even more. Yes, getting a five-star Protector Anima like Hoggit is great. But I found a party that consisted of it with Nomnom, and Puddipup joining it on the frontline and Pupanoo, Slidoof, and Vulberry at the back offering ranged assistance was even better. Pairing them with Inkicorn and Goldfogey to take advantage of the 2 Oblivion buff and my avatar’s bonuses helped even further. That also meant having my avatar, Hungrille the Almighty Healer, and Carole as the Eidos supported all characters in the group. What I also liked about this is how it made it easier to create teams. This is handy given Honkai: Nexus Anima has a Thesophoal’s Riddles battle mode that’s akin to the Honkai: Star Rail Forgotten Hall or Genshin Impact Spiral Abyss. Once you hit a certain stage there, it becomes a two-part affair that involves multiple teams with no shared Eidos or Anima. So as long as you manage to collect 4-6 of certain types, you can build teams that play well off each other and work together from what I saw so far in this last beta. Screenshots by Siliconera I also like how diversification applies to Anima appearances too. Instead of adopting a “shinies” system like Game Freak did with Pokemon , HoYoVerse has Chroma color schemes. These are acquired via happening upon the variants in the wild, battling, defeating, and capturing them. (This also gets you points for further boosting Rapport to enhance their stats and abilities.) In some cases, you also need to solve a short “puzz",
+      "title": "Preview: Honkai: Nexus Anima Encourages Diversification",
+      "url": "https://www.siliconera.com/preview-honkai-nexus-anima-encourages-diversification/"
+    },
     "a81507b14294f5732b74": {
       "first_seen": "2026-11-19T00:31:30+00:00",
       "image_type": "feed_preview",
@@ -6045,6 +6311,19 @@
       "title": "『ピクロスS』が11月30日から期間限定で遊び放題。Nintendo Switch Online加入者限定イベント「いっせいトライアル」開催。",
       "url": "https://www.nintendo.com/jp/topics/article/024e9a9d-e9ce-44fa-a550-ae721c9cdab2"
     },
+    "aaef24f4fa89ab3f6007": {
+      "first_seen": "2026-12-07T17:04:04+00:00",
+      "image_type": "feed_preview",
+      "image_url": null,
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-12-07T00:57:58+00:00",
+      "source": "gematsu",
+      "summary": "Fire Emblem: Fortune’s Weave downloadable content “Expansion Pass Wave 2: Godly Aid” will launch on … Source",
+      "title": "Fire Emblem: Fortune’s Weave DLC ‘Expansion Pass Wave 2: Godly Aid’ launches December 16",
+      "url": "https://www.gematsu.com/2026/12/fire-emblem-fortunes-weave-dlc-expansion-pass-wave-2-godly-aid-launches-december-16"
+    },
     "aaf1c8791d010f4369bf": {
       "first_seen": "2026-11-26T15:21:10+00:00",
       "image_type": "feed_preview",
@@ -6057,6 +6336,23 @@
       "summary": "Demand for Dread. When Nintendo announced Metroid Ravenous for the Switch 2, there was a reported increase in Metroid Dread sales. This also led to a supposed boost in physical sales of the \"out-of-print\" Switch title, with some online listings asking \"well above\" the retail price. Read the full article on nintendolife.com",
       "title": "Nintendo Restocks Metroid Dread Physical Copies Ahead Of Metroid Ravenous Launch",
       "url": "https://www.nintendolife.com/news/2026/11/nintendo-restocks-metroid-dread-physical-copies-ahead-of-metroid-ravenous-launch"
+    },
+    "ab0878bfbc19219991be": {
+      "analysis_status": "full_text",
+      "candidate_count": 1,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-07T17:04:04+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/screen-shot-2026-12-07-at-82649-am.png",
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-12-07T15:00:00+00:00",
+      "reviewed_at": "2026-12-07T17:04:06+00:00",
+      "source": "siliconera",
+      "summary": "Nintendo announced the release date for both the second Fire Emblem: Fortune’s Weave Expansion Pass DLC pack and free update that will make Anna, Aurora, Jurah, and Smyrnos playable. Both will arrive on December 16, 2026. Everyone with the game gets quality-of-life adjustments and one character, but you do need the $34.99 season pass for the playable gods. That add-on can not be purchased separately and is only in the bundle. In the case of the free update, we get the opportunity to unlock Anna as a playable character in Fire Emblem: Fortune’s Weave and get some other cosmetics and updates. She’ll likely only be available if we complete certain actions in different parts of the story, as there are recruit processes for characters like her. This will happen in Part 3 of the story. The UI in battle will be more detailed after that patch. We’ll also all immediately get 3,000 Karma Shards and some items based on the mobile game Fire Emblem Shadows . (The last update had Fire Emblem Heroes and Three Houses equipment.) Thanks to the Nintendo Today announcement, we know a bit more about how to recruit the Fire Emblem: Fortune’s Weave gods Aurora, Jurah, and Smyrnos. All three are only available in Part 3. Each one has requirements to fulfill to acquire. Each one will have a quest called “Aurora’s Request,” “Jurah’s Request,” and “Smyrnos’ Request,” then will have an additional mission after that. Aurora also requires someone to beat Cai’s storyline, so he’s around in Part 3. Go Ad-Free With Siliconera+ View the site with no ads, be able to provide direct feedback about what we cover, and be automatically entered into our monthly PC game giveaway. Join Siliconera+ Fire Emblem: Fortune’s Weave is on the Switch 2 and gets the free patch with playable Anna and paid Expansion Pass Wave 2 DLC with Aurora, Jurah, and Smyrnos arrives on December 16, 2026. We may earn a commission if you purchase from certain links. Learn more here .",
+      "title": "Fire Emblem:Fortune’s Weave Gets Playable Anna, Aurora, Jurah, and Smyrnos in December",
+      "url": "https://www.siliconera.com/fire-emblemfortunes-weave-gets-playable-anna-aurora-jurah-and-smyrnos-in-december/"
     },
     "ab8ab1809c3056496edd": {
       "analysis_status": "full_text",
@@ -6623,6 +6919,19 @@
       "title": "Best Buy Black Friday 2026 Game and Console Sales Start",
       "url": "https://www.siliconera.com/best-buy-black-friday-2026-game-and-console-sales-start/"
     },
+    "b9b1a16d744ad297821d": {
+      "first_seen": "2026-12-07T17:04:04+00:00",
+      "image_type": "feed_preview",
+      "image_url": null,
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-12-06T20:00:00+00:00",
+      "source": "siliconera",
+      "summary": "With some prize figures, or items in general, it can feel like they were designed to be viewed from a certain angle or perspective. The nature of the pose, the expression on the character’s face, or even the way they need to be positioned to balance properly, means you need a certain space or place for them. The Bandai Namco Banpresto Hatsune Miku Holiday Memories Game figure of the character dressed in full gamer attire while seated with a controller isn’t one of those. Instead, this Banpresto prize figure of the Vocaloid looks good in any possible place or position due to the way the pose. First, this Banpresto prize figure of Hatsune Miku arrives in some pretty secure packaging. There’s clear plastic holding the main character and her twintails in place. Each pigtail has a different shaped peg at the end, so there’s no question where each one fits. And because this is a character in a seated pose that’s only about five inches tall, you don’t need to worry about any extra base. Just push the hair pieces into the right spots, and she’s ready to be displayed. I will say the left pigtail is more difficult to get into place, due to the position of the angel wing and the pin part for it being more of a rectangular shape, but it didn’t take too much finagling to work it out. Photos by Siliconera From there, and this is the great part about the “gamer” Hatsune Miku figure, I found you can put her pretty much anywhere and she looks fine. If you put her on a lower shelf of a shelving unit, she almost looks a little surprised or shy and you might even be able to see the accents on the controller. (The buttons are actually painted!) Put her at eye level, and you get a better view of her hair clip, angel wing headset, and outfit. I also found the figure looks super cute if you take a picture that highlights the fact she’s resting the controller on her knees. Photos by Siliconera It’s also a figure where it does look good at different angles. If you position her so she’s directly facing a person, you can see her full expression. Go for a side view, and her angel wing accessory on her back and fanned out hair really stands out. The pigtails are absolutely gorgeous here, as the plastic becomes more translucent towards the ends and we start to see more strands billow out. It also means we can see the white pinstripes on her shorts and sleeves. I honestly wish there’d been more decorative accents on her back around the wing accessory, because the figure actually looks really pretty if you position her in a way where you look at her from behind to see the zigzagging hair part. Photos by Siliconera I will say there’s one flaw with the Hatsune Miku Holiday Memories Game prize figure, and it has to do with her twin tail pigtails. No matter how well I jammed them into her head and flush they were with the slots, it seemed like the hair didn’t always lay perfectly flat on the desk, shelf, or table where I’d attempt to display her. It’s a bit frustrating, and I wish her hair had been a bit easier to attach to ensure things were flush with the surface where she’d sit. Minor quirks aside, Bandai Namco’s Banpresto Hatsune Miku Holiday Memories Game figure is a cute o",
+      "title": "Hatsune Miku Holiday Memories Game Figure Is Charming at All Angles",
+      "url": "https://www.siliconera.com/hatsune-miku-holiday-memories-game-figure-is-charming-at-all-angles/"
+    },
     "bb2383b602a4ef386bd8": {
       "analysis_status": "full_text",
       "candidate_count": 0,
@@ -6986,6 +7295,23 @@
       "title": "2026冬『Nintendo Switch Sports Resort』・『トモダチコレクション わくわく生活／リズム天国 ミラクルスターズ』のCMを公開しました。",
       "url": "https://www.nintendo.com/jp/hardware/2026-winter/index.html"
     },
+    "c32abb15433f276fe252": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-07T17:04:05+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/da6545f866de3/1280x720.jpg",
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-12-07T16:00:00+00:00",
+      "reviewed_at": "2026-12-07T17:04:06+00:00",
+      "source": "nintendo_life",
+      "summary": "Do you see it coming? If you're praying for some Persona news at The Game Awards later this week, you might be in luck. A special Persona 30th anniversary performance will be taking place during the showcase later this week. Revealed on social media , the performance will highlight some of the series' best music from its 30-year history. Read the full article on nintendolife.com",
+      "title": "Persona 30th Anniversary Performance Brings Hope For P6 News At The Game Awards",
+      "url": "https://www.nintendolife.com/news/2026/12/persona-30th-anniversary-performance-brings-hope-for-p6-news-at-the-game-awards"
+    },
     "c40d746258277c4e52fa": {
       "analysis_status": "full_text",
       "candidate_count": 1,
@@ -7032,6 +7358,19 @@
       "summary": "The sixth chapter is \"progressing well\". Toby Fox, the creator of Deltarune (and Undertale ), has this week released his 'Fall 2026' newsletter, giving fans a \"status update\" on Chapter 6...and Chapter 7. Firstly, Chapter 6 is \"progressing well\", and the game is now a \"structurally complete draft\" that can be played from start to finish. In saying this, it will still take a \"bit longer\" to finish up some other scenes and details: Read the full article on nintendolife.com",
       "title": "Toby Fox Shares Deltarune Chapter 6 And 7 Development Update",
       "url": "https://www.nintendolife.com/news/2026/11/toby-fox-shares-deltarune-chapter-6-and-7-development-update"
+    },
+    "c4c06849687ad30f3b84": {
+      "first_seen": "2026-12-07T17:04:05+00:00",
+      "image_type": "feed_preview",
+      "image_url": "https://images.nintendolife.com/63a17030ce0a2/small.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-07T13:15:00+00:00",
+      "source": "nintendo_life",
+      "summary": "Teensie Tweaks. Rayman Legends Retold finally launched on Switch 2 last week and, much like the original version of it, it's a delight. It's not without its issues, though, and today, Ubisoft has released the game's first title update to start squishing some of those pesky bugs. Read the full article on nintendolife.com",
+      "title": "Rayman Legends Retold Update Improves Switch 2 Performance, Here Are The Full Patch Notes",
+      "url": "https://www.nintendolife.com/news/2026/12/rayman-legends-retold-update-improves-switch-2-performance-here-are-the-full-patch-notes"
     },
     "c4e88ca898bd643f8405": {
       "analysis_status": "full_text",
@@ -7101,6 +7440,19 @@
       "summary": "Metroidvania / side-scrolling action adventure game Bloodbreaker: Labyrinth of the Witch will launch for PlayStation … Source",
       "title": "Bloodbreaker: Labyrinth of the Witch launches in July 2027 for PS5, Xbox Series, Switch 2, Switch, and PC",
       "url": "https://www.gematsu.com/2026/12/bloodbreaker-labyrinth-of-the-witch-launches-in-july-2027-for-ps5-xbox-series-switch-2-switch-and-pc"
+    },
+    "c72a4d41ae7abcd6d980": {
+      "first_seen": "2026-12-07T17:04:05+00:00",
+      "image_type": "feed_preview",
+      "image_url": "https://images.nintendolife.com/606a404e57427/small.jpg",
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-12-07T04:00:00+00:00",
+      "source": "nintendo_life",
+      "summary": "Here's what's on the way. In October, Nintendo lifted the lid on an Expansion Pass for its new Switch 2 tactical RPG, Fire Emblem: Fortune's Weave . Read the full article on nintendolife.com",
+      "title": "Fire Emblem: Fortune's Weave Free Update (Version 1.2.0) And Expansion Pass 'Wave 2' DLC Out Next Week",
+      "url": "https://www.nintendolife.com/news/2026/12/fire-emblem-fortunes-weave-free-update-version-1-2-0-and-expansion-pass-wave-2-dlc-out-next-week"
     },
     "c74c1c02d4be1424ea95": {
       "analysis_status": "full_text",
@@ -7256,6 +7608,23 @@
       "summary": "Tom the Postgirl is an unusual kind of adventure game. There are some point-and-click elements, as the side quests involve getting specific items to fulfill supplemental goals. There’s a very loose story. But it’s really more about stalking, peeping through windows, and spying on weird people throughout a strange town while making unusual deliveries and maybe getting up to mischief. It’s not as robust as something like Thank Goodness You’re Here , but definitely feels like it. The finished game is a strange little comedic dalliance that is basically a way to pass an afternoon. Tom is the newest post office employee in a small rural town. She starts as an intern delivering packages to a few houses. However, after a few successful deliveries, she’s quickly bumped up to a full-fledged employee. Which means more packages to deliver and people to spy on as she does. Each act of Tom the Postgirl goes about the same. You get to a new area with an array of packages given to you by your boss. You visit each house and make the delivery. However, you don’t just knock on the door or ring the bell and hand over the item. While there, you can also peek in on everyone in the area. This might mean looking at things like trees, in bushes, or in hay bales or peeking through windows and loose boards in buildings to see what’s happening in all those spots. Doing so before and after a delivery can cause the scenes to change, suggesting more insights into these impromptu storylines and potentially illicit affairs. All of these require no thought to complete. When you enter a building where a delivery will be made, you don’t need to find the right package. It will automatically appear. Peeping is optional, but it’s very boring if you don’t. It’s really more about being a voyeur and enjoying the silly, absurd moments you see as a result. Go Ad-Free With Siliconera+ View the site with no ads, be able to provide direct feedback about what we cover, and be automatically entered into our monthly PC game giveaway. Join Siliconera+ This isn’t to say there’s no gameplay in Tom the Postgirl . While the actual deliveries are straightforward (peeping aside), each area also has a side quest associated with it. For example, spoilers aside, the first act involves finding seven missing chickens. You’ll get a pair of binoculars to use use to help with that. This means searching the scenes you know of to see where the missing birds might be. (And then slapping a stamp on ‘em and kicking ‘em home again.) Another act involves a garden event side quest, which involves Tom entering at the last minute and potentially “preparing” her own plot for judging as she goes about her rounds. Images via Oopsie Daisies and Arte France I referenced Thank Goodness You’re Here earlier and, Tom the Postgirl does feel similar. It can also be quite silly, dark, and obscure. The personalities of other characters help provide additional antics to enjoy. It’s going to be weird. Maybe even off-putting sometimes. But it’s always going to be goofy in a stylish, cartoonish sort of way and let you engage as much as you’d like. Tom the Postgirl is goofy fun, though some of the humorous situations are a bit niche",
       "title": "Review: Tom the Postgirl Pairs Peeping With Absurdity",
       "url": "https://www.siliconera.com/review-tom-the-postgirl-pairs-peeping-with-absurdity/"
+    },
+    "cd3377b7a1352eb092f2": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-07T17:04:05+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/3531bb4b323e2/1280x720.jpg",
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-12-07T10:15:00+00:00",
+      "reviewed_at": "2026-12-07T17:04:08+00:00",
+      "source": "nintendo_life",
+      "summary": "Devs explain why it's arriving later. If you're anything like us, then chances are you were up in arms regarding the apparent lack of Persona 4 Revival on Switch 2 after its initial announcement. Thankfully, the remake is coming to Nintendo's latest console after all, but it seems the process hasn't been easy for developer Atlus. In fact, the company almost gave up on it entirely. This comes via a new interview at This Is Game (thanks, Nintendo Everything ) with executive producer Kazuhisa Wada and director Daisuke Yajima, who explain why the game is arriving later than other platforms. Read the full article on nintendolife.com",
+      "title": "Atlus Nearly Gave Up On Porting Persona 4 Revival To The Switch 2",
+      "url": "https://www.nintendolife.com/news/2026/12/atlus-nearly-gave-up-on-porting-persona-4-revival-to-the-switch-2"
     },
     "cdb619f748ac82e058b4": {
       "first_seen": "2026-12-03T05:05:36+00:00",
@@ -8411,6 +8780,23 @@
       "title": "Homura Hime coming to PS5 in 2027",
       "url": "https://www.gematsu.com/2026/11/homura-hime-coming-to-ps5-in-2027"
     },
+    "eb17e7ce062e97e1475e": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-07T17:04:05+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/a0997e3f4d7b7/1280x720.jpg",
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-12-07T12:30:00+00:00",
+      "reviewed_at": "2026-12-07T17:04:07+00:00",
+      "source": "nintendo_life",
+      "summary": "Gotta channel 'em all. ICYMI, Bytten Studio and Raw Fury have revealed that creature-collecting RPG sequel Cassette Beasts 2002 launches on 4th March 2027 on Switch 2. Confirmed during Friday's PC Gaming Show: Most Wanted, the sequel to 2023's excellent Cassette Beasts , the action moves from the island of New Wirral to the London-inspired Nodnol. That also means new characters, new creatures to collect and fuse, and even a little bit of romance. Read the full article on nintendolife.com",
+      "title": "Cassette Beasts' Switch 2 Sequel Mixes Up March 2027 Release",
+      "url": "https://www.nintendolife.com/news/2026/12/cassette-beasts-switch-2-sequel-mixes-up-march-2027-release"
+    },
     "eb54be7f9c676aa55469": {
       "analysis_status": "full_text",
       "candidate_count": 4,
@@ -9303,6 +9689,14 @@
       ],
       "title": "Kingdom Hearts Oathkeeper and Oblivion Keyblade Replicas Light Up"
     },
+    "438f533ba593a9fe9005": {
+      "first_seen": "2026-12-07T14:00:00+00:00",
+      "id": "438f533ba593a9fe9005",
+      "source_urls": [
+        "https://www.nintendolife.com/reviews/nintendo-switch-2/mouse-work"
+      ],
+      "title": "Review: Mouse Work (Switch 2) - Co-Op Or Solo, This Mouse Mode Cheesefest Oozes Charm"
+    },
     "55d8cf619e6e5a7c5822": {
       "first_seen": "2026-12-04T16:00:00+00:00",
       "id": "55d8cf619e6e5a7c5822",
@@ -9310,6 +9704,14 @@
         "https://www.nintendolife.com/news/2026/12/gallery-okami-fans-will-go-nuts-over-fangamers-latest-merch-drop"
       ],
       "title": "Gallery: Okami Fans Will Go Nuts Over Fangamer's Latest Merch Drop"
+    },
+    "63f77ce10d67807e5b9a": {
+      "first_seen": "2026-12-07T17:00:00+00:00",
+      "id": "63f77ce10d67807e5b9a",
+      "source_urls": [
+        "https://www.nintendolife.com/reviews/nintendo-switch-2/coral-island"
+      ],
+      "title": "Review: Coral Island (Switch 2) - An Addictive, Well-Written Farm Sim With A Few Hiccups"
     },
     "6544387758667d08286c": {
       "first_seen": "2026-11-26T20:00:00+00:00",
@@ -9326,6 +9728,14 @@
         "https://www.nintendolife.com/news/2026/12/grave-seasons-physical-release-launches-alongside-the-cutest-roundest-merch"
       ],
       "title": "Grave Seasons Physical Release Launches Alongside The Cutest, Roundest Merch"
+    },
+    "738cf6722aed289b7756": {
+      "first_seen": "2026-12-07T15:00:00+00:00",
+      "id": "738cf6722aed289b7756",
+      "source_urls": [
+        "https://www.siliconera.com/fire-emblemfortunes-weave-gets-playable-anna-aurora-jurah-and-smyrnos-in-december/"
+      ],
+      "title": "Fire Emblem:Fortune’s Weave Gets Playable Anna, Aurora, Jurah, and Smyrnos in December"
     },
     "8115c4c633205d3c02ec": {
       "first_seen": "2026-12-03T19:00:00+00:00",
@@ -11122,7 +11532,7 @@
       "timing_precheck": {
         "assumed_lead_days": 14,
         "date_source": "seasonal_heuristic_not_product_release",
-        "days_remaining": 19,
+        "days_remaining": 18,
         "estimated_peak": "2026-12-25",
         "season": "winter_holiday",
         "status": "time_available"
@@ -12666,6 +13076,144 @@
         "status": "unknown"
       }
     },
+    "3ae8f05e3f4e5d7417f4": {
+      "aliases": [],
+      "competition": {
+        "checked_at": "2026-12-07T17:04:14+00:00",
+        "contextual_name_candidates": 0,
+        "coverage": "multi_query_search_samples_only_no_visual_confirmation",
+        "listings": [],
+        "name_only_candidates": 0,
+        "queries": [
+          "Conclusion Coral Island stands",
+          "Conclusion Coral Island"
+        ],
+        "queries_failed": 0,
+        "queries_successful": 2,
+        "query_reports": [
+          {
+            "query": "Conclusion Coral Island stands",
+            "sample_size": 2,
+            "search_total": 2,
+            "status": "sampled"
+          },
+          {
+            "query": "Conclusion Coral Island",
+            "sample_size": 2,
+            "search_total": 2,
+            "status": "sampled"
+          }
+        ],
+        "sample_limit": 20,
+        "sample_size": 4,
+        "schema_version": 3,
+        "search_total": null,
+        "similar_name_candidates": 0,
+        "status": "sampled",
+        "verified_exact_count": null
+      },
+      "demand_evidence": [],
+      "design_hypothesis": {
+        "demand_evidence": "not_checked",
+        "derived_from_product_id": "74247dd7a76c490d2831",
+        "id": "4c88e7b209c3609e3dec",
+        "kind": "functional_display",
+        "originality": "requires_human_review",
+        "status": "untested",
+        "title": "Original FDM-friendly display accessory"
+      },
+      "discovery_date": "2026-12-07T17:04:05+00:00",
+      "discovery_note": "Discovered during article analysis",
+      "document_first_seen": "2026-12-07T17:04:05+00:00",
+      "event_id": "63f77ce10d67807e5b9a",
+      "evidence": [
+        {
+          "excerpt": "ut it nonetheless stands out as a noticeable blemish on an otherwise enjoyable game. Conclusion Coral Island stands tall as a strong entry in an overcrowded genre, demonstrating mastery",
+          "extraction_confidence": 0.6,
+          "extraction_method": "named_object_in_source",
+          "source_span": "Conclusion Coral Island stands",
+          "type": "press_article",
+          "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/coral-island"
+        }
+      ],
+      "fdm_precheck": {
+        "geometry_tested": false,
+        "reason": "flat bases often FDM friendly",
+        "risk": "low_provisional",
+        "status": "preliminary_only"
+      },
+      "first_signal_date": "2026-12-07T17:00:00+00:00",
+      "id": "3ae8f05e3f4e5d7417f4",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/23ee8465c081f/1280x720.jpg",
+      "kind": "stand",
+      "language": "en",
+      "last_changed": "2026-12-07T17:04:05+00:00",
+      "name": "Conclusion Coral Island stands",
+      "origin": "Review: Coral Island (Switch 2) - An Addictive, Well-Written Farm Sim With A Few Hiccups",
+      "product_id": "74247dd7a76c490d2831",
+      "region": "global",
+      "rights_status": "unverified",
+      "score": {
+        "blockers": [
+          "demand_not_checked",
+          "fdm_geometry_not_tested",
+          "originality_not_reviewed"
+        ],
+        "confidence": 25,
+        "coverage": {
+          "checked": 2,
+          "dimensions": {
+            "competition": true,
+            "demand": false,
+            "event": true,
+            "fdm": false,
+            "timing": false
+          },
+          "total": 5
+        },
+        "decision": "WATCH",
+        "dimensions": {
+          "competition": {
+            "sampled": 4,
+            "status": "sampled",
+            "verified_exact_count": null
+          },
+          "concept": {
+            "status": "untested"
+          },
+          "demand": {
+            "independent_hosts": 0,
+            "levels": [],
+            "status": "not_checked"
+          },
+          "fdm": {
+            "geometry_tested": false,
+            "risk": "low_provisional",
+            "status": "preliminary_only"
+          },
+          "timing": {
+            "date_source": "not_checked",
+            "status": "unknown"
+          }
+        },
+        "lower": null,
+        "missing_factors": [
+          "gap",
+          "demand",
+          "fdm",
+          "timing"
+        ],
+        "notes": "Search samples and editorial news are not verified buying demand.",
+        "score_version": "evidence-gates-v3",
+        "upper": null
+      },
+      "source_kind": "press",
+      "timing_precheck": {
+        "date_source": "not_checked",
+        "status": "unknown"
+      }
+    },
     "3b0c6c017b03b195b03b": {
       "aliases": [
         "ノワールデデデ&ハイドラ フィギュア",
@@ -13789,6 +14337,420 @@
           "fdm": {
             "geometry_tested": false,
             "risk": "unknown",
+            "status": "preliminary_only"
+          },
+          "timing": {
+            "date_source": "not_checked",
+            "status": "unknown"
+          }
+        },
+        "lower": null,
+        "missing_factors": [
+          "gap",
+          "demand",
+          "fdm",
+          "timing"
+        ],
+        "notes": "Search samples and editorial news are not verified buying demand.",
+        "score_version": "evidence-gates-v3",
+        "upper": null
+      },
+      "source_kind": "press",
+      "timing_precheck": {
+        "date_source": "not_checked",
+        "status": "unknown"
+      }
+    },
+    "4dc11da3ace32c8d1d93": {
+      "aliases": [],
+      "competition": {
+        "checked_at": "2026-12-07T17:04:10+00:00",
+        "contextual_name_candidates": 18,
+        "coverage": "multi_query_search_samples_only_no_visual_confirmation",
+        "listings": [
+          {
+            "currency": "EUR",
+            "match": "contextual_name_candidate",
+            "name": "Camilla Fire Emblem Fates Black Crown Black Horns Head Piece Head Bands Cosplay",
+            "price": 0.0,
+            "published_at": "2021-05-09T12:02:49Z",
+            "url": "https://cults3d.com/:422678"
+          },
+          {
+            "currency": "EUR",
+            "match": "contextual_name_candidate",
+            "name": "Lucina -Fire Emblem Awakening Figure For 3D Printing",
+            "price": 19.9,
+            "published_at": "2024-05-26T13:40:55Z",
+            "url": "https://cults3d.com/:2022467"
+          },
+          {
+            "currency": "EUR",
+            "match": "contextual_name_candidate",
+            "name": "Tharja From Fire Emblem Magic Book Cosplay",
+            "price": 0.0,
+            "published_at": "2021-06-02T15:32:16Z",
+            "url": "https://cults3d.com/:442352"
+          },
+          {
+            "currency": "EUR",
+            "match": "contextual_name_candidate",
+            "name": "Fire Emblem Black Knight",
+            "price": 0.0,
+            "published_at": "2022-12-17T03:36:07Z",
+            "url": "https://cults3d.com/:966173"
+          },
+          {
+            "currency": "EUR",
+            "match": "contextual_name_candidate",
+            "name": "Fire Emblem Fates Camilla Silver Axe Cosplay Weapon",
+            "price": 0.0,
+            "published_at": "2021-05-08T15:53:45Z",
+            "url": "https://cults3d.com/:422138"
+          },
+          {
+            "currency": "EUR",
+            "match": "contextual_name_candidate",
+            "name": "Ike (Fire Emblem)",
+            "price": 4.63,
+            "published_at": "2023-01-04T11:46:45Z",
+            "url": "https://cults3d.com/:992888"
+          },
+          {
+            "currency": "EUR",
+            "match": "contextual_name_candidate",
+            "name": "Ingrid Galatea - Fire Emblem Three-Houses  Game Figurine STL for 3D Printing",
+            "price": 19.9,
+            "published_at": "2023-11-17T13:10:26Z",
+            "url": "https://cults3d.com/:1584007"
+          },
+          {
+            "currency": "EUR",
+            "match": "contextual_name_candidate",
+            "name": "Tharja [Fire Emblem]",
+            "price": 11.11,
+            "published_at": "2024-08-08T16:04:10Z",
+            "url": "https://cults3d.com/:2192724"
+          },
+          {
+            "currency": "EUR",
+            "match": "contextual_name_candidate",
+            "name": "Byleth (Fire Emblem)",
+            "price": 4.63,
+            "published_at": "2023-09-10T22:49:14Z",
+            "url": "https://cults3d.com/:1442230"
+          },
+          {
+            "currency": "EUR",
+            "match": "contextual_name_candidate",
+            "name": "Lucina - Fire Emblem",
+            "price": 18.52,
+            "published_at": "2022-06-14T17:10:07Z",
+            "url": "https://cults3d.com/:754995"
+          },
+          {
+            "currency": "EUR",
+            "match": "contextual_name_candidate",
+            "name": "Petra MacNeary, Fire Emblem: Three Houses",
+            "price": 14.81,
+            "published_at": "2023-12-21T03:45:37Z",
+            "url": "https://cults3d.com/:1656912"
+          },
+          {
+            "currency": "EUR",
+            "match": "contextual_name_candidate",
+            "name": "Corrin - Fire Emblem",
+            "price": 18.52,
+            "published_at": "2022-03-11T18:16:49Z",
+            "url": "https://cults3d.com/:661956"
+          },
+          {
+            "currency": "EUR",
+            "match": "contextual_name_candidate",
+            "name": "Fire Emblem Awakening Falchion Sword - Weapon for Cosplay",
+            "price": 16.0,
+            "published_at": "2019-08-17T16:35:11Z",
+            "url": "https://cults3d.com/:69306"
+          },
+          {
+            "currency": "EUR",
+            "match": "contextual_name_candidate",
+            "name": "Marianne: fire emblem bunny version",
+            "price": 12.04,
+            "published_at": "2023-09-19T01:07:40Z",
+            "url": "https://cults3d.com/:1459744"
+          },
+          {
+            "currency": "EUR",
+            "match": "contextual_name_candidate",
+            "name": "Veronica - Fire emblem",
+            "price": 9.26,
+            "published_at": "2024-01-17T03:27:59Z",
+            "url": "https://cults3d.com/:1718111"
+          },
+          {
+            "currency": "EUR",
+            "match": "contextual_name_candidate",
+            "name": "Fire Emblem - Black Knight",
+            "price": 0.0,
+            "published_at": "2023-12-17T12:20:29Z",
+            "url": "https://cults3d.com/:1648038"
+          },
+          {
+            "currency": "EUR",
+            "match": "contextual_name_candidate",
+            "name": "Fire Emblem Awakening Robin Levin Sword - Weapon Cosplay 3D print model",
+            "price": 16.0,
+            "published_at": "2019-05-20T17:17:01Z",
+            "url": "https://cults3d.com/:57365"
+          },
+          {
+            "currency": "EUR",
+            "match": "contextual_name_candidate",
+            "name": "Tharja From Fire Emblem Bangle Cosplay",
+            "price": 0.0,
+            "published_at": "2021-06-02T15:35:56Z",
+            "url": "https://cults3d.com/:442357"
+          }
+        ],
+        "name_only_candidates": 0,
+        "queries": [
+          "Fire Emblem"
+        ],
+        "queries_failed": 0,
+        "queries_successful": 1,
+        "query_reports": [
+          {
+            "query": "Fire Emblem",
+            "sample_size": 20,
+            "search_total": 608,
+            "status": "sampled"
+          }
+        ],
+        "sample_limit": 20,
+        "sample_size": 20,
+        "schema_version": 3,
+        "search_total": null,
+        "similar_name_candidates": 0,
+        "status": "sampled",
+        "verified_exact_count": null
+      },
+      "demand_evidence": [],
+      "design_hypothesis": {
+        "demand_evidence": "not_checked",
+        "derived_from_product_id": "bfa2af4a63fc2e899007",
+        "id": "91c9685a2d1c1bd87ecd",
+        "kind": "original_printable_object",
+        "originality": "requires_human_review",
+        "status": "untested",
+        "title": "Original FDM-printable object"
+      },
+      "discovery_date": "2026-12-07T17:04:06+00:00",
+      "discovery_note": "Discovered during article analysis",
+      "document_first_seen": "2026-12-07T17:04:04+00:00",
+      "event_id": "738cf6722aed289b7756",
+      "evidence": [
+        {
+          "excerpt": "Fire Emblem:Fortune’s Weave Gets Playable Anna, Aurora, Jurah, and Smyrnos in December. Nintendo ann",
+          "extraction_confidence": 0.6,
+          "extraction_method": "named_object_in_source",
+          "source_span": "Fire Emblem",
+          "type": "press_article",
+          "url": "https://www.siliconera.com/fire-emblemfortunes-weave-gets-playable-anna-aurora-jurah-and-smyrnos-in-december/"
+        }
+      ],
+      "fdm_precheck": {
+        "geometry_tested": false,
+        "reason": "geometry unknown",
+        "risk": "unknown",
+        "status": "preliminary_only"
+      },
+      "first_signal_date": "2026-12-07T15:00:00+00:00",
+      "id": "4dc11da3ace32c8d1d93",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/screen-shot-2026-12-07-at-82649-am.png",
+      "kind": "emblem",
+      "language": "en",
+      "last_changed": "2026-12-07T17:04:06+00:00",
+      "name": "Fire Emblem",
+      "origin": "Fire Emblem:Fortune’s Weave Gets Playable Anna, Aurora, Jurah, and Smyrnos in December",
+      "product_id": "bfa2af4a63fc2e899007",
+      "region": "japan_global",
+      "rights_status": "unverified",
+      "score": {
+        "blockers": [
+          "demand_not_checked",
+          "fdm_geometry_not_tested",
+          "originality_not_reviewed"
+        ],
+        "confidence": 25,
+        "coverage": {
+          "checked": 2,
+          "dimensions": {
+            "competition": true,
+            "demand": false,
+            "event": true,
+            "fdm": false,
+            "timing": false
+          },
+          "total": 5
+        },
+        "decision": "WATCH",
+        "dimensions": {
+          "competition": {
+            "sampled": 20,
+            "status": "sampled",
+            "verified_exact_count": null
+          },
+          "concept": {
+            "status": "untested"
+          },
+          "demand": {
+            "independent_hosts": 0,
+            "levels": [],
+            "status": "not_checked"
+          },
+          "fdm": {
+            "geometry_tested": false,
+            "risk": "unknown",
+            "status": "preliminary_only"
+          },
+          "timing": {
+            "date_source": "not_checked",
+            "status": "unknown"
+          }
+        },
+        "lower": null,
+        "missing_factors": [
+          "gap",
+          "demand",
+          "fdm",
+          "timing"
+        ],
+        "notes": "Search samples and editorial news are not verified buying demand.",
+        "score_version": "evidence-gates-v3",
+        "upper": null
+      },
+      "source_kind": "press",
+      "timing_precheck": {
+        "date_source": "not_checked",
+        "status": "unknown"
+      }
+    },
+    "50e864209ebb23e01159": {
+      "aliases": [],
+      "competition": {
+        "checked_at": "2026-12-07T17:04:09+00:00",
+        "contextual_name_candidates": 0,
+        "coverage": "multi_query_search_samples_only_no_visual_confirmation",
+        "listings": [],
+        "name_only_candidates": 0,
+        "queries": [
+          "Mouse Work stands",
+          "Mouse Work"
+        ],
+        "queries_failed": 0,
+        "queries_successful": 2,
+        "query_reports": [
+          {
+            "query": "Mouse Work stands",
+            "sample_size": 9,
+            "search_total": 9,
+            "status": "sampled"
+          },
+          {
+            "query": "Mouse Work",
+            "sample_size": 20,
+            "search_total": 828,
+            "status": "sampled"
+          }
+        ],
+        "sample_limit": 20,
+        "sample_size": 29,
+        "schema_version": 3,
+        "search_total": null,
+        "similar_name_candidates": 0,
+        "status": "sampled",
+        "verified_exact_count": null
+      },
+      "demand_evidence": [],
+      "design_hypothesis": {
+        "demand_evidence": "not_checked",
+        "derived_from_product_id": "7536035a437187469b5b",
+        "id": "813cb8a85a0cb2dce808",
+        "kind": "functional_display",
+        "originality": "requires_human_review",
+        "status": "untested",
+        "title": "Original FDM-friendly display accessory"
+      },
+      "discovery_date": "2026-12-07T17:04:07+00:00",
+      "discovery_note": "Discovered during article analysis",
+      "document_first_seen": "2026-12-07T17:04:05+00:00",
+      "event_id": "438f533ba593a9fe9005",
+      "evidence": [
+        {
+          "excerpt": "hile it might not beat out the all-timer game night offerings available on Switch 2, Mouse Work stands apart as something that feels refreshingly different and so obvious that I can't q",
+          "extraction_confidence": 0.6,
+          "extraction_method": "named_object_in_source",
+          "source_span": "Mouse Work stands",
+          "type": "press_article",
+          "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/mouse-work"
+        }
+      ],
+      "fdm_precheck": {
+        "geometry_tested": false,
+        "reason": "flat bases often FDM friendly",
+        "risk": "low_provisional",
+        "status": "preliminary_only"
+      },
+      "first_signal_date": "2026-12-07T14:00:00+00:00",
+      "id": "50e864209ebb23e01159",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/2b7748805920e/1280x720.jpg",
+      "kind": "stand",
+      "language": "en",
+      "last_changed": "2026-12-07T17:04:07+00:00",
+      "name": "Mouse Work stands",
+      "origin": "Review: Mouse Work (Switch 2) - Co-Op Or Solo, This Mouse Mode Cheesefest Oozes Charm",
+      "product_id": "7536035a437187469b5b",
+      "region": "global",
+      "rights_status": "unverified",
+      "score": {
+        "blockers": [
+          "demand_not_checked",
+          "fdm_geometry_not_tested",
+          "originality_not_reviewed"
+        ],
+        "confidence": 25,
+        "coverage": {
+          "checked": 2,
+          "dimensions": {
+            "competition": true,
+            "demand": false,
+            "event": true,
+            "fdm": false,
+            "timing": false
+          },
+          "total": 5
+        },
+        "decision": "WATCH",
+        "dimensions": {
+          "competition": {
+            "sampled": 29,
+            "status": "sampled",
+            "verified_exact_count": null
+          },
+          "concept": {
+            "status": "untested"
+          },
+          "demand": {
+            "independent_hosts": 0,
+            "levels": [],
+            "status": "not_checked"
+          },
+          "fdm": {
+            "geometry_tested": false,
+            "risk": "low_provisional",
             "status": "preliminary_only"
           },
           "timing": {
@@ -16592,7 +17554,7 @@
       "timing_precheck": {
         "assumed_lead_days": 14,
         "date_source": "seasonal_heuristic_not_product_release",
-        "days_remaining": 19,
+        "days_remaining": 18,
         "estimated_peak": "2026-12-25",
         "season": "winter_holiday",
         "status": "time_available"
@@ -19367,7 +20329,7 @@
     "c45d9ee3537ffa8cde38": {
       "aliases": [],
       "competition": {
-        "checked_at": "2026-12-06T15:30:49+00:00",
+        "checked_at": "2026-12-07T17:04:36+00:00",
         "query_attempts": 1,
         "reason": "api_or_response_error",
         "status": "failed"
@@ -23526,6 +24488,36 @@
         "b29bb1b6032889c6faaa"
       ]
     },
+    "74247dd7a76c490d2831": {
+      "active": true,
+      "aliases": [],
+      "event_ids": [
+        "63f77ce10d67807e5b9a"
+      ],
+      "evidence_status": "source_backed_only",
+      "first_seen": "2026-12-07T17:04:08+00:00",
+      "id": "74247dd7a76c490d2831",
+      "kind": "stand",
+      "name": "Conclusion Coral Island stands",
+      "opportunity_ids": [
+        "3ae8f05e3f4e5d7417f4"
+      ]
+    },
+    "7536035a437187469b5b": {
+      "active": true,
+      "aliases": [],
+      "event_ids": [
+        "438f533ba593a9fe9005"
+      ],
+      "evidence_status": "source_backed_only",
+      "first_seen": "2026-12-07T17:04:08+00:00",
+      "id": "7536035a437187469b5b",
+      "kind": "stand",
+      "name": "Mouse Work stands",
+      "opportunity_ids": [
+        "50e864209ebb23e01159"
+      ]
+    },
     "7cdb44eedd644f016293": {
       "active": false,
       "aliases": [],
@@ -23803,6 +24795,21 @@
       "name": "Golden Baseball Statue",
       "opportunity_ids": [
         "cdbad7351a5ab62012c5"
+      ]
+    },
+    "bfa2af4a63fc2e899007": {
+      "active": true,
+      "aliases": [],
+      "event_ids": [
+        "738cf6722aed289b7756"
+      ],
+      "evidence_status": "source_backed_only",
+      "first_seen": "2026-12-07T17:04:08+00:00",
+      "id": "bfa2af4a63fc2e899007",
+      "kind": "emblem",
+      "name": "Fire Emblem",
+      "opportunity_ids": [
+        "4dc11da3ace32c8d1d93"
       ]
     },
     "c0f7b60977f9c70f5701": {
@@ -24199,18 +25206,18 @@
   "source_health": {
     "community_placeholder": {
       "kind": "community",
-      "last_checked": "2026-12-06T15:30:24+00:00",
+      "last_checked": "2026-12-07T17:04:05+00:00",
       "source_name": "Authorized community feed (configure before enabling)",
       "status": "disabled"
     },
     "gematsu": {
       "error": null,
-      "etag": "W/\"89e41a9ca422ed047ba31a44d7bb762a\"",
+      "etag": "W/\"d52de60a292f7188ee38bd9f6efa2914\"",
       "items_seen": 20,
       "kind": "press",
-      "last_checked": "2026-12-06T15:30:24+00:00",
-      "last_modified": "Sun, 06 Dec 2026 14:38:59 GMT",
-      "last_success": "2026-12-06T15:30:24+00:00",
+      "last_checked": "2026-12-07T17:04:04+00:00",
+      "last_modified": "Mon, 07 Dec 2026 16:07:24 GMT",
+      "last_success": "2026-12-07T17:04:04+00:00",
       "source_name": "Gematsu - Japanese Gaming Announcements",
       "status": "ok"
     },
@@ -24219,9 +25226,9 @@
       "etag": null,
       "items_seen": 25,
       "kind": "official",
-      "last_checked": "2026-12-06T15:30:24+00:00",
-      "last_modified": "Sun, 06 Dec 2026 15:15:08 GMT",
-      "last_success": "2026-12-06T15:30:24+00:00",
+      "last_checked": "2026-12-07T17:04:04+00:00",
+      "last_modified": "Mon, 07 Dec 2026 17:00:10 GMT",
+      "last_success": "2026-12-07T17:04:04+00:00",
       "source_name": "Nintendo Japan",
       "status": "ok"
     },
@@ -24230,9 +25237,9 @@
       "etag": null,
       "items_seen": 25,
       "kind": "press",
-      "last_checked": "2026-12-06T15:30:24+00:00",
+      "last_checked": "2026-12-07T17:04:04+00:00",
       "last_modified": null,
-      "last_success": "2026-12-06T15:30:24+00:00",
+      "last_success": "2026-12-07T17:04:05+00:00",
       "source_name": "Nintendo Life - Games and Merchandise",
       "status": "ok"
     },
@@ -24241,33 +25248,33 @@
       "etag": "\"e8968410581cecd713a614378a715d92\"",
       "items_seen": 10,
       "kind": "official",
-      "last_checked": "2026-12-06T15:30:23+00:00",
+      "last_checked": "2026-12-07T17:04:03+00:00",
       "last_modified": "Fri, 04 Dec 2026 17:25:03 GMT",
-      "last_success": "2026-12-06T15:30:23+00:00",
+      "last_success": "2026-12-07T17:04:03+00:00",
       "source_name": "PlayStation Blog",
       "status": "ok_not_modified"
     },
     "siliconera": {
       "error": null,
-      "etag": "W/\"1b3aeff9d83f601e9abffadefbfb7305\"",
+      "etag": "W/\"b49191754bc190cd346ea04830b88f99\"",
       "items_seen": 15,
       "kind": "press",
-      "last_checked": "2026-12-06T15:30:24+00:00",
-      "last_modified": "Sun, 06 Dec 2026 14:00:11 GMT",
-      "last_success": "2026-12-06T15:30:24+00:00",
+      "last_checked": "2026-12-07T17:04:04+00:00",
+      "last_modified": "Mon, 07 Dec 2026 17:00:09 GMT",
+      "last_success": "2026-12-07T17:04:04+00:00",
       "source_name": "Siliconera - Japanese Gaming and Merchandise",
-      "status": "ok_not_modified"
+      "status": "ok"
     },
     "xbox_wire": {
       "error": null,
-      "etag": "W/\"47bea7b86366e8184989bfae0c933e22\"",
+      "etag": "W/\"5b6601f57028304ab24c03c05627883a\"",
       "items_seen": 10,
       "kind": "official",
-      "last_checked": "2026-12-06T15:30:23+00:00",
-      "last_modified": "Fri, 04 Dec 2026 23:07:09 GMT",
-      "last_success": "2026-12-06T15:30:24+00:00",
+      "last_checked": "2026-12-07T17:04:03+00:00",
+      "last_modified": "Mon, 07 Dec 2026 16:18:44 GMT",
+      "last_success": "2026-12-07T17:04:04+00:00",
       "source_name": "Xbox Wire",
-      "status": "ok_not_modified"
+      "status": "ok"
     }
   },
   "trend_observations": {
@@ -24343,6 +25350,12 @@
         "date": "2026-12-06",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "030bbb0d06cb50660daf": [
@@ -24413,6 +25426,12 @@
         "date": "2026-12-06",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "081782d8936d1a828422": [
@@ -24475,6 +25494,12 @@
         "date": "2026-12-06",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "0ac0af0f31fc0b653d70": [
@@ -24515,6 +25540,12 @@
         "date": "2026-12-06",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "0e88317690eafa33762c": [
@@ -24551,6 +25582,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-06",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -24619,6 +25656,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-06",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -24693,6 +25736,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-06",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -24777,6 +25826,12 @@
         "date": "2026-12-06",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "2d037ac73ce7ae0ed732": [
@@ -24839,6 +25894,12 @@
         "date": "2026-12-06",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "2ddb72ec1c22f21fd452": [
@@ -24871,6 +25932,12 @@
         "date": "2026-12-06",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "3022b09057b5d3c7ebd5": [
@@ -24891,6 +25958,12 @@
         "date": "2026-12-06",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 0,
+        "date": "2026-12-07",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "3176605be0f5e1459ce6": [
@@ -24903,6 +25976,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-06",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -24979,6 +26058,12 @@
         "date": "2026-12-06",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "334c10c73589915d5447": [
@@ -25009,6 +26094,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-06",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -25061,6 +26152,12 @@
         "date": "2026-12-06",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "3a32d7b77eba2b331732": [
@@ -25073,6 +26170,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-06",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -25149,6 +26252,12 @@
         "date": "2026-12-06",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "434c19c64654764b8cc7": [
@@ -25179,6 +26288,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-06",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -25219,6 +26334,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-06",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -25281,6 +26402,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-06",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -25351,6 +26478,12 @@
         "date": "2026-12-06",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "5bd5794da33533371ac3": [
@@ -25371,6 +26504,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-06",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -25417,6 +26556,12 @@
         "date": "2026-12-06",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "64dc4fdb6ad38f0fde50": [
@@ -25435,6 +26580,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-06",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -25467,6 +26618,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-06",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -25543,6 +26700,12 @@
         "date": "2026-12-06",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "73778ae3cebf166c1d9e": [
@@ -25617,6 +26780,12 @@
         "date": "2026-12-06",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "738f2b23c21a4fc2560d": [
@@ -25629,6 +26798,28 @@
       {
         "cults_samples": 1,
         "date": "2026-12-06",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      }
+    ],
+    "74247dd7a76c490d2831": [
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      }
+    ],
+    "7536035a437187469b5b": [
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -25671,6 +26862,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-06",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -25747,6 +26944,12 @@
         "date": "2026-12-06",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "88245552f3194a1b648a": [
@@ -25819,6 +27022,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-06",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -25895,6 +27104,12 @@
         "date": "2026-12-06",
         "direct_evidence_links": 0,
         "distinct_events": 2
+      },
+      {
+        "cults_samples": 2,
+        "date": "2026-12-07",
+        "direct_evidence_links": 0,
+        "distinct_events": 2
       }
     ],
     "8ddd078f6dc51583f4af": [
@@ -25913,6 +27128,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-06",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -25989,6 +27210,12 @@
         "date": "2026-12-06",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "a0c5c8de86642c5580c8": [
@@ -26061,6 +27288,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-06",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -26137,6 +27370,12 @@
         "date": "2026-12-06",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "ae2ed4017484b23b7d2a": [
@@ -26205,6 +27444,12 @@
         "date": "2026-12-06",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "aea91b928177c879f668": [
@@ -26255,6 +27500,12 @@
         "date": "2026-12-06",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "b5f53b1649d8cae422c9": [
@@ -26273,6 +27524,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-06",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -26295,6 +27552,12 @@
         "date": "2026-12-06",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "bbff9d5480abf5bb2ec7": [
@@ -26307,6 +27570,20 @@
       {
         "cults_samples": 1,
         "date": "2026-12-06",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      }
+    ],
+    "bfa2af4a63fc2e899007": [
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -26383,6 +27660,12 @@
         "date": "2026-12-06",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "c81e0cd15884af034701": [
@@ -26457,6 +27740,12 @@
         "date": "2026-12-06",
         "direct_evidence_links": 0,
         "distinct_events": 2
+      },
+      {
+        "cults_samples": 2,
+        "date": "2026-12-07",
+        "direct_evidence_links": 0,
+        "distinct_events": 2
       }
     ],
     "c92f2b29d70f809962b3": [
@@ -26483,6 +27772,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-06",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -26543,6 +27838,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-06",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -26619,6 +27920,12 @@
         "date": "2026-12-06",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "dc3c3c68a3bfae71b3f6": [
@@ -26693,6 +28000,12 @@
         "date": "2026-12-06",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "e0788fe7422a1bb1bc45": [
@@ -26705,6 +28018,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-06",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -26725,6 +28044,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-06",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -26801,6 +28126,12 @@
         "date": "2026-12-06",
         "direct_evidence_links": 0,
         "distinct_events": 2
+      },
+      {
+        "cults_samples": 2,
+        "date": "2026-12-07",
+        "direct_evidence_links": 0,
+        "distinct_events": 2
       }
     ],
     "f3ee1cfbbcc752a16c54": [
@@ -26875,6 +28206,12 @@
         "date": "2026-12-06",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "f5049e6883e93d941e38": [
@@ -26887,6 +28224,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-06",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -26963,6 +28306,12 @@
         "date": "2026-12-06",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "ff47e15fd1d8cf629d09": [
@@ -26975,6 +28324,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-06",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-07",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
