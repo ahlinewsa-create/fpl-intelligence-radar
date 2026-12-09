@@ -426,6 +426,23 @@
       "title": "Pokémon Pokopia's Next Free Update Will Finally Fix One Of Its Most Annoying Issues",
       "url": "https://www.nintendolife.com/news/2026/12/pokemon-pokopias-next-free-update-will-finally-fix-one-of-its-most-annoying-issues"
     },
+    "0ad19c776a793fb8e977": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-09T20:32:08+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/image-115-24c3bb6ade4cc6b84720.jpg",
+      "kind": "official",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-09T20:00:00+00:00",
+      "reviewed_at": "2026-12-09T20:32:09+00:00",
+      "source": "xbox_wire",
+      "summary": "Summary Available December 5 on XBOX Series X|S, XBOX One, and PC. Split screen stays for both players and more. The developer shares the story behind the rebuilt movement and the trickiest bugs. Lost Twins 2 is a puzzle platformer about two siblings, Abi and Ben, trying to find their way home. You slide pieces of the world around to open new paths, and there are no timers, no enemies, and no deaths. Since the game launched on August 14, 2025, you have been able to play it alone or with someone sitting next to you. That last part always felt unfinished to me. This is a game about twins who need each other, and the person you most want to solve a puzzle with does not always live in your house. On December 5, online co-op arrives on XBOX Series X|S, XBOX One, and PC through the Microsoft Store, and players on all three can join each other. Keeping the Couch My first decision was to change as little as possible about how the game feels. Both players still see the split screen, so you can watch your partner struggle with a jump and laugh about it. The host’s profile decides the world and keeps the progress. The guest’s own save is never touched, because helping a friend should never cost you your own adventure. The hard part was that nothing in the game had been built for two machines. If they disagree about where one piece of the world is, the puzzle breaks. So I made the host the referee. It decides every tile move, every button press, and the moment a level ends. Unity Relay carries the data between players, so nobody has to type an address or touch a router. Smoothing Out the Distance In my first version, the host also decided where both characters were. It worked with two copies running on my desk. With realistic network delay, the guest kept getting tugged backward. I patched ropes, then moving platforms, then rides on dragonflies and electric cars, and one fix would upset another. Eventually I stepped back and let each player own their character. Your machine decides where you are, so your controls respond right away. Your friend’s machine replays your movement a fraction of a second later, using time-stamped positions. A box you are pushing belongs to you until it comes to rest. Letting go of that control worked better than all of my patches. I also needed far more testing than two people could manage, so I built a bot that plays the game. Two of them, on two PCs, explore the hub, push boxes, ride dragonflies, change outfits, and even disconnect on purpose. Afterward, a script compares their logs and shows me where the two worlds disagreed. They caught things I had missed, like outfits that changed on only one screen. Making It Feel at Home on XBOX I wanted joining a friend to feel like part of XBOX. Choose Online Co-op, pick a friend from the XBOX invite screen, and play. If your friend’s connection drops, the game holds its place and lets you invite them back. XBOX testing gave me my favorite bug. Abi would stand on the corner of a box on one console, while on the other she fell, landed, and fell again, forever. Each console was judging for itself whether her feet were on the ground. Now the console that owns her simply tells the other ",
+      "title": "The Most Requested Online Co-op Feature Comes to Lost Twins 2 in the New Update",
+      "url": "https://news.xbox.com/en-us/2026/12/09/the-most-requested-online-co-op-feature-comes-to-lost-twins-2/"
+    },
     "0af0740568ead30b0b03": {
       "analysis_status": "full_text",
       "candidate_count": 0,
@@ -461,13 +478,17 @@
       "url": "https://www.nintendolife.com/news/2026/11/the-eminence-in-shadow-phantom-echoes-brings-anime-roguelite-action-to-switch-2-in-2027"
     },
     "0b1950522a10c15844ea": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-09T18:59:47+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/bd4a6d6cb5563/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/bd4a6d6cb5563/1280x720.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-09T18:00:00+00:00",
+      "reviewed_at": "2026-12-09T20:32:10+00:00",
       "source": "nintendo_life",
       "summary": "This is – excuse me – a damn fine piece of news. You know, our log told us this would happen one day. Yes, an official video game adaptation of Twin Peaks has been announced for Switch 2, aptly titled Twin Peaks: The Game . Read the full article on nintendolife.com",
       "title": "An Official Twin Peaks Game Has Been Announced For Switch 2",
@@ -1047,26 +1068,34 @@
       "url": "https://www.gematsu.com/2026/12/kitaria-fables-2-launches-april-22-2027"
     },
     "15448059ae8778161317": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-09T18:59:46+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/Midnight-Horde-Date_12-09-26.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-09T17:51:03+00:00",
+      "reviewed_at": "2026-12-09T20:32:11+00:00",
       "source": "gematsu",
       "summary": "Roguelite action game Midnight Horde will launch in Early Access for PC via Steam on … Source",
       "title": "Midnight Horde launches in Early Access on February 15, 2027",
       "url": "https://www.gematsu.com/2026/12/midnight-horde-launches-in-early-access-on-february-15-2027"
     },
     "15a8432adc994f5fd8cd": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-09T18:59:46+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/MR-RECORDS-Date_12-09-26.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-09T17:55:58+00:00",
+      "reviewed_at": "2026-12-09T20:32:11+00:00",
       "source": "gematsu",
       "summary": "Rhythm adventure game MR. RECORDS will launch for PlayStation 5, Xbox Series, Switch 2, and PC … Source",
       "title": "MR. RECORDS launches March 25, 2027",
@@ -3667,6 +3696,23 @@
       "title": "Melty Blood: Twi-Lumina main trailer; playable character Satsuki Yumizuka, cross-play, and more revealed",
       "url": "https://www.gematsu.com/2026/11/melty-blood-twi-lumina-main-trailer-playable-character-satsuki-yumizuka-cross-play-and-more-revealed"
     },
+    "515eef037211f20b294e": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-09T20:32:07+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://blog.playstation.com/tachyon/2048/12/257e87c7f63a4e3a1d6bf82488e5f919ba3bdad3.jpg",
+      "kind": "official",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-12-09T20:00:32+00:00",
+      "reviewed_at": "2026-12-09T20:32:09+00:00",
+      "source": "playstation_blog",
+      "summary": "We just announced the third title in the Salt and Sanctuary series: Salt and Sacrilege, a grim and grisly 2D Soulslike that’s got tight, parry-heavy combat, a labyrinthine open world, and an endless diversity of character builds. It’s been a fun and interesting game to work on, and it’s also a return to our roots in a few different ways. Play Video When people ask me what I do for a living, I’ve started explaining it this way: 20 years ago I won a contest to make a game. The prize was an Xbox360 publishing contract, the game did well enough for me to work on the next game, and it’s been like that ever since. That game was called The Dishwasher: Dead Samurai, and it could be described as a 2D Devil May Cry featuring the pencil drawings I’d been making on my notes in class. A few years later, a reviewer’s comment about one of my games looking like a “teenager doodling in the margin” really stung. My initial reaction was to want to improve, at least to the point where the art wasn’t a target for critique. More recently, I had a new take on it: why do we associate amateurish art with teenagers? For that association to hold, it means one of two things must happen: you either improve, or you give up. Salt and Sacrilege began with a piece of concept art that I felt embraced my background, snide reviewers be damned. I’d wanted to make a Medieval Dishwasher since 2010 or so anyway: something high-contrast, rough art, fast action, brutal executions. Salt and Sacrilege is also a return to what made Salt and Sanctuary so special. The second game in the series, Salt and Sacrifice, was divisive. A lot of people loved it, and it reviewed well, but many fans of the first game were disappointed with the new direction, which utilized a Monster Hunter-esque loop of hunting mages and their minions. I started it solo, but was joined by netcode guru Shane Lynch about six months into development. Fun fact: mage hunting was the original concept for Salt and Sanctuary. I imagined procedurally generated Mage Towers, each ruled by an evil elemental mage, its minions, troves of treasure, and so on. To this day, Salt and Sanctuary contains unused procedural generation code. Though I had ditched the Mage Tower concept, I’d wanted to revisit it for years. But when I brought those ideas into Salt and Sacrifice, many fans of the first game weren’t so keen on the new direction. They missed Salt and Sanctuary’s quiet, yet oppressive environment, the thrill of exploration, and its titular sanctuaries: hubs populated with NPCs of your choosing. Salt and Sacrilege is our chance to revisit what worked so well about the first game, while playing around with some new (to us) mechanics. In Sacrilege, we crafted a massive, intricately interconnected, seamless open world (in fact, it’s so dense this time around that we were compelled to add a map, which is a career first for me). We really took our time meticulously handcrafting every little detail, from shortcuts and ambushes to traps and treasure. We also created a new sort of sanctuary: the Cleansing Waters, where the ghostly shades of your vanquished foes can be summoned as lost-but-helpful NPCs. They don’t realize they’re dead, an",
+      "title": "Salt and Sacrilege announced, coming to PS5 next year",
+      "url": "https://blog.playstation.com/2026/12/09/salt-and-sacrilege-announced-coming-to-ps5-next-year/"
+    },
     "51af35c14ac051ae7968": {
       "analysis_status": "full_text",
       "candidate_count": 0,
@@ -3855,6 +3901,23 @@
       "title": "Review: Barbie Rewind Shows How Licensed Games Evolved",
       "url": "https://www.siliconera.com/review-barbie-rewind-shows-how-licensed-games-evolved/"
     },
+    "56179b9becd5f61c9c52": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-09T20:32:08+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/echoes-of-aincrad-gets-mito-from-sword-art-online-progressive.jpg",
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-12-09T20:00:00+00:00",
+      "reviewed_at": "2026-12-09T20:32:09+00:00",
+      "source": "siliconera",
+      "summary": "The next piece of Echoes of Aincrad DLC will bring the Sword Art Online Progressive character Tozawa “Mito” Misumi to the game. She’ll be able to be used as an ally once the Genesis Maidens add-on arrives on December 18, 2026 . This seems to be the promised addition that is part of $19.99 Expansion Pack. Previously, Mito showed up as a Sword Art Online Progressive movie character who adventured with Asuna Yuuki and actually knew her in real life . She’s the person who convinced Asuna to play the game in the first place. The film further went on to show the influence she had on the character. She’ll appear in this game alongside new quests and equipment. This does mark Mito’s second appearance in a game based on the series. She also showed up in Sword Art Online: Fractured Daydream . The character debuted after launch as DLC there too. She was in Symphony of a Dazzling Dawn alongside Cait Sith Alice. Echoes of Aincrad is available on the PS5, Xbox Series X, and PC, and the Genesis Maidens DLC with Mito from Sword Art Online Progressive will launch on December 18, 2026. The anime and that particular movie is streaming on services like Crunchyroll, and Yen Press handles manga and light novel adaptations outside Japan.",
+      "title": "Echoes of Aincrad Gets Mito From Sword Art Online Progressive",
+      "url": "https://www.siliconera.com/echoes-of-aincrad-gets-mito-from-sword-art-online-progressive/"
+    },
     "562e6f995479026d6168": {
       "analysis_status": "full_text",
       "candidate_count": 0,
@@ -4034,6 +4097,23 @@
       "summary": "HoYoVerse shared a release date for the 7.3 Genshin Impact update and Tsaritsa Anastasya banner. Both the patch and Cryo Archon playable character will launch on December 16, 2026. There are also three codes to use in-game on December 4, 2026 in honor of the occasion for 300 total Primogems, which are “CRYOARCHONAFS,” THEHEADMAID,” and “THEWORLDSHELOVES.” As expected, the 7.3 update will pick up from the cliffhanger in 7.2. We’ll learn more about the nature of the world again and how the different Archons and heroes will respond to the latest dilemma facing Teyvat. The new Archon Quest is called “To a Dawn Unstained,” and it will also involve boss fights against Chimeric Shellspinner and Matrix of Eternally Transcendent Algorithms. We’ll also see two new characters the second the patch arrives on December 16, 2026. That’s when the Snezhnaya Tsaritsa Anastasya and Danica five-star banners will appear. The former is the Cryo Archon and uses a bow to attack. The latter is her maid and an Electro unit who uses a Claymore and can shield. The second half of the update will involve rerun banners of Hexenzirkel member Nicole “N” Reeyn and the Knights of Favonius Grand Master Varka . Here’s the trailer for the update. It does feature spoilers for the story so far, if you haven’t been keeping up. The new events for 7.3 also got their own dedicated video showing what to expect. The Wind’s Refrain, the Flower’s Name is the main activity, but some others will also appear during this latest version of the game. Finally, here’s the full Special Program for 7.3. Members of the development team talk about what’s happening during it. Genshin Impact is on the PS5, Xbox Series X, PC, and mobile devices, and the Tsaritsa Anastasya and 7.3 update arrive on December 16, 2026.",
       "title": "Genshin Impact Gets Tsaritsa in 2 Weeks With 7.3",
       "url": "https://www.siliconera.com/genshin-impact-gets-tsaritsa-in-2-weeks-with-7-3/"
+    },
+    "592373455ee13e29d71a": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-09T20:32:09+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/76a788250859b/1280x720.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-09T20:00:00+00:00",
+      "reviewed_at": "2026-12-09T20:32:10+00:00",
+      "source": "nintendo_life",
+      "summary": "\"he was the Michael Jordan of the game business\". Shigeru Miyamoto is surely one of the most influential figures in the gaming industry; EA co-founder and current independent board member at Take-Two Bing Gordon certainly seems to think that. The video game designer recently spoke to The Game Business about his upcoming book, and he shared lots of industry advice and insight. But he was full of praise for Nintendo, particularly Miyamoto himself, who he feels was \"underappreciated\" back in the day, despite creating Mario, Zelda, and other huge IPs. Read the full article on nintendolife.com",
+      "title": "EA Co-Founder Thinks Shigeru Miyamoto Was Initially \"Underappreciated\"",
+      "url": "https://www.nintendolife.com/news/2026/12/ea-co-founder-thinks-shigeru-miyamoto-was-initially-underappreciated"
     },
     "59b32c69a1b2009f75c3": {
       "analysis_status": "full_text",
@@ -6185,6 +6265,23 @@
       "title": "Double Trouble: How Elta: Defy All Gods Brings Companion Action to Metroidvania",
       "url": "https://news.xbox.com/en-us/2026/12/01/elta-defy-all-gods-brings-companion-action-to-metroidvania/"
     },
+    "8a4a28eb6a5d48f1369d": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-09T20:32:08+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/screenshot-02-intro.png",
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-12-09T19:01:00+00:00",
+      "reviewed_at": "2026-12-09T20:32:09+00:00",
+      "source": "siliconera",
+      "summary": "Ahead of The Game Awards 2026, we got a new TGA Day of the Devs showcase with new title announcements and updates on existing games, Among the entirely new reveals during the presentation were the co-op fishing game Chums, the co-op game Dogs vs Robots, owl game Hoot, and a Twin Peaks adventure game. There’s also a single shadowdrop, which is the three-games-in-one adventure game Quest Quest for PCs. Here’s the full list of all the games that came up during the TGA 2026 edition of the Day of the Devs stream. While in some cases we only got to see new footage of the titles, a few release dates did come up. Bad Magpie – Xbox Series X and PC – 2027. Cassette Beasts 2002 – Switch 2, PS5, Xbox Series X, and PC – March 4, 2027. Chums – PC – Q1 2027. Demi & the Fractured Dream – Switch, Switch 2, PS5, Xbox Series X, and PC – February 2027. Dogs vs Robots – unspecified consoles and PCs – TBA. Feather’s Edge – PC – TBA and demo update. Glasshouse – PC – TBA, demo on Steam. Hoot – PC – TBA, playtest coming soon. Machinarium 2 – PC – 2027. Midnight Horde – PC – February 15, 2027. Monster Chef – PC – Q3 2027. Moomintroll: Winter’s Warmth – Switch, Switch 2, PS5, and PC – Already available. Mouse: P.I. For Hire The Invincible Trio DLC – Switch 2, PS5, Xbox Series X, and PC – February 10, 2027. PixelJunk Monsters 3 – PC – TBA, demo out December 10, 2026. Pony Island 2: Panda Circus – PC – TBA. Twin Peaks The Game – Switch 2, PS5, Xbox Series X, and PC – TBA. Quest Quest – PC – Available today. Salt and Sacrilege – Switch 2, PS5, Xbox Series X, and PC – 2027. Substrata – PC – TBA. There are No Ghosts at the Grand – Xbox Series X and PC – Early access starts in February 2027. In case you missed it, you can see the TGA 2026 Day of the Devs full stream archive with game announcements below: Quest Quest is out on PCs now.",
+      "title": "All Day of the Devs TGA 2026 Game Announcements",
+      "url": "https://www.siliconera.com/all-day-of-the-devs-tga-2026-game-announcements/"
+    },
     "8a98b1195e36acf25022": {
       "analysis_status": "full_text",
       "candidate_count": 0,
@@ -6541,13 +6638,17 @@
       "url": "https://www.nintendolife.com/news/2026/12/japanese-charts-switch-2-makes-a-comeback-but-zelda-cant-reclaim-the-top-spot"
     },
     "94070c27a055ad0aeff1": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-09T18:59:46+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/ss-46d1f3c8e77d46159d25b877b50efbd6dd876b971920x1080.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-08T19:00:00+00:00",
+      "reviewed_at": "2026-12-09T20:32:09+00:00",
       "source": "siliconera",
       "summary": "Visual Arts stated developer Key co-founder Jun Maeda died on November 28, 2026. This followed an October 2026 announcement from the company announcing his pharyngeal cancer diagnosis. The company also said it will hold a memorial gathering, but details about that event aren’t available yet. Back in October 2026, Maeda and Visual Arts announced his illness and plans. He was working on both Heaven Burns Red and his personal music project leading up to his death. He was involved with the mobile and PC game up to chapter six. The company noted he opted for pallative care for his final months. As for his passing, Visual Arts noted the funeral was private. It also said not to visit their offices or send any gifts. It noted the planned memorial in Japan will be the time to celebrate his life. Prior to his death, Jun Maeda was well known for his work on games, anime, and visual novels. Some of his best known work include visual novels and projects like Angel Beats, Air, Clannad, Heaven Burns Red, Kanon, Little Busters, Moon, Summer Pockets, and Tomoyo After: It’s a Wonderful Life. Heaven Burns Red is available on PCs and Android and iOS devices.",
       "title": "Key Co-Founder Jun Maeda Died",
@@ -9702,13 +9803,17 @@
       "url": "https://www.gematsu.com/2026/12/ananta-game-overview-trailer-ps5-pre-orders-now-available"
     },
     "e2734c355bd62b3dfbeb": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-09T18:59:46+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/EASW-Hero-image-ec4c558796d4f9523339.jpg",
       "kind": "official",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-09T18:00:00+00:00",
+      "reviewed_at": "2026-12-09T20:32:10+00:00",
       "source": "xbox_wire",
       "summary": "Pedri, Trey McBride and Chad Johnson go to dramatic lengths to bring missing teammates back. Play free December 10–13, save up to 60% on the latest EA SPORTS games, and get bonus rewards with eligible purchases. Every squad has that one friend. The one who never upgraded, drifted off to a new hobby, and left an empty spot on the team sheet. This year, EA SPORTS Week is here to bring them home. EA SPORTS Week returns to XBOX on December 8 with three ways to try new games and pick them up for you and your squad. From December 10–13, EA SPORTS Free Play Days lets you play games like EA SPORTS FC 27 , EA SPORTS Madden NFL 27 , EA SPORTS College Football 27 , EA SPORTS NHL 27 , EA SPORTS UFC 6 , and more. When you’re ready to snag your faves, save up to 60% across the latest releases or take advantage of the Buy/Get bonus on eligible games to get a $5 Microsoft Store gift card and 500 in-game points. Both offers run through January 6. The theme this year is simple: Unite The Squad. To prove it, some of the biggest names in sport are making grand, rom-com-sized gestures to reunite friends with their teams, and they are taking it completely seriously. The campaign stars FC Barcelona and Spain midfielder Pedri for EA SPORTS FC 27 , alongside Arizona Cardinals tight end Trey McBride and former All-Pro wide receiver Chad Johnson for Madden NFL 27 . Ready to answer the call yourself? Start with EA SPORTS Free Play Days, running Thursday, December 10 through Sunday, December 13. Jump into EA SPORTS FC27 , Madden NFL 27 , College Football 27 , NHL 27, UFC 6 and F1 25 with the 2026 Season Pack, plus EA SPORTS PGA TOUR and Super Mega Baseball 4 , at no extra cost all weekend long. It’s the perfect chance to get the old crew back online, try a franchise you’ve never played, or see how this season’s athletes, teams and live content feel on the pitch, gridiron, ice and Octagon. When you’re ready to make it official, the EA SPORTS Week Sale has you covered. Save up to 60% on EA SPORTS FC 27 , Madden NFL 27 , College Football 27 and NHL 27 , including select Deluxe and Ultimate Editions, plus 50% off the MVP Bundles, MVP+ Membership and UFC 6 , and 40% off F1 25 with the 2026 Season Pack. Catalog favorites EA SPORTS PGA TOUR and Super Mega Baseball 4 are discounted even deeper. On top of the savings, the EA SPORTS Week Buy/Get offer gives you a little extra for your squad. Buy an eligible EA SPORTS game during the promotion and get a $5 Microsoft Store gift card plus 500 in-game points for that game. Eligible purchases include EA SPORTS FC27 (Standard, Ultimate and Team of the Year Editions), Madden NFL 27 and College Football 27 (Standard and Deluxe Editions), the MVP Standard and Deluxe Bundles, MVP+ Membership, NHL 27 (Standard and Deluxe Editions), and UFC 6 (Standard and Ultimate Editions). Even better, anything you earn during Free Play Days stays with you. Buy the full game and you’ll keep your progress, Gamerscore and achievements, so you and your squad can pick up exactly where you left off. Every EA SPORTS Week offer, from the sale to the Buy/Get bonus, is live in the XBOX Store from December 8 through January 6. From Pedri’s grand gesture to Chad John",
       "title": "EA SPORTS Week Returns to XBOX",
@@ -10014,13 +10119,17 @@
       "url": "https://www.siliconera.com/next-street-fighter-6-figurizm%ce%b1-figure-is-jamie/"
     },
     "e6465a0dfa88a1bffc1b": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-09T18:59:46+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/Salt-Sacrilege-Announce_12-09-26.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-09T17:57:10+00:00",
+      "reviewed_at": "2026-12-09T20:32:10+00:00",
       "source": "gematsu",
       "summary": "Ska Studios and Devoured Studios have announced Salt and Sacrilege, the third entry in its … Source",
       "title": "Salt and Sacrilege announced for PS5, Xbox Series, Switch 2, Switch, and PC",
@@ -11150,13 +11259,17 @@
       "url": "https://www.nintendolife.com/news/2026/12/the-first-review-for-professor-layton-and-the-new-world-of-steam-is-in"
     },
     "fe2d2fcc2ef9aaa2e60d": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-09T18:59:46+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/demon-slayer-mobile-game-will-be-announced-next-week.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-08T20:00:00+00:00",
+      "reviewed_at": "2026-12-09T20:32:09+00:00",
       "source": "siliconera",
       "summary": "Aniplex and Shueisha announced there will be an official Demon Slayer: Kimetsu no Yaiba mobile game and that it will be revealed during a Demon Slayer Corps Report Special Edition stream. People can tune in worldwide to watch it on the official Aniplex YouTube account at 2am PT/5am ET/11am CET on December 15, 2026. That will mark the official reveal of the title and other plans. It’s unknown if it has any ties to Demon Slayer: Chifuu Kengeki Royale, a previously announced mobile title . Since this is so early in development, we don’t know any details about the mobile Demon Slayer game like a title, genre, or how much of the story it might cover. We do know this will be a worldwide release, and as such there will be English subtitles present during the Demon Slayer Corps Report Special Edition stream. Three special guests are also confirmed. Ufotable Producer Yuma Takahashi, who worked on the anime adaptation, will be present. So will Aniplex Producer Hideki Nishino, who previously worked on the Demon Slayer: The Hinokami Chronicles fighting game. Finally, voice actress Akari Kito will appear. She plays Nezuko Kamado in the series, as well as characters like Aiba in the AI: The Somnium Files series, Ashley in Resident Evil 4 , Barbara in Genshin Impact, Celine in Fire Emblem Engage , and Seiun Sky in Umamusume: Pretty Derby. Aside from the Demon Slayer mobile title that Aniplex worked on that we haven’t heard anything about in years, there are three other official games available. Two are entries in The Hinokami Chronicles fighting game series from CyberConnect 2. The other is a Mario Party style board game called Demon Slayer: Sweep the Board . We’ll learn more about the new Demon Slayer mobile game during the Demon Slayer Corps Report Special Edition stream at 2am PT/5am ET/11am CET on December 15, 2026. Viz Media handles the manga outside Japan, and the anime is streaming on services like Crunchyroll.",
       "title": "Demon Slayer Mobile Game Will Be Announced Next Week",
@@ -11255,6 +11368,19 @@
       "summary": "Publisher and developer nap club, and developer WINGS has announced Quest Quest, a three-in-one collection … Source",
       "title": "Three-in-one short comedy adventure games collection Quest Quest announced for PC, now available",
       "url": "https://www.gematsu.com/2026/12/three-in-one-short-comedy-adventure-games-collection-quest-quest-announced-for-pc-now-available"
+    },
+    "ffd03c2d464ac9c65031": {
+      "first_seen": "2026-12-09T20:32:08+00:00",
+      "image_type": "feed_preview",
+      "image_url": null,
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-09T17:19:35+00:00",
+      "source": "gematsu",
+      "summary": "Publisher PM Studios and developer Observer Interactive have announced Twin Peaks: The Game, a retro-style … Source",
+      "title": "Twin Peaks: The Game announced for PS5, Xbox Series, Switch 2, and PC",
+      "url": "https://www.gematsu.com/2026/12/twin-peaks-the-game-announced-for-ps5-xbox-series-switch-2-and-pc"
     },
     "ffe3169cf5c08aaaec03": {
       "analysis_status": "full_text",
@@ -22765,7 +22891,31 @@
     "b258438239c551a9515e": {
       "aliases": [],
       "competition": {
-        "status": "not_checked"
+        "checked_at": "2026-12-09T20:32:12+00:00",
+        "contextual_name_candidates": 0,
+        "coverage": "multi_query_search_samples_only_no_visual_confirmation",
+        "listings": [],
+        "name_only_candidates": 0,
+        "queries": [
+          "Redefining Mascot"
+        ],
+        "queries_failed": 0,
+        "queries_successful": 1,
+        "query_reports": [
+          {
+            "query": "Redefining Mascot",
+            "sample_size": 3,
+            "search_total": 3,
+            "status": "sampled"
+          }
+        ],
+        "sample_limit": 20,
+        "sample_size": 3,
+        "schema_version": 3,
+        "search_total": null,
+        "similar_name_candidates": 0,
+        "status": "sampled",
+        "verified_exact_count": null
       },
       "demand_evidence": [],
       "design_hypothesis": {
@@ -22812,15 +22962,14 @@
       "score": {
         "blockers": [
           "demand_not_checked",
-          "competition_not_checked",
           "fdm_geometry_not_tested",
           "originality_not_reviewed"
         ],
         "confidence": 25,
         "coverage": {
-          "checked": 1,
+          "checked": 2,
           "dimensions": {
-            "competition": false,
+            "competition": true,
             "demand": false,
             "event": true,
             "fdm": false,
@@ -22831,8 +22980,8 @@
         "decision": "WATCH",
         "dimensions": {
           "competition": {
-            "sampled": null,
-            "status": "not_checked",
+            "sampled": 3,
+            "status": "sampled",
             "verified_exact_count": null
           },
           "concept": {
@@ -22864,6 +23013,63 @@
         "score_version": "evidence-gates-v3",
         "upper": null
       },
+      "score_history": [
+        {
+          "blockers": [
+            "demand_not_checked",
+            "competition_not_checked",
+            "fdm_geometry_not_tested",
+            "originality_not_reviewed"
+          ],
+          "confidence": 25,
+          "coverage": {
+            "checked": 1,
+            "dimensions": {
+              "competition": false,
+              "demand": false,
+              "event": true,
+              "fdm": false,
+              "timing": false
+            },
+            "total": 5
+          },
+          "decision": "WATCH",
+          "dimensions": {
+            "competition": {
+              "sampled": null,
+              "status": "not_checked",
+              "verified_exact_count": null
+            },
+            "concept": {
+              "status": "untested"
+            },
+            "demand": {
+              "independent_hosts": 0,
+              "levels": [],
+              "status": "not_checked"
+            },
+            "fdm": {
+              "geometry_tested": false,
+              "risk": "unknown",
+              "status": "preliminary_only"
+            },
+            "timing": {
+              "date_source": "not_checked",
+              "status": "unknown"
+            }
+          },
+          "lower": null,
+          "missing_factors": [
+            "gap",
+            "demand",
+            "fdm",
+            "timing"
+          ],
+          "notes": "Search samples and editorial news are not verified buying demand.",
+          "score_version": "evidence-gates-v3",
+          "upper": null
+        }
+      ],
       "source_kind": "official",
       "timing_precheck": {
         "date_source": "not_checked",
@@ -23674,7 +23880,7 @@
     "c45d9ee3537ffa8cde38": {
       "aliases": [],
       "competition": {
-        "checked_at": "2026-12-08T18:02:39+00:00",
+        "checked_at": "2026-12-09T20:32:36+00:00",
         "query_attempts": 1,
         "reason": "api_or_response_error",
         "status": "failed"
@@ -27572,7 +27778,38 @@
     "fc1690d573bc2dea15de": {
       "aliases": [],
       "competition": {
-        "status": "not_checked"
+        "checked_at": "2026-12-09T20:32:14+00:00",
+        "contextual_name_candidates": 0,
+        "coverage": "multi_query_search_samples_only_no_visual_confirmation",
+        "listings": [],
+        "name_only_candidates": 0,
+        "queries": [
+          "Let’s make mascot",
+          "Let’s make"
+        ],
+        "queries_failed": 0,
+        "queries_successful": 2,
+        "query_reports": [
+          {
+            "query": "Let’s make mascot",
+            "sample_size": 2,
+            "search_total": 2,
+            "status": "sampled"
+          },
+          {
+            "query": "Let’s make",
+            "sample_size": 20,
+            "search_total": 93,
+            "status": "sampled"
+          }
+        ],
+        "sample_limit": 20,
+        "sample_size": 22,
+        "schema_version": 3,
+        "search_total": null,
+        "similar_name_candidates": 0,
+        "status": "sampled",
+        "verified_exact_count": null
       },
       "demand_evidence": [],
       "design_hypothesis": {
@@ -27619,15 +27856,14 @@
       "score": {
         "blockers": [
           "demand_not_checked",
-          "competition_not_checked",
           "fdm_geometry_not_tested",
           "originality_not_reviewed"
         ],
         "confidence": 25,
         "coverage": {
-          "checked": 1,
+          "checked": 2,
           "dimensions": {
-            "competition": false,
+            "competition": true,
             "demand": false,
             "event": true,
             "fdm": false,
@@ -27638,8 +27874,8 @@
         "decision": "WATCH",
         "dimensions": {
           "competition": {
-            "sampled": null,
-            "status": "not_checked",
+            "sampled": 22,
+            "status": "sampled",
             "verified_exact_count": null
           },
           "concept": {
@@ -27671,6 +27907,63 @@
         "score_version": "evidence-gates-v3",
         "upper": null
       },
+      "score_history": [
+        {
+          "blockers": [
+            "demand_not_checked",
+            "competition_not_checked",
+            "fdm_geometry_not_tested",
+            "originality_not_reviewed"
+          ],
+          "confidence": 25,
+          "coverage": {
+            "checked": 1,
+            "dimensions": {
+              "competition": false,
+              "demand": false,
+              "event": true,
+              "fdm": false,
+              "timing": false
+            },
+            "total": 5
+          },
+          "decision": "WATCH",
+          "dimensions": {
+            "competition": {
+              "sampled": null,
+              "status": "not_checked",
+              "verified_exact_count": null
+            },
+            "concept": {
+              "status": "untested"
+            },
+            "demand": {
+              "independent_hosts": 0,
+              "levels": [],
+              "status": "not_checked"
+            },
+            "fdm": {
+              "geometry_tested": false,
+              "risk": "unknown",
+              "status": "preliminary_only"
+            },
+            "timing": {
+              "date_source": "not_checked",
+              "status": "unknown"
+            }
+          },
+          "lower": null,
+          "missing_factors": [
+            "gap",
+            "demand",
+            "fdm",
+            "timing"
+          ],
+          "notes": "Search samples and editorial news are not verified buying demand.",
+          "score_version": "evidence-gates-v3",
+          "upper": null
+        }
+      ],
       "source_kind": "official",
       "timing_precheck": {
         "date_source": "not_checked",
@@ -29359,6 +29652,13 @@
       "sha256": "17b60209b3c8a23540af6b41b49bc0d091287705e5b3a8a701c3fe5ab7dc1f77",
       "status": "saved"
     },
+    "2026-12-09": {
+      "created_at": "2026-12-09T20:32:36+00:00",
+      "mode": "scheduled",
+      "path": "reports/2026-12-09.html",
+      "sha256": "d25e9219025b5558dc5e805eb890eae5e9c416162f66a82160e8da6d9abb013b",
+      "status": "saved"
+    },
     "manual:2026-11-19:44428789206:1": {
       "created_at": "2026-11-19T00:25:07+00:00",
       "mode": "manual",
@@ -29413,18 +29713,18 @@
   "source_health": {
     "community_placeholder": {
       "kind": "community",
-      "last_checked": "2026-12-09T18:59:47+00:00",
+      "last_checked": "2026-12-09T20:32:09+00:00",
       "source_name": "Authorized community feed (configure before enabling)",
       "status": "disabled"
     },
     "gematsu": {
       "error": null,
-      "etag": "W/\"763ee22ce1f7f15edf52068e8eba17d1\"",
+      "etag": "W/\"e14355960afab67ee154bec142e3ddec\"",
       "items_seen": 20,
       "kind": "press",
-      "last_checked": "2026-12-09T18:59:46+00:00",
-      "last_modified": "Wed, 09 Dec 2026 18:35:06 GMT",
-      "last_success": "2026-12-09T18:59:46+00:00",
+      "last_checked": "2026-12-09T20:32:08+00:00",
+      "last_modified": "Wed, 09 Dec 2026 19:56:20 GMT",
+      "last_success": "2026-12-09T20:32:08+00:00",
       "source_name": "Gematsu - Japanese Gaming Announcements",
       "status": "ok"
     },
@@ -29433,9 +29733,9 @@
       "etag": null,
       "items_seen": 25,
       "kind": "official",
-      "last_checked": "2026-12-09T18:59:46+00:00",
-      "last_modified": "Wed, 09 Dec 2026 18:45:08 GMT",
-      "last_success": "2026-12-09T18:59:46+00:00",
+      "last_checked": "2026-12-09T20:32:08+00:00",
+      "last_modified": "Wed, 09 Dec 2026 20:30:09 GMT",
+      "last_success": "2026-12-09T20:32:08+00:00",
       "source_name": "Nintendo Japan",
       "status": "ok"
     },
@@ -29444,42 +29744,42 @@
       "etag": null,
       "items_seen": 25,
       "kind": "press",
-      "last_checked": "2026-12-09T18:59:46+00:00",
+      "last_checked": "2026-12-09T20:32:08+00:00",
       "last_modified": null,
-      "last_success": "2026-12-09T18:59:47+00:00",
+      "last_success": "2026-12-09T20:32:09+00:00",
       "source_name": "Nintendo Life - Games and Merchandise",
       "status": "ok"
     },
     "playstation_blog": {
       "error": null,
-      "etag": "\"4a26b8ca8ffb899553db97220cbeef84\"",
+      "etag": "\"03bc8ca5e2964a29b82f798166e52a1d\"",
       "items_seen": 10,
       "kind": "official",
-      "last_checked": "2026-12-09T18:59:45+00:00",
-      "last_modified": "Wed, 09 Dec 2026 16:30:49 GMT",
-      "last_success": "2026-12-09T18:59:45+00:00",
+      "last_checked": "2026-12-09T20:32:07+00:00",
+      "last_modified": "Wed, 09 Dec 2026 20:00:40 GMT",
+      "last_success": "2026-12-09T20:32:08+00:00",
       "source_name": "PlayStation Blog",
       "status": "ok"
     },
     "siliconera": {
       "error": null,
-      "etag": "W/\"96902fb700d336f18e58d9b070a0e731\"",
+      "etag": "W/\"ad2e4d361fc86cde8d5d351ec01129b6\"",
       "items_seen": 15,
       "kind": "press",
-      "last_checked": "2026-12-09T18:59:46+00:00",
-      "last_modified": "Wed, 09 Dec 2026 18:00:31 GMT",
-      "last_success": "2026-12-09T18:59:46+00:00",
+      "last_checked": "2026-12-09T20:32:08+00:00",
+      "last_modified": "Wed, 09 Dec 2026 20:00:19 GMT",
+      "last_success": "2026-12-09T20:32:08+00:00",
       "source_name": "Siliconera - Japanese Gaming and Merchandise",
       "status": "ok"
     },
     "xbox_wire": {
       "error": null,
-      "etag": "W/\"6558b593a1b3fe76bb21e4ec2cd471b8\"",
+      "etag": "W/\"962215fcb44b46a4aa423bce733cfd4d\"",
       "items_seen": 10,
       "kind": "official",
-      "last_checked": "2026-12-09T18:59:45+00:00",
-      "last_modified": "Wed, 09 Dec 2026 18:00:00 GMT",
-      "last_success": "2026-12-09T18:59:46+00:00",
+      "last_checked": "2026-12-09T20:32:08+00:00",
+      "last_modified": "Wed, 09 Dec 2026 20:00:00 GMT",
+      "last_success": "2026-12-09T20:32:08+00:00",
       "source_name": "Xbox Wire",
       "status": "ok"
     }
@@ -32305,7 +32605,7 @@
     ],
     "af43249e9daf9b21206a": [
       {
-        "cults_samples": 0,
+        "cults_samples": 1,
         "date": "2026-12-09",
         "direct_evidence_links": 0,
         "distinct_events": 1
@@ -32533,7 +32833,7 @@
     ],
     "c6664e221bae1e6515b6": [
       {
-        "cults_samples": 0,
+        "cults_samples": 1,
         "date": "2026-12-09",
         "direct_evidence_links": 0,
         "distinct_events": 1
