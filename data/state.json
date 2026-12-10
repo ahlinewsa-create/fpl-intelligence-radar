@@ -333,13 +333,17 @@
       "url": "https://www.nintendolife.com/news/2026/12/sonic-the-hedgehog-4-movie-trailer-features-amy-time-travel-and-references-galore"
     },
     "0658474021fbc74ec8da": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-10T20:55:21+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/7dd9d7886fa6c/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/7dd9d7886fa6c/1280x720.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-10T00:30:00+00:00",
+      "reviewed_at": "2026-12-10T22:21:16+00:00",
       "source": "nintendo_life",
       "summary": "Key art and screenshots have reportedly leaked. Mortal Kombat developer NetherRealm Studios announced last year it was shifting focus from MK1 to its \"next project\". Read the full article on nintendolife.com",
       "title": "Mortal Kombat Dev's Next Fighting Game Seemingly Revealed",
@@ -2239,13 +2243,17 @@
       "url": "https://www.gematsu.com/2026/12/gun-fu-first-person-shooter-gentlemans-violence-launches-in-late-2027"
     },
     "28c3b96126fc83f6843c": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-10T20:55:20+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/sonic-movie-4-trailer-shows-amy-rose-and-metal-sonic.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-10T00:00:00+00:00",
+      "reviewed_at": "2026-12-10T22:21:16+00:00",
       "source": "siliconera",
       "summary": "The new movie trailer for Sonic the Hedgehog 4 not only offered first looks at Amy Rose and Metal Sonic in action, but confirmed a time-traveling storyline for the fourth film in the live-action series. It will come to theaters on March 19, 2027. The clip begins with Shadow in a medieval setting dressed as a knight. He’s fighting against a horde of enemies when Sonic, Tails, and Knuckles drop in to assist. It’s then that Amy Rose drops in and joins the fight with her hammer. It’s established that Dr. Robotnik is still around and causing trouble around the universe. The group will need to use her ability to smash through to different time periods to face Robotnik there in order to preserve the present and save the future. At the 1:45 mark, Metal Sonic makes his Sonic 4 movie debut. Here’s the full Sonic the Hedgehog 4 movie trailer that introduces Amy Rose and Metal Sonic. She’s voiced by Kristin Bell. Sonic the Hedgehog 4 will head to movie theaters in the US and Canada on March 19, 2027, and past films in the series are available physically and digitally on streaming services like Paramount Plus. The Knuckles spin-off miniseries is also available via places like Paramount Plus and Amazon.",
       "title": "Sonic Movie 4 Trailer Shows Amy Rose and Metal Sonic",
@@ -2451,6 +2459,19 @@
       "summary": "Its online services shut down later this month. After more than seven years of battles, the fighting game Power Rangers: Battle for the Grid is getting delisted from the Switch eShop and every other digital storefront today. The game's online services will also be shut down on 31st December 2026 . In nWay's surprise announcement today, it noted how the timing of the game's removal \"may vary per platform\". This will also include the removal of \"all of its DLC\". When the game's online shut down follows later this month, it will include the discontinuation of ranked and casual matchmaking, online lobbies, crossplay, and leaderboards. Read the full article on nintendolife.com",
       "title": "PSA: Power Rangers: Battle For The Grid Is Getting Delisted From The eShop Today",
       "url": "https://www.nintendolife.com/news/2026/12/psa-power-rangers-battle-for-the-grid-is-getting-delisted-from-the-eshop-today"
+    },
+    "2ee3ec655086a23e875a": {
+      "first_seen": "2026-12-10T22:21:13+00:00",
+      "image_type": "feed_preview",
+      "image_url": null,
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-10T20:30:38+00:00",
+      "source": "gematsu",
+      "summary": "Turn-based dungeon RPG Dungeons of DUSK will launch in Early Access for PC via Steam … Source",
+      "title": "Dungeons of DUSK launches in Early Access for PC in February 2027",
+      "url": "https://www.gematsu.com/2026/12/dungeons-of-dusk-launches-in-early-access-for-pc-in-february-2027"
     },
     "2f45296c2c22e957c36d": {
       "first_seen": "2026-11-19T00:31:30+00:00",
@@ -4340,13 +4361,17 @@
       "url": "https://www.nintendolife.com/news/2026/12/ea-co-founder-thinks-shigeru-miyamoto-was-initially-underappreciated"
     },
     "599bf786b3e5b0d346a6": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-10T20:55:21+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/Dokapon-Kingdom-Connect-2_2026_12-09-26_001.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-10T03:28:12+00:00",
+      "reviewed_at": "2026-12-10T22:21:15+00:00",
       "source": "gematsu",
       "summary": "Publishers Compile Heart and Idea Factory International, and developer Sting have released new information and … Source",
       "title": "Dokapon Kingdom: Connect 2 introduces Mine Yoshizaki-designed characters, Endgame Rush mode",
@@ -4614,13 +4639,17 @@
       "url": "https://www.nintendo.com/jp/topics/article/8ec3b6ba-2029-401f-bdf5-c4822e96db09"
     },
     "5d3f9a3af9b9e90f74a3": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-10T20:55:20+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://assets.topics.apps-jp.nintendo.com/image/2026/11/19085420866507/1280/2a3cd11d41974f6ab3607ba5677e3fea.jpg",
       "kind": "official",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-10T01:03:05+00:00",
+      "reviewed_at": "2026-12-10T22:21:16+00:00",
       "source": "nintendo_jp",
       "summary": "",
       "title": "みんなでわいわい、新感覚ナゾトキ「レイトン」シリーズ最新作『レイトン教授と蒸気の新世界』が、Nintendo Switch 2 / Nintendo Switchで本日発売。",
@@ -5510,13 +5539,17 @@
       "url": "https://www.nintendolife.com/news/2026/11/random-did-dave-the-diver-just-tease-a-gta-6-collab-it-seems-unlikely-but-some-fans-are-hopeful"
     },
     "6ff30fd882a50f208e6c": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-10T20:55:21+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/KOTOR-Remake-Leak_12-10-26_002.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-10T06:08:16+00:00",
+      "reviewed_at": "2026-12-10T22:21:15+00:00",
       "source": "gematsu",
       "summary": "A Microsoft Store page for the long-dormant Star Wars: Knights of the Old Republic Remake … Source",
       "title": "Star Wars: Knights of the Old Republic Remake Microsoft Store page appears with trailer, screenshots",
@@ -6783,13 +6816,17 @@
       "url": "https://www.nintendolife.com/news/2026/12/nintendo-provides-statement-on-why-kirby-and-the-world-beyond-is-a-game-key-card"
     },
     "8d4531cfd533531f46b1": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-10T20:55:20+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://assets.topics.apps-jp.nintendo.com/image/2026/11/20082203683854/1280/4e121866551642b5b362b5855f4d033a.jpg",
       "kind": "official",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-10T01:02:20+00:00",
+      "reviewed_at": "2026-12-10T22:21:16+00:00",
       "source": "nintendo_jp",
       "summary": "",
       "title": "「進撃の巨人」の物語を最初から最後まで描く、シリーズ集大成。『進撃の巨人３』がNintendo Switch 2 で本日発売。 ※本作の対象年齢は「17歳以上」です。",
@@ -7102,6 +7139,23 @@
       "summary": "GT Slay. Famitsu has given us our latest look at the Japanese gaming charts, and what do you know, Rockstar is still dominating the software side of things. Surprising absolutely nobody, Grand Theft Auto 6 is still at the top of the chart, pulling in an additional ~48,000 on top of last week's 200,000+. Zelda: Ocarina of Time is still holding in there in second with another 29,647 sales, followed by the 2026 favourites of Nintendo Switch Sports Resort , Rhythm Heaven Groove , and Tomodachi Life: Living the Dream . Read the full article on nintendolife.com",
       "title": "Japanese Charts: Switch 2 Makes A Comeback, But Zelda Can't Reclaim The Top Spot",
       "url": "https://www.nintendolife.com/news/2026/12/japanese-charts-switch-2-makes-a-comeback-but-zelda-cant-reclaim-the-top-spot"
+    },
+    "93b0fa4e419ef440fccc": {
+      "analysis_status": "no_article_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-10T22:21:13+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/MSFS_Dune_NoSnipe_NoLogo-c2f4f8694d321a9854fa.jpg",
+      "kind": "official",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-12-10T21:30:00+00:00",
+      "reviewed_at": "2026-12-10T22:21:14+00:00",
+      "source": "xbox_wire",
+      "summary": "The post Return to Arrakis with Microsoft Flight Simulator 2024 Dune Ornithopter Expansion appeared first on XBOX Wire .",
+      "title": "Return to Arrakis with Microsoft Flight Simulator 2024 Dune Ornithopter Expansion",
+      "url": "https://news.xbox.com/en-us/2026/12/10/return-to-arrakis-with-microsoft-flight-simulator-2024-dune-ornithopter-expansion/"
     },
     "94070c27a055ad0aeff1": {
       "analysis_status": "full_text",
@@ -7621,13 +7675,17 @@
       "url": "https://www.nintendolife.com/news/2026/12/dispatch-will-serve-up-more-superhero-drama-in-upcoming-season-2"
     },
     "9da1969f217030f4fbb5": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-10T20:55:20+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/final-fantasy-xi-ultimate-edition-and-installer-updated-alongside-return-home-to-vanadiel.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-09T23:00:00+00:00",
+      "reviewed_at": "2026-12-10T22:21:16+00:00",
       "source": "siliconera",
       "summary": "Square Enix announced a number of Final Fantasy XI updates and additions tied to the Ultimate Collection Seekers Edition name, way the FFXI installer works, New Year’s Return Home to Vana’diel and Discount campaigns, and 2026 Starlight Celebration. As expected, the name change and installer patch are permanent. The holiday Starlight Celebration event covers the Christmas and New Year’s Eve period between December 16-31, 2026 . Return Home to Vana’diel will run December 23, 2026 through January 6, 2027 . The Discount Campaign will be in effect between December 23, 2026 and January 15, 2027. The permanent changes are pretty basic. The FFXI Ultimate Collection Seekers Edition is going to only be called Final Fantasy XI now. That costs $29.99 and includes the base game and the expansions Rise of the Zilart, Chains of Promathia, Treasures of Aht Urhgan, Wings of the Goddess, and Seekers of Adoulin. This change does mean if someone doesn’t have the most recent expansion, Seekers of Adoulin, they can only buy it via logging into the Square Enix Account Management System. The new FFXI installer change means you don’t download multiple ones from the official site . It’s a more consolidated affair now. With FFXI Starlight Celebration 2026, we’ll be doing things like rescuing items from Goblins and then delivering said gifts to the people who were supposed to get them. This year, a Starlight Harp will be given as a reward alongside past items. The Chocobo Treasure Chests Port Bastok, Job Guessing-Wessing at Windurst Woods, and Spot the Difference at Southern San d’Oria minigames are back too and old items and things like a new Leaf Bench Emote. If you get everything, you can also get a #FES Dial Key as a reward instead. Go Ad-Free With Siliconera+ View the site with no ads, be able to provide direct feedback about what we cover, and be automatically entered into our monthly PC game giveaway. Join Siliconera+ As for the New Year’s Return Home to Vana’diel and Discount Campaign events in FFXI, they work just like past installments . If someone played, has a Square Enix account, an active PlayOnline service account for the game, and are “canceled” as of December 20, 2026, then you can return and temporarily play for free without a subscription. With the sale, the discount will make the new FFXI with all expansions $9.99 instead of $29.99. It also will temporarily drop the price of World Transfer Services from $18 to $9. Final Fantasy XI is available for PCs.",
       "title": "Final Fantasy XI Ultimate Edition and Installer Updated Alongside Return Home to Vana’diel",
@@ -9169,13 +9227,17 @@
       "url": "https://www.gematsu.com/2026/12/marvels-wolverine-update-now-available-adds-new-suit-expanded-combat-options-permadeath-mode-and-more"
     },
     "c07bb44f9093bec68aec": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-10T20:55:21+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/4304e643a8bb1/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/4304e643a8bb1/1280x720.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-10T10:30:00+00:00",
+      "reviewed_at": "2026-12-10T22:21:14+00:00",
       "source": "nintendo_life",
       "summary": "Look how the turntables. Yesterday's TGA Day of the Devs showcase brought with it the news that we rhythm game fans have been waiting for: a Mr. Records release date. We've been keeping an eye on this rhythm-adventure-meets-shop-management sim for a while now, and developer Glee-Cheese and publisher Wired Productions have finally revealed that it'll launch on Switch 2 on 25th March . Read the full article on nintendolife.com",
       "title": "'Mr. Records' Looks Like It'll Be Our New Rhythm Obsession In March 2027",
@@ -9421,13 +9483,17 @@
       "url": "https://www.nintendolife.com/news/2026/11/toby-fox-shares-deltarune-chapter-6-and-7-development-update"
     },
     "c4a39dd5b990c447d671": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-10T20:55:21+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/TGA-2026-Trailers-Leak-Disney_12-09-26.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-10T05:02:23+00:00",
+      "reviewed_at": "2026-12-10T22:21:15+00:00",
       "source": "gematsu",
       "summary": "Several announcement trailers for games based on Disney-owned intellectual property have appeared in the Entertainment … Source",
       "title": "Multiple Disney-owned IP game trailers registered in EIDR ahead of The Game Awards 2026",
@@ -10312,13 +10378,17 @@
       "url": "https://www.nintendolife.com/guides/last-chance-to-check-out-these-24-great-games-in-nintendos-cyber-deals-eshop-sale-europe"
     },
     "dbce3efdc112e6f779ad": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-10T20:55:20+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/theapothecarydiaries-thelateladystreasure-stillimages-022.png",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-09T21:00:00+00:00",
+      "reviewed_at": "2026-12-10T22:21:17+00:00",
       "source": "siliconera",
       "summary": "Crunchyroll set a North American release date for The Apothecary Diaries: The Late Lady’s Treasure movie ahead of the 2027 debut in the US and Canada. The film based on the anime, light novel, and manga will appear in both countries on March 26, 2027. This is over four months after its Japanese debut on December 11, 2026. There’s also a new trailer. A few details about the showing appeared. Essentially, there will be English dub and sub options for people who prefer to see anime films in different ways. We don’t know yet if only certain showings will be available on specific days yet, as tickets aren’t on sale in North America as of time of writing. Here’s the full video for The Apothecary Diaries: The Late Lady’s Treasure. It also features a little of the new Kenshi Yonezu theme song he created for the film. This means there will be two major launches tied to the series in March 2027. That’s also when the Gust and Koei Tecmo game The Apothecary Diaries: The False Imperial Brother debuts. It’ll show up on the Switch, Switch 2, PS5, and PC before the film does in North America, however. That launch is set for March 18, 2027. The Apothecary Diaries: The Late Lady’s Treasure movie will appear in theaters in Canada and the US on March 26, 2027. It will first appear in Japan on December 11, 2026. Square Enix handles the light novel and manga in North America. We may earn a commission if you purchase from certain links. Learn more here .",
       "title": "The Apothecary Diaries Movie Heads to US and Canada in March",
@@ -10452,6 +10522,19 @@
       "summary": "The Slowpoke doughnut finally appeared at Mister Donut locations in Japan as part of the store’s yearly Pokemon Christmas line-up. It was originally announced in October 2026 . It’ll be joining the Alolan Diglett donut, which is a Pon de Ring type, as a newcomer. There’s also a new ad to promote it. The Slowpoke donut costs 345 yen ($2.17) if you do take-out. If you eat in the store, it’ll cost 352 yen ($2.21). It is a chouxnut with a white chocolate coating and a strawberry milk sugar topping. The ears are whipped cream, and both its eyes and snout are chocolate. These all come together to recreate a cute little Snowpoke in the cardboard container. There is also a new commercial for the Mister Donut and Pokemon collaboration to announce the Slowpoke donut. That being said, it’s only included at the end, and most of the commercial still features the original set of donuts. You see watch the full ad here: As a reminder, the other Pokemon -related donuts, aside from the aforementioned Alolan Diglett Pon de Ring, are a Pikachu-shaped donut and the Angel & Custard Pon de Wreath, which comes in a bag featuring various Pokemon species that previously appeared in Mister Donut collaborations. The Mister Donut Japan Pokemon collaboration for Winter 2026 is still ongoing. If you’re more interested in the games, Pokopia is readily available on the Switch 2, and Pokemon Wind and Waves , Generation X, are in development for the Switch 2. They’ll come out in 2027 .",
       "title": "Slowpoke Doughnut Appears in Mister Donut Japan",
       "url": "https://www.siliconera.com/slowpoke-doughnut-appears-in-mister-donut-japan/"
+    },
+    "e1152970fae541cf3b09": {
+      "first_seen": "2026-12-10T22:21:13+00:00",
+      "image_type": "feed_preview",
+      "image_url": null,
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-10T21:00:00+00:00",
+      "source": "siliconera",
+      "summary": "Square Enix announced the results of the FFXI Adventurers’ Survey 2026 and noted that both requests for Limbus adjustments and interest in Switch and PS5 versions appeared in feedback. While the former is something that seems like it will be addressed going forward, it’s unknown if people’s responses could lead to more supported platforms. The FFXI Limbus feedback came up a few times in the survey results Square Enix shared. Initially, it showed up in the dedicated “Satisfaction with Limbus” section. In Japan, only 1.7% were “very satisfied” with it, compared to 3.4% in all other regions. The team noted in the feedback that the over 32% of people chose the “dissatisfied” and “very dissatisfied” responses worldwide and over 37% selected that outside Japan. The team said it acknowledged the feedback suggested it became a grind and too repetitious, and it specifically called out how drop rate changes were suggested. The “Most Wanted Updates” part of the survey also got a lot of Limbus feedback as well, with over 54% of people in Japan and 47% of folks worldwide wanting “adjustments to existing content” and naming it as an issue. In the closing remarks, the statement from the team regarding Limbus noted, “Instead of dismissing such points and focusing solely on the positive, this is an issue that deserves our careful attention and the feedback provided will be extremely useful for our future development efforts.” As for the requests for FFXI to appear on more platforms like the Switch and PS5, references to this came up in both the “Other Requested Updates” and closing remarks portion of the survey analysis. Square Enix acknowledged the requests for more platforms both there and in the closing summary. However, it didn’t suggest ports could be possible. While the game did initially appear on both the PS2 and PC after the MMORPG launched in 2002 and show up on the Xbox 360 in 2006, it hasn’t appeared on any console since service ended for both of those platforms in March 2016. Go Ad-Free With Siliconera+ View the site with no ads, be able to provide direct feedback about what we cover, and be automatically entered into our monthly PC game giveaway. Join Siliconera+ Final Fantasy XI is available on the PC. The Return to Vana’diel and Discount Campaign events and Starlight Celebration 2026 are about to begin in-game later in December 2026 .",
+      "title": "FFXI Adventurers’ Survey 2026 Results Cover Limbus, Switch and PS5 Requests",
+      "url": "https://www.siliconera.com/ffxi-adventurers-survey-2026-results-cover-limbus-switch-and-ps5-requests/"
     },
     "e15ec3824db223eeaff4": {
       "first_seen": "2026-12-01T23:55:27+00:00",
@@ -11785,6 +11868,19 @@
       "title": "Burning Sword: Death Sun now available in Early Access",
       "url": "https://www.gematsu.com/2026/11/burning-sword-death-sun-now-available-in-early-access"
     },
+    "fb5561a07b9b9ebb09ea": {
+      "first_seen": "2026-12-10T22:21:13+00:00",
+      "image_type": "feed_preview",
+      "image_url": null,
+      "kind": "official",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-10T21:00:00+00:00",
+      "source": "xbox_wire",
+      "summary": "The Newest Update Brings Prayer to Ashenfall As we celebrate RuneScape ’s 25 th anniversary, there’s never been a better time to bring an iconic aspect of our franchise’s history into RuneScape: Dragonwilds . Introducing the Prayer Skill! What is Prayer? Prayer is a support skill that allows you to channel divine power into specific but potent temporary buffs. As you level up the skill, you’ll unlock more new Prayers which help in multiple areas of the game, not just combat. Gain the ability to recharge your Special Attack bar, bolster your damage to hit harder, or slow down the encroaching march of hunger and thirst to give yourself more time out in the field. Around the Ashenfall you’ll find world altars that allow you to restore Prayer Points. You’ll even be able to craft your own Altars within the confines of your own home as your connection to the divine grows – you might even want to build up some sort of bespoke place of worship or annex for your Altar. Throughout the skill line you’ll unlock more building pieces to construct the perfect chapel of the gods. Most enemies in the game now drop a variety of bones or ashes to aid you in your grisly prayer progression. If you’ve been stockpiling bones already, that’s a great start! You may also discover one of the three new god statues placed around Ashenfall, complete their tasks and they’ll give you access to Godly powers. Lost your gravestone? Not anymore with ‘Retrieve Gravestone’ spell! Grave runs begone. Always wanted to summon an enemy? Well, with Ensouled items, you’ll now be able to re-summon a few specific enemies for Prayer experience, but, you’ll need to find where and be lucky enough to receive a drop from enemies around Ashenfall. You’ll be able to channel these ensouled items to resurrect certain enemy types to beat ‘em all over again for a chunk of Prayer XP for your troubles. Prayer – From Gielinor to Ashenfall Bones, ashes and altars are still a key aspect for Prayer training and a core part of the gameplay loop. Where other games in the franchise have historically used Prayer as a resource that drains when you enable specific prayers, Dragonwilds requires you to select specific but very potent prayers that once activated last a period of time. Knowing when to use your prayers and managing your prayer points is the key to skill mastery within Dragonwilds . Building Prayer Taking heavy inspiration from the other titles in the franchise, we sat down and asked how we could translate the fundamentals of the Prayer skilling experience into Dragonwilds . That wound up being that, from the outset, we knew that we’d be balancing around a prayer-point based resource economy, and you’d be needing an Altar. Bones were already an element of Dragonwilds as a key material in the survival-crafting progression of the game, and so we focused in on how that loop would work as a core part of that experience. We also wanted to deepen your progression alongside your journey through Ashenfall and the material tiers, so you can expect to build things like Fonts of Blessed Liquid and Incense Burners to give you even more XP as you skill, and also deepen the fantasy of building out a fully-furnishe",
+      "title": "Bringing RuneScape’s Iconic Prayer Skill to Dragonwilds",
+      "url": "https://news.xbox.com/en-us/2026/12/10/bringing-runescapes-iconic-prayer-skill-to-dragonwilds/"
+    },
     "fc0cc46309432da0267d": {
       "first_seen": "2026-12-05T14:25:21+00:00",
       "image_type": "feed_preview",
@@ -12038,13 +12134,17 @@
       "url": "https://www.siliconera.com/donkey-kong-plush-joins-nintendo-build-a-bear-collection/"
     },
     "fedf451e54fba2f0349f": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-10T20:55:20+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://assets.topics.apps-jp.nintendo.com/image/2026/12/10030701303293/1280/301e13bed1ad4eb0be57bedd432a71f1.jpg",
       "kind": "official",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-10T07:02:30+00:00",
+      "reviewed_at": "2026-12-10T22:21:15+00:00",
       "source": "nintendo_jp",
       "summary": "",
       "title": "『Pikmin Bloom』の新モード「ひみつの洞窟」をご紹介。",
@@ -14542,7 +14642,7 @@
       "timing_precheck": {
         "assumed_lead_days": 14,
         "date_source": "seasonal_heuristic_not_product_release",
-        "days_remaining": 15,
+        "days_remaining": 14,
         "estimated_peak": "2026-12-25",
         "season": "winter_holiday",
         "status": "time_available"
@@ -20964,7 +21064,7 @@
       "timing_precheck": {
         "assumed_lead_days": 14,
         "date_source": "seasonal_heuristic_not_product_release",
-        "days_remaining": 15,
+        "days_remaining": 14,
         "estimated_peak": "2026-12-25",
         "season": "winter_holiday",
         "status": "time_available"
@@ -24612,7 +24712,7 @@
     "c45d9ee3537ffa8cde38": {
       "aliases": [],
       "competition": {
-        "checked_at": "2026-12-10T20:55:25+00:00",
+        "checked_at": "2026-12-10T22:21:17+00:00",
         "query_attempts": 1,
         "reason": "api_or_response_error",
         "status": "failed"
@@ -26664,7 +26764,7 @@
     "e11fc8999e018b11db41": {
       "aliases": [],
       "competition": {
-        "checked_at": "2026-12-10T20:55:25+00:00",
+        "checked_at": "2026-12-10T22:21:17+00:00",
         "query_attempts": 2,
         "reason": "api_or_response_error",
         "status": "failed"
@@ -26769,7 +26869,7 @@
       "timing_precheck": {
         "assumed_lead_days": 14,
         "date_source": "seasonal_heuristic_not_product_release",
-        "days_remaining": 15,
+        "days_remaining": 14,
         "estimated_peak": "2026-12-25",
         "season": "winter_holiday",
         "status": "time_available"
@@ -30528,6 +30628,13 @@
       "sha256": "d25e9219025b5558dc5e805eb890eae5e9c416162f66a82160e8da6d9abb013b",
       "status": "saved"
     },
+    "2026-12-11": {
+      "created_at": "2026-12-10T22:21:17+00:00",
+      "mode": "scheduled",
+      "path": "reports/2026-12-11.html",
+      "sha256": "1f699a73284209b65e45240ef336d256e34b2dadd9c734b9fa01456a7340ee40",
+      "status": "saved"
+    },
     "manual:2026-11-19:44428789206:1": {
       "created_at": "2026-11-19T00:25:07+00:00",
       "mode": "manual",
@@ -30582,18 +30689,18 @@
   "source_health": {
     "community_placeholder": {
       "kind": "community",
-      "last_checked": "2026-12-10T20:55:21+00:00",
+      "last_checked": "2026-12-10T22:21:14+00:00",
       "source_name": "Authorized community feed (configure before enabling)",
       "status": "disabled"
     },
     "gematsu": {
       "error": null,
-      "etag": "W/\"a35c18180b41892198218f61f9bac989\"",
+      "etag": "W/\"a62d5832699e5771784a9b3bbb972ce8\"",
       "items_seen": 20,
       "kind": "press",
-      "last_checked": "2026-12-10T20:55:20+00:00",
-      "last_modified": "Thu, 10 Dec 2026 20:16:16 GMT",
-      "last_success": "2026-12-10T20:55:21+00:00",
+      "last_checked": "2026-12-10T22:21:13+00:00",
+      "last_modified": "Thu, 10 Dec 2026 21:10:19 GMT",
+      "last_success": "2026-12-10T22:21:13+00:00",
       "source_name": "Gematsu - Japanese Gaming Announcements",
       "status": "ok"
     },
@@ -30602,9 +30709,9 @@
       "etag": null,
       "items_seen": 25,
       "kind": "official",
-      "last_checked": "2026-12-10T20:55:20+00:00",
-      "last_modified": "Thu, 10 Dec 2026 20:45:08 GMT",
-      "last_success": "2026-12-10T20:55:20+00:00",
+      "last_checked": "2026-12-10T22:21:13+00:00",
+      "last_modified": "Thu, 10 Dec 2026 22:15:08 GMT",
+      "last_success": "2026-12-10T22:21:13+00:00",
       "source_name": "Nintendo Japan",
       "status": "ok"
     },
@@ -30613,9 +30720,9 @@
       "etag": null,
       "items_seen": 25,
       "kind": "press",
-      "last_checked": "2026-12-10T20:55:21+00:00",
+      "last_checked": "2026-12-10T22:21:13+00:00",
       "last_modified": null,
-      "last_success": "2026-12-10T20:55:21+00:00",
+      "last_success": "2026-12-10T22:21:14+00:00",
       "source_name": "Nintendo Life - Games and Merchandise",
       "status": "ok"
     },
@@ -30624,31 +30731,31 @@
       "etag": "\"f55585ccd385a202abe48ee05aecb025\"",
       "items_seen": 10,
       "kind": "official",
-      "last_checked": "2026-12-10T20:55:19+00:00",
+      "last_checked": "2026-12-10T22:21:13+00:00",
       "last_modified": "Thu, 10 Dec 2026 13:00:26 GMT",
-      "last_success": "2026-12-10T20:55:20+00:00",
+      "last_success": "2026-12-10T22:21:13+00:00",
       "source_name": "PlayStation Blog",
-      "status": "ok"
+      "status": "ok_not_modified"
     },
     "siliconera": {
       "error": null,
-      "etag": "W/\"1df898038ecbe44d4d1f2363868429f7\"",
+      "etag": "W/\"70125dc74999890f4dbc67efe6b92b76\"",
       "items_seen": 15,
       "kind": "press",
-      "last_checked": "2026-12-10T20:55:20+00:00",
-      "last_modified": "Thu, 10 Dec 2026 20:00:25 GMT",
-      "last_success": "2026-12-10T20:55:20+00:00",
+      "last_checked": "2026-12-10T22:21:13+00:00",
+      "last_modified": "Thu, 10 Dec 2026 21:00:07 GMT",
+      "last_success": "2026-12-10T22:21:13+00:00",
       "source_name": "Siliconera - Japanese Gaming and Merchandise",
       "status": "ok"
     },
     "xbox_wire": {
       "error": null,
-      "etag": "W/\"0bba005194bc2a6ceb3296592aabce5b\"",
+      "etag": "W/\"2b42f2eed8fee8be03b4981c60908529\"",
       "items_seen": 10,
       "kind": "official",
-      "last_checked": "2026-12-10T20:55:20+00:00",
-      "last_modified": "Thu, 10 Dec 2026 16:00:00 GMT",
-      "last_success": "2026-12-10T20:55:20+00:00",
+      "last_checked": "2026-12-10T22:21:13+00:00",
+      "last_modified": "Thu, 10 Dec 2026 21:30:00 GMT",
+      "last_success": "2026-12-10T22:21:13+00:00",
       "source_name": "Xbox Wire",
       "status": "ok"
     }
@@ -30750,6 +30857,12 @@
         "date": "2026-12-10",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "030bbb0d06cb50660daf": [
@@ -30844,6 +30957,12 @@
         "date": "2026-12-10",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "081782d8936d1a828422": [
@@ -30930,6 +31049,12 @@
         "date": "2026-12-10",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "0ac0af0f31fc0b653d70": [
@@ -30994,6 +31119,12 @@
         "date": "2026-12-10",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "0e88317690eafa33762c": [
@@ -31054,6 +31185,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-10",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -31146,6 +31283,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-10",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -31244,6 +31387,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-10",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -31352,6 +31501,12 @@
         "date": "2026-12-10",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "246517a7c74e921c69f6": [
@@ -31376,6 +31531,12 @@
       {
         "cults_samples": 2,
         "date": "2026-12-10",
+        "direct_evidence_links": 0,
+        "distinct_events": 2
+      },
+      {
+        "cults_samples": 2,
+        "date": "2026-12-11",
         "direct_evidence_links": 0,
         "distinct_events": 2
       }
@@ -31464,6 +31625,12 @@
         "date": "2026-12-10",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "2ddb72ec1c22f21fd452": [
@@ -31520,6 +31687,12 @@
         "date": "2026-12-10",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "2f1eda1ee8c6ba08bf77": [
@@ -31532,6 +31705,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-10",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -31578,6 +31757,12 @@
         "date": "2026-12-10",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 0,
+        "date": "2026-12-11",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "3176605be0f5e1459ce6": [
@@ -31614,6 +31799,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-10",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -31714,6 +31905,12 @@
         "date": "2026-12-10",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "334c10c73589915d5447": [
@@ -31768,6 +31965,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-10",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -31844,6 +32047,12 @@
         "date": "2026-12-10",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "3a32d7b77eba2b331732": [
@@ -31882,6 +32091,12 @@
         "date": "2026-12-10",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "3aac7f19a164d82bcb2c": [
@@ -31900,6 +32115,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-10",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -32000,6 +32221,12 @@
         "date": "2026-12-10",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "434c19c64654764b8cc7": [
@@ -32056,6 +32283,12 @@
         "date": "2026-12-10",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "45ca4a2145a1a3e02e34": [
@@ -32070,6 +32303,12 @@
       {
         "cults_samples": 0,
         "date": "2026-12-10",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 0,
+        "date": "2026-12-11",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -32126,6 +32365,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-10",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -32212,6 +32457,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-10",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -32306,6 +32557,12 @@
         "date": "2026-12-10",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "5bd5794da33533371ac3": [
@@ -32350,6 +32607,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-10",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -32420,6 +32683,12 @@
         "date": "2026-12-10",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "64dc4fdb6ad38f0fde50": [
@@ -32462,6 +32731,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-10",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -32518,6 +32793,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-10",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -32618,6 +32899,12 @@
         "date": "2026-12-10",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "6d1daf983435ed7031b2": [
@@ -32630,6 +32917,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-10",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -32730,6 +33023,12 @@
         "date": "2026-12-10",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "738f2b23c21a4fc2560d": [
@@ -32768,6 +33067,12 @@
         "date": "2026-12-10",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "74247dd7a76c490d2831": [
@@ -32794,6 +33099,12 @@
         "date": "2026-12-10",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "7536035a437187469b5b": [
@@ -32818,6 +33129,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-10",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -32848,6 +33165,12 @@
         "date": "2026-12-10",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "80622850a027394ce0aa": [
@@ -32874,6 +33197,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-10",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -32924,6 +33253,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-10",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -33024,6 +33359,12 @@
         "date": "2026-12-10",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "88245552f3194a1b648a": [
@@ -33120,6 +33461,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-10",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -33220,6 +33567,12 @@
         "date": "2026-12-10",
         "direct_evidence_links": 0,
         "distinct_events": 2
+      },
+      {
+        "cults_samples": 2,
+        "date": "2026-12-11",
+        "direct_evidence_links": 0,
+        "distinct_events": 2
       }
     ],
     "8ddd078f6dc51583f4af": [
@@ -33264,6 +33617,12 @@
         "date": "2026-12-10",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "8e62469958ac5c2aa430": [
@@ -33300,6 +33659,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-10",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -33374,6 +33739,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-10",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -33474,6 +33845,12 @@
         "date": "2026-12-10",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "a2e22c787179fd6feb37": [
@@ -33486,6 +33863,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-10",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -33586,6 +33969,12 @@
         "date": "2026-12-10",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "ab98584ed75bda152663": [
@@ -33604,6 +33993,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-10",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -33698,6 +34093,12 @@
         "date": "2026-12-10",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "aea91b928177c879f668": [
@@ -33772,6 +34173,12 @@
         "date": "2026-12-10",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "af43249e9daf9b21206a": [
@@ -33784,6 +34191,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-10",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -33830,6 +34243,12 @@
         "date": "2026-12-10",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "b65e7643dded9633ae5a": [
@@ -33874,6 +34293,12 @@
         "date": "2026-12-10",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "bbff9d5480abf5bb2ec7": [
@@ -33912,6 +34337,12 @@
         "date": "2026-12-10",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "bfa2af4a63fc2e899007": [
@@ -33936,6 +34367,12 @@
       {
         "cults_samples": 2,
         "date": "2026-12-10",
+        "direct_evidence_links": 0,
+        "distinct_events": 2
+      },
+      {
+        "cults_samples": 2,
+        "date": "2026-12-11",
         "direct_evidence_links": 0,
         "distinct_events": 2
       }
@@ -34036,6 +34473,12 @@
         "date": "2026-12-10",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "c6664e221bae1e6515b6": [
@@ -34048,6 +34491,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-10",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -34148,6 +34597,12 @@
         "date": "2026-12-10",
         "direct_evidence_links": 0,
         "distinct_events": 2
+      },
+      {
+        "cults_samples": 2,
+        "date": "2026-12-11",
+        "direct_evidence_links": 0,
+        "distinct_events": 2
       }
     ],
     "c92f2b29d70f809962b3": [
@@ -34200,6 +34655,12 @@
         "date": "2026-12-10",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "cbebb76023c61ab2484a": [
@@ -34240,6 +34701,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-10",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -34308,6 +34775,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-10",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -34408,6 +34881,12 @@
         "date": "2026-12-10",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "dc3c3c68a3bfae71b3f6": [
@@ -34506,6 +34985,12 @@
         "date": "2026-12-10",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "e0788fe7422a1bb1bc45": [
@@ -34542,6 +35027,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-10",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -34586,6 +35077,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-10",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -34686,6 +35183,12 @@
         "date": "2026-12-10",
         "direct_evidence_links": 0,
         "distinct_events": 2
+      },
+      {
+        "cults_samples": 2,
+        "date": "2026-12-11",
+        "direct_evidence_links": 0,
+        "distinct_events": 2
       }
     ],
     "f3ee1cfbbcc752a16c54": [
@@ -34784,6 +35287,12 @@
         "date": "2026-12-10",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "f5049e6883e93d941e38": [
@@ -34820,6 +35329,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-10",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -34920,6 +35435,12 @@
         "date": "2026-12-10",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "ff47e15fd1d8cf629d09": [
@@ -34956,6 +35477,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-10",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-11",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
