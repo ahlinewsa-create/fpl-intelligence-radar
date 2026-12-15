@@ -2013,13 +2013,17 @@
       "url": "https://www.siliconera.com/resident-evil-veronica-remake-trailer-shows-release-window/"
     },
     "1f8ec1d6211beb4fd1d8": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-14T22:44:08+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/ace-combat-8-soundtrack-deserves-more-recognition-in-game-scene-of-william-coster-playing-guitar-1.png",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-14T17:00:00+00:00",
+      "reviewed_at": "2026-12-15T01:18:49+00:00",
       "source": "siliconera",
       "summary": "The Ace Combat series has been gradually gathering fans due to its phenomenal soundtrack collection, and Ace Combat 8: Wings of Theve is no exception either. The series’ latest entry features a wide range of musical genres coupled with meticulous timing, to the point that I believe it deserves more recognition in video game awards. As a long-time series fan, I have been mesmerized by the melodic tunes in the soundtracks—not only during mission stages and boss fights but also in the more mundane places, such as the hangar and the briefing room. Namco’s renowned composers like Go Shiina, Kohta Takahashi, Hiroshi Okubo, and Tetsukazu Nakanishi have made their names by composing tracks in this series. But Keiki Kobayashi in particular is the absolute maestro who has produced climactic masterpieces like “ The Unsung War ” in Ace Combat 5 , “ Zero ” in Ace Combat Zero , and “ Daredevil ” in Ace Combat 7 —the latter was notably produced during a tight last-minute crunch. The music repertoire of Ace Combat 8 is a compilation of genres that have been covered in the series. While a majority of the series’ soundtracks have depended on orchestral epics, Ace Combat 8 also includes rock-themed tracks as used in the first two entries, techno-styled tunes from the futuristic Ace Combat 3 , and even elements of metal and folk music that appeared in Ace Combat: Assault Horizon as well. Bandai Namco’s composer team also went the extra mile in further improving the musical experience in Ace Combat 8 . While Keiki Kobayashi’s new theme song “Everflow” already sounds wonderful when listened to on its own, its appearance in the actual game is even more profound, as the team precisely timed the drop with the moment the dialogue ends and the real fight begins in an endgame mission. For more examples in the earlier missions, one of them starts with a suspenseful tone as you escort chopper units that try to capture an airfield located past canyons. The track would then transition to a tranquil hope after you have cleared the obstacles and are waiting for the choppers to get into position. It would afterward culminate with a highly focused piece once the capture operation has commenced at the airfield. In another mission, the team would regularly employ switches between a frantic electric guitar when an enemy airship has set a targeting laser on your aircraft carrier home and a calm piano when you have destroyed the former. All the while, the whole stage’s track maintains memorable melodies in both phases. Keiki Kobayashi has since gone freelance, and he also has a hand in the Final Fantasy VII Remake series. However, Bandai Namco also has a new generation of promising composers who can carry over the legacy. The lineup includes Yusuke “Mifumei” Yamauchi—who made songs for the in-game band Purple Magic, such as “ Times Are Changing ” and “ My Blue Sky Home ,” Mitsuhiro Kitadani—who did the Shadow boss themes like “ Gaffed Card ” and “ Shadow 22 ,” and Ryo Watanabe—who made the uplifting orchestral rock piece “The Star-Bound Bird.” I sincerely hope the award nominations have helped propel recognition for these composers in their future projects, including the next major ",
       "title": "Ace Combat 8 Soundtrack Deserves More Recognition",
@@ -3296,13 +3300,17 @@
       "url": "https://news.xbox.com/en-us/2026/12/14/halo-campaign-evolved-firefight-release-date/"
     },
     "3758add0ee8eac21f26a": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-14T22:44:07+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://blog.playstation.com/tachyon/2026/12/a4d5e67efeeef6fff19cd27e9d2d9728dce4ee01.jpg",
       "kind": "official",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-14T15:00:47+00:00",
+      "reviewed_at": "2026-12-15T01:18:49+00:00",
       "source": "playstation_blog",
       "summary": "Hey everyone, we hope you’ve been well and the festive cheer is already starting to creep up on you! Since Outbound arrived back in May, we’ve been reading your comments, reviews, and feedback about life on the open road: thank you so much for taking the time to tell us about your experiences and travels. It’s been an incredible journey so far, and we’re thrilled to announce that our biggest update yet, Meet the Locals, is out now on PS5! Today, we’d like to dive into some of the behind the scenes, considerations and notes of how we put it together. Play Video Wilderness with company One of the most frequently shared notes on the world of Outbound, was that some players wished to see a little more life. Although the great wilderness was vast and there was plenty to discover, we understood that sometimes we all need company on the road. Our main goal was to strike the right balance between preserving the quiet, outdoorsy solitude that so many players found relaxing and satisfying, while introducing a bit of presence and story that others were hoping to see in the world. We didn’t want the trails to suddenly feel busy or crowded, and so, placing the characters around the world was a major consideration – ensuring the characters never felt too intrusive. We often placed them around existing man-made structures or tried to introduce them naturally, so you can meet or stumble upon them on the road as you explore. There’s a few types of NPCs, such as hikers, for example, who enjoy their time on paths in the woods – or travelers who roam between biomes, so every player’s trip feels unique to their experience. Look alive people Rather than relying on randomized appearances, the team designed every single NPC from scratch. Some of them might look a little quirky, as the studio took their time crafting each one and made sure everyone in the office got a say in how they turned out. Not only that, but all of the characters’ dialogues change depending on what’s happening around you, like the time of day, the weather, landmarks you’ve interacted with, and even the name you gave your dog! One character quickly became an office favorite at the studio: Kurt. He’s a recurring traveler who gets so wrapped up in his woodworking projects that he completely forgets about basic vehicle maintenance. Even when his questionable “craftsmanship” leaves his van broken down, he stays upbeat about everything. Around the Square Glade office, his storyline earned the nickname The Misadventures of Kurt . Built around your existing saves Getting these characters working took some work behind the scenes, for example: we’ve implemented new animations, sounds, and emotes to dialogue menus. Once all the characters were in, we had to make sure to sync their functionality with multiplayer playthroughs as well – the more the merrier! Optimization of the new elements and interactions was key to ensure that everything ran smoothly and integrated properly, especially as the update is retroactive – meaning it works on new and existing save files. We wanted to make sure nobody was left out, no matter how far along their road trip was! Because of this, we wrote several branching dialogue t",
       "title": "Behind the scenes of Outbound’s Meet the Locals update, out today on PS5",
@@ -4314,13 +4322,17 @@
       "url": "https://www.gematsu.com/2026/12/professor-layton-and-the-new-world-of-steam-sales-top-500000"
     },
     "4a3fe1fb8af52b4a87e7": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-14T22:44:08+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/type-moon-project-2027-new-years-eve-special-tv-broadcast-lineup.png",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-14T15:00:10+00:00",
+      "reviewed_at": "2026-12-15T01:18:49+00:00",
       "source": "siliconera",
       "summary": "Type-Moon has published more details about its upcoming special TV broadcast for the 2027 New Year’s Eve on December 31, 2026. The program will feature talk shows about titles from the studio’s franchises like Fate , Tsukihime , and Witch on the Holy Night . Type-Moon has been regularly holding New Year’s Eve broadcasts in Japan annually. However, the prior years only featured the Fate series, oftentimes with a specific focus on the mobile game Fate/Grand Order . This will be the first time the studio will have broader coverage of its other franchises. The title lineup has confirmed the inclusions of Tsukihime: A Piece of Blue Glass and its newer fighting game adaptation Melty Blood: Twi-Lumina , as well as the Witch on the Holy Night movie. However, Type-Moon has also included fine print stating that this broadcast will not have any brand-new title reveals. The studio additionally revealed the lineup of artists who are providing pre-recorded musical performances in this broadcast. The list features Maaya Sakamoto, Hana Hope, 13.3g, and ReoNa. There will also be two collaborative performances by Yoh Kamiyama and Spyair’s Yosuke, as well as Hiroyuki Sawano and Laco. Image courtesy of Type-Moon The Type-Moon Project 2026 End-of-Year Special TV Program will broadcast on Japanese television channels, as well as online via Niconico and Abema, on December 31, 2026, at 10 PM JST (8 AM ET).",
       "title": "New Year’s Eve Type Moon Broadcast Will Be First Live Stream",
@@ -6213,6 +6225,23 @@
       "title": "PalVerse Style Suits Puella Magi Madoka Magica Characters for Figures",
       "url": "https://www.siliconera.com/palverse-style-suits-puella-magi-madoka-magica-characters-for-figures/"
     },
+    "6acc966344ef1a300496": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-15T01:18:47+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/Switch-Online-SNES_12-14-26.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-15T01:08:24+00:00",
+      "reviewed_at": "2026-12-15T01:18:48+00:00",
+      "source": "gematsu",
+      "summary": "Dragon View, Mr. Nutz, and Umihara Kawase are now available as part of the Super Nintendo Entertainment … Source",
+      "title": "SNES – Nintendo Classics adds Dragon View, Mr. Nutz, and Umihara Kawase",
+      "url": "https://www.gematsu.com/2026/12/snes-nintendo-classics-adds-dragon-view-mr-nutz-and-umihara-kawase"
+    },
     "6adca701d71a33d2eec5": {
       "first_seen": "2026-12-09T18:59:46+00:00",
       "image_type": "feed_preview",
@@ -6792,13 +6821,17 @@
       "url": "https://www.nintendolife.com/guides/stage-tour-all-songs-list-full-tracklist-every-confirmed-artist"
     },
     "7353df68f7319157f75c": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-14T22:44:09+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/7ab7d5916dec9/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/7ab7d5916dec9/1280x720.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-14T14:00:00+00:00",
+      "reviewed_at": "2026-12-15T01:18:48+00:00",
       "source": "nintendo_life",
       "summary": "Buried Treasure. I thought coming back to Hollow Knight: Silksong for the first time in over a year would be humbling. I was ready for the Sea of Sorrow expansion to throw me in at the deep end — I even died on the way to the new area. But after shaking off the rust quickly, Sea of Sorrow felt like a small drop in Pharloom's hostility, where I was only punished for not playing as well as I did a year ago. That's partially because this DLC is a little on the easier side if you're coming in with a 100% save file in Act 3; even the \"changes\" that affect Pharloom only carry over to the Bay area. Read the full article on nintendolife.com",
       "title": "Mini Review: Hollow Knight: Silksong - Sea Of Sorrow (Switch 2) - DLC Worth Plundering",
@@ -7589,13 +7622,17 @@
       "url": "https://www.nintendolife.com/news/2026/12/uk-charts-stage-tour-brings-the-rhythm-genre-back-into-the-top-ten"
     },
     "7fd8487050ec77be9313": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-14T22:44:08+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/Divinity-Pax-East_12-14-26.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-14T14:05:36+00:00",
+      "reviewed_at": "2026-12-15T01:18:48+00:00",
       "source": "gematsu",
       "summary": "Larian Studios will reveal over an hour of live Divinity gameplay at PAX East 2027 … Source",
       "title": "Divinity gameplay reveal set for PAX East 2027",
@@ -8918,13 +8955,17 @@
       "url": "https://www.nintendolife.com/news/2026/12/now-nickelodeon-is-jumping-into-the-cosy-gaming-scene"
     },
     "98ebfaf0fb3193d8a969": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-14T22:44:07+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Judas-4k-a816d1c1767d2a6b53f9.jpg",
       "kind": "official",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-14T22:00:00+00:00",
+      "reviewed_at": "2026-12-15T01:18:49+00:00",
       "source": "xbox_wire",
       "summary": "Hey Xbox players! We just dropped a brand-new look at Judas at The Game Awards, and we can finally share that the game launches on Xbox Series X|S in 2027. Welcome to the Mayflower, humanity’s last hope for a new home. A spacefaring city whose citizens are trained to spy on one another and tear each other apart for the slightest offense. Where machines control every aspect of business, art, government and even your romantic relationship. The ship’s leaders tried to turn you into something you’re not: a model citizen. And you sparked a devastating revolution to tear it all down. Now, every human aboard the Mayflower is dead, but the ship’s AI has one last card to play. It can reprint a single person. Inexplicably, it chooses the lowest-ranking, most hated Violator on the ship — the cause of all this chaos. It chooses… you. Every decision, action, and even death drives your story further as you plan your perfect escape to humanity’s new home on Proxima Centauri. In Judas , you’ll be introduced to three characters who desperately need your help: Nefertiti, Hope, and Tom. Known aboard the Mayflower as the Big 3, they each have competing plans for the future of humanity, and you’re the key to pulling them off. Stay on someone’s good side, and they’ll watch your back: keeping you stocked with ammo, helping you gather upgrade materials, or even shutting down a turret sighted in on you. The catch? You can’t keep everyone happy. We see this play out in the trailer. You start out by aiding Tom find the SOULs of some Mayflower residents to continue the Mission of rebuilding humanity. Mid-quest, you make a decision to ditch him for Hope since she offers a bribe of something you need. The betrayal angers Tom, and his reaction spirals into hostility and that ends in your death. Hope then further ups the ante and sends a barrage of hurt towards you in retaliation. The sequence represents a larger series of dynamic player choices that determine the friends and foe of the story. The constant back-and-forth in how you help or hurt the Big 3 is central to the Judas experience. In BioShock , Atlas was always Atlas, and in BioShock Infinite , Elizabeth was always going to be Elizabeth, because those relationships were written for you. In Judas , Nef, Hope, or Tom might be your closest ally in one playthrough, and your worst nightmare in the next. We dive deeper into how Rivalry escalates into full-blown Villainy and share more examples of how the Big 3 react when you burn your bridges. Read the full Dev Log on the official Judas website . We can’t wait for Xbox Series X|S players to step aboard the Mayflower in 2027. Be sure to wishlist Judas on the Xbox Store today and stay tuned for more updates! Judas Ghost Story Games ☆ ☆ ☆ ☆ ☆ ★ ★ ★ ★ ★ Get it now A NARRATIVE FPS FROM THE CREATOR OF BIOSHOCK You are the brilliant and troubled Judas, fighting to escape a disintegrating starship. Your only hope for survival is to make or break alliances with your former enemies. Will you work together to fix what you broke – or will you leave it to burn? Your decisions and even your deaths drive the story further as you plan your desperate escape to humanity’s new home: Proxim",
       "title": "Judas – A Fresh Look at Ken Levine’s Next Game Coming to XBOX in 2027",
@@ -9175,13 +9216,17 @@
       "url": "https://www.siliconera.com/sort-books-in-the-horror-game-something-is-wrong-with-the-library-today/"
     },
     "9e113f7757af1ad0bd39": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-14T22:44:07+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://blog.playstation.com/tachyon/2026/12/d7388f7c89e3f40fe0a6c7cb91fcece36da2f43a.jpg",
       "kind": "official",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-14T14:01:03+00:00",
+      "reviewed_at": "2026-12-15T01:18:48+00:00",
       "source": "playstation_blog",
       "summary": "From unforgettable stories and unique worlds to fresh gameplay experiences and unexpected surprises, these standout Indie games released over the past year showcase the incredible creativity of independent developers. Whatever your taste, there’s something here worth discovering and plenty of reasons to jump in and play. Big Walk Play Video Forget counting your steps. In Big Walk, the real achievement might be getting your friends to follow the same instructions. And it is a bit like herding cats. From House House, the creators of Untitled Goose Game, this cooperative adventure sends you and your pals into an open world packed with puzzles, curious discoveries and opportunities to get gloriously sidetracked, and by gloriously, I mean it, but oh, the joy in finding your friends again after sending multiple flares, radio signaling them or just trying to do Morse code with your light torch. There’s a journey to complete, but there’s also time to admire the sunset and investigate whatever has caught someone’s eye. Whether your group can agree on a direction is another matter. But here is the catch: your friends can only hear you if you are nearby. The clever part is that communication becomes part of the puzzle. Voices fade as players wander apart, walls muffle conversations, and walkie-talkies help bridge the gap. When talking isn’t an option, pointing, waving and enthusiastic arm-flailing can suddenly become essential skills. Finally, a practical application for being the dramatic friend. For me, that’s the must-play appeal: the prospect of a puzzle becoming a story your friends keep telling afterward. The misunderstood instruction. The wildly unhelpful gesture of a friend (we all have one). The moment everyone finally clicks. Big Walk takes something as ordinary as going for a wander together and gives it room to become wonderfully ridiculous. Get the group chat organized. There’s a big walk ahead. – Laura Vaast, Manager, Europe Independent AM Team Leader Big Walk is part of PlayStation Plus Game Catalog, available to PlayStation Plus Extra and Premium members. Cairn Play Video Going for a walk is lovely. Going straight up a mountain with your fingertips might be taking things a little far. Cairn, however, makes a convincing case for it. Your palms may disagree. From The Game Bakers, creators of Furi and Haven, this single-player survival climbing adventure follows Aava as she attempts to conquer the untouched summit of Mount Kami. Expect determination, difficult decisions and the occasional questioning of your route-planning skills. Route planning has never been my forte in real life either. You choose your own way up, carefully placing hands and feet while managing balance, effort and supplies. Every rock face becomes a puzzle, every secure foothold a small victory. Food, water and equipment need planning, too. Pack snacks. Snack packing, a forte of mine in real life! This is absolutely a snack-worthy undertaking. For me, the must-play appeal is turning something as simple as moving upwards into a tense, rewarding adventure. Add Aava’s personal story and the promise of spectacular views, and plenty will pull you toward the summit. Take a dee",
       "title": "7 independent games from 2026 that delighted the PlayStation Indies team",
@@ -10623,6 +10668,23 @@
       "title": "Cherry Time! broadcast set for November 27 featuring “exciting announcements” and Hollow Knight: Silksong free expansion ‘Sea of Sorrow’",
       "url": "https://www.gematsu.com/2026/11/cherry-time-broadcast-set-for-november-27-featuring-exciting-announcements-and-hollow-knight-silksong-free-expansion-sea-of-sorrow"
     },
+    "bc81332d324f180100bb": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-15T01:18:47+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/9de88e194254e/1280x720.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-15T01:05:00+00:00",
+      "reviewed_at": "2026-12-15T01:18:48+00:00",
+      "source": "nintendo_life",
+      "summary": "The game was delisted from digital stores last week. : After more than seven years of battles, the fighting game Power Rangers: Battle for the Grid is getting delisted from the Switch eShop and every other digital storefront today. The game's online services will also be shut down on 31st December 2026 . Read the full article on nintendolife.com",
+      "title": "Power Rangers: Battle For The Grid Developer nWay Shuts Down",
+      "url": "https://www.nintendolife.com/news/2026/12/power-rangers-battle-for-the-grid-developer-nway-shuts-down"
+    },
     "bc9f8f749091798eb0c4": {
       "_render_category": "other",
       "_render_rank": 1,
@@ -11126,6 +11188,23 @@
       "summary": "The sixth chapter is \"progressing well\". Toby Fox, the creator of Deltarune (and Undertale ), has this week released his 'Fall 2026' newsletter, giving fans a \"status update\" on Chapter 6...and Chapter 7. Firstly, Chapter 6 is \"progressing well\", and the game is now a \"structurally complete draft\" that can be played from start to finish. In saying this, it will still take a \"bit longer\" to finish up some other scenes and details: Read the full article on nintendolife.com",
       "title": "Toby Fox Shares Deltarune Chapter 6 And 7 Development Update",
       "url": "https://www.nintendolife.com/news/2026/11/toby-fox-shares-deltarune-chapter-6-and-7-development-update"
+    },
+    "c43bce6f76b23b7b170c": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-15T01:18:47+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/dbdd8df6a9a2f/1280x720.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-15T00:05:00+00:00",
+      "reviewed_at": "2026-12-15T01:18:49+00:00",
+      "source": "nintendo_life",
+      "summary": "Fixes, fixes, and more fixes. Last week, Aussie developer Team Cherry released its free content update Sea of Sorrow for the outstanding Hollow Knight: Silksong . It's now rolled out Patch Version 1.1.33404 for the PC version of the game. This should follow with updates for the Switch 1 & 2 versions of the game. It includes a bunch fixes, and makes some other slight adjustments, which should improve the overall game experience. Read the full article on nintendolife.com",
+      "title": "Hollow Knight: Silksong Update Announced, Here Are The Patch Notes",
+      "url": "https://www.nintendolife.com/news/2026/12/hollow-knight-silksong-update-announced-here-are-the-patch-notes"
     },
     "c4a39dd5b990c447d671": {
       "analysis_status": "full_text",
@@ -13916,13 +13995,17 @@
       "url": "https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/"
     },
     "fc46b14c63468e8a092b": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-14T22:44:08+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/Fate-Extra-Record-Saber_12-14-26.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-14T11:00:19+00:00",
+      "reviewed_at": "2026-12-15T01:18:48+00:00",
       "source": "gematsu",
       "summary": "Publisher Aniplex and developers Meteorise and TYPE-MOON have released a new trailer for Fate/EXTRA Record … Source",
       "title": "Fate/EXTRA Record ‘Combat Guide: Saber’ trailer",
@@ -14006,13 +14089,17 @@
       "url": "https://news.xbox.com/en-us/2026/11/16/dr-xbox-its-time-to-take-the-day-off-and-play-xbox/"
     },
     "fd70a09a258fa0e06411": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-14T22:44:09+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/8e6590a37fc37/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/8e6590a37fc37/1280x720.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-14T15:00:00+00:00",
+      "reviewed_at": "2026-12-15T01:18:47+00:00",
       "source": "nintendo_life",
       "summary": "A definitive upgrade in every way. Playtonic Games recently dropped a bombshell to reveal that it is updating Yooka-Laylee and the Impossible Lair for the Switch 2 in the form of a 'Definitive Edition'. Launching on 15th December , we've managed to get some time with the upgrade to see how it actually performs on Nintendo's new- ish console. In short, it's transformative. You can choose between two different performance modes, settling at 60fps with higher graphical settings, or maxing out at 120fps on compatible displays. Both are excellent. Read the full article on nintendolife.com",
       "title": "Video: Here's How Yooka-Laylee And The Impossible Lair Performs On Switch 2",
@@ -24152,7 +24239,10 @@
     "8dbde102f4dcb7137c8b": {
       "aliases": [],
       "competition": {
-        "status": "not_checked"
+        "checked_at": "2026-12-15T01:18:49+00:00",
+        "query_attempts": 2,
+        "reason": "api_or_response_error",
+        "status": "failed"
       },
       "demand_evidence": [],
       "design_hypothesis": {
@@ -24219,7 +24309,7 @@
         "dimensions": {
           "competition": {
             "sampled": null,
-            "status": "not_checked",
+            "status": "failed",
             "verified_exact_count": null
           },
           "concept": {
@@ -24251,6 +24341,63 @@
         "score_version": "evidence-gates-v3",
         "upper": null
       },
+      "score_history": [
+        {
+          "blockers": [
+            "demand_not_checked",
+            "competition_not_checked",
+            "fdm_geometry_not_tested",
+            "originality_not_reviewed"
+          ],
+          "confidence": 25,
+          "coverage": {
+            "checked": 1,
+            "dimensions": {
+              "competition": false,
+              "demand": false,
+              "event": true,
+              "fdm": false,
+              "timing": false
+            },
+            "total": 5
+          },
+          "decision": "WATCH",
+          "dimensions": {
+            "competition": {
+              "sampled": null,
+              "status": "not_checked",
+              "verified_exact_count": null
+            },
+            "concept": {
+              "status": "untested"
+            },
+            "demand": {
+              "independent_hosts": 0,
+              "levels": [],
+              "status": "not_checked"
+            },
+            "fdm": {
+              "geometry_tested": false,
+              "risk": "unknown",
+              "status": "preliminary_only"
+            },
+            "timing": {
+              "date_source": "not_checked",
+              "status": "unknown"
+            }
+          },
+          "lower": null,
+          "missing_factors": [
+            "gap",
+            "demand",
+            "fdm",
+            "timing"
+          ],
+          "notes": "Search samples and editorial news are not verified buying demand.",
+          "score_version": "evidence-gates-v3",
+          "upper": null
+        }
+      ],
       "source_kind": "press",
       "timing_precheck": {
         "date_source": "not_checked",
@@ -27864,7 +28011,10 @@
         "Pop Up Parade figure"
       ],
       "competition": {
-        "status": "not_checked"
+        "checked_at": "2026-12-15T01:18:50+00:00",
+        "query_attempts": 2,
+        "reason": "api_or_response_error",
+        "status": "failed"
       },
       "demand_evidence": [],
       "design_hypothesis": {
@@ -27931,7 +28081,7 @@
         "dimensions": {
           "competition": {
             "sampled": null,
-            "status": "not_checked",
+            "status": "failed",
             "verified_exact_count": null
           },
           "concept": {
@@ -27963,6 +28113,63 @@
         "score_version": "evidence-gates-v3",
         "upper": null
       },
+      "score_history": [
+        {
+          "blockers": [
+            "demand_not_checked",
+            "competition_not_checked",
+            "fdm_geometry_not_tested",
+            "originality_not_reviewed"
+          ],
+          "confidence": 25,
+          "coverage": {
+            "checked": 1,
+            "dimensions": {
+              "competition": false,
+              "demand": false,
+              "event": true,
+              "fdm": false,
+              "timing": false
+            },
+            "total": 5
+          },
+          "decision": "WATCH",
+          "dimensions": {
+            "competition": {
+              "sampled": null,
+              "status": "not_checked",
+              "verified_exact_count": null
+            },
+            "concept": {
+              "status": "untested"
+            },
+            "demand": {
+              "independent_hosts": 0,
+              "levels": [],
+              "status": "not_checked"
+            },
+            "fdm": {
+              "geometry_tested": false,
+              "risk": "unknown",
+              "status": "preliminary_only"
+            },
+            "timing": {
+              "date_source": "not_checked",
+              "status": "unknown"
+            }
+          },
+          "lower": null,
+          "missing_factors": [
+            "gap",
+            "demand",
+            "fdm",
+            "timing"
+          ],
+          "notes": "Search samples and editorial news are not verified buying demand.",
+          "score_version": "evidence-gates-v3",
+          "upper": null
+        }
+      ],
       "source_kind": "press",
       "timing_precheck": {
         "date_source": "not_checked",
@@ -28240,7 +28447,7 @@
     "c45d9ee3537ffa8cde38": {
       "aliases": [],
       "competition": {
-        "checked_at": "2026-12-13T21:16:29+00:00",
+        "checked_at": "2026-12-15T01:18:50+00:00",
         "query_attempts": 1,
         "reason": "api_or_response_error",
         "status": "failed"
@@ -29409,7 +29616,10 @@
     "d38f22317e37143372c5": {
       "aliases": [],
       "competition": {
-        "status": "not_checked"
+        "checked_at": "2026-12-15T01:18:50+00:00",
+        "query_attempts": 1,
+        "reason": "api_or_response_error",
+        "status": "failed"
       },
       "demand_evidence": [],
       "design_hypothesis": {
@@ -29476,7 +29686,7 @@
         "dimensions": {
           "competition": {
             "sampled": null,
-            "status": "not_checked",
+            "status": "failed",
             "verified_exact_count": null
           },
           "concept": {
@@ -29508,6 +29718,63 @@
         "score_version": "evidence-gates-v3",
         "upper": null
       },
+      "score_history": [
+        {
+          "blockers": [
+            "demand_not_checked",
+            "competition_not_checked",
+            "fdm_geometry_not_tested",
+            "originality_not_reviewed"
+          ],
+          "confidence": 25,
+          "coverage": {
+            "checked": 1,
+            "dimensions": {
+              "competition": false,
+              "demand": false,
+              "event": true,
+              "fdm": false,
+              "timing": false
+            },
+            "total": 5
+          },
+          "decision": "WATCH",
+          "dimensions": {
+            "competition": {
+              "sampled": null,
+              "status": "not_checked",
+              "verified_exact_count": null
+            },
+            "concept": {
+              "status": "untested"
+            },
+            "demand": {
+              "independent_hosts": 0,
+              "levels": [],
+              "status": "not_checked"
+            },
+            "fdm": {
+              "geometry_tested": false,
+              "risk": "unknown",
+              "status": "preliminary_only"
+            },
+            "timing": {
+              "date_source": "not_checked",
+              "status": "unknown"
+            }
+          },
+          "lower": null,
+          "missing_factors": [
+            "gap",
+            "demand",
+            "fdm",
+            "timing"
+          ],
+          "notes": "Search samples and editorial news are not verified buying demand.",
+          "score_version": "evidence-gates-v3",
+          "upper": null
+        }
+      ],
       "source_kind": "official",
       "timing_precheck": {
         "date_source": "not_checked",
@@ -34950,6 +35217,13 @@
       "sha256": "ceaf28e19f7d0b9a7fc66eeab903fe1ce4dcbdbfd495bf46f22c419770706cba",
       "status": "saved"
     },
+    "2026-12-15": {
+      "created_at": "2026-12-15T01:18:51+00:00",
+      "mode": "scheduled",
+      "path": "reports/2026-12-15.html",
+      "sha256": "0ee4835f9c9a44ff80a7450fdf2bd60806780d40fd28c6ee69e4208ed0592fc4",
+      "status": "saved"
+    },
     "manual:2026-11-19:44428789206:1": {
       "created_at": "2026-11-19T00:25:07+00:00",
       "mode": "manual",
@@ -35004,18 +35278,18 @@
   "source_health": {
     "community_placeholder": {
       "kind": "community",
-      "last_checked": "2026-12-14T22:44:09+00:00",
+      "last_checked": "2026-12-15T01:18:47+00:00",
       "source_name": "Authorized community feed (configure before enabling)",
       "status": "disabled"
     },
     "gematsu": {
       "error": null,
-      "etag": "W/\"dbff40f8079e569e40d7547de4e184ab\"",
+      "etag": "W/\"31735bd5b798195221cfefa0d1d73b2a\"",
       "items_seen": 20,
       "kind": "press",
-      "last_checked": "2026-12-14T22:44:08+00:00",
-      "last_modified": "Mon, 14 Dec 2026 18:05:34 GMT",
-      "last_success": "2026-12-14T22:44:08+00:00",
+      "last_checked": "2026-12-15T01:18:47+00:00",
+      "last_modified": "Tue, 15 Dec 2026 01:08:24 GMT",
+      "last_success": "2026-12-15T01:18:47+00:00",
       "source_name": "Gematsu - Japanese Gaming Announcements",
       "status": "ok"
     },
@@ -35024,9 +35298,9 @@
       "etag": null,
       "items_seen": 25,
       "kind": "official",
-      "last_checked": "2026-12-14T22:44:07+00:00",
-      "last_modified": "Mon, 14 Dec 2026 22:30:09 GMT",
-      "last_success": "2026-12-14T22:44:08+00:00",
+      "last_checked": "2026-12-15T01:18:46+00:00",
+      "last_modified": "Tue, 15 Dec 2026 01:15:08 GMT",
+      "last_success": "2026-12-15T01:18:47+00:00",
       "source_name": "Nintendo Japan",
       "status": "ok"
     },
@@ -35035,9 +35309,9 @@
       "etag": null,
       "items_seen": 25,
       "kind": "press",
-      "last_checked": "2026-12-14T22:44:08+00:00",
+      "last_checked": "2026-12-15T01:18:47+00:00",
       "last_modified": null,
-      "last_success": "2026-12-14T22:44:09+00:00",
+      "last_success": "2026-12-15T01:18:47+00:00",
       "source_name": "Nintendo Life - Games and Merchandise",
       "status": "ok"
     },
@@ -35046,20 +35320,20 @@
       "etag": "\"a9f2453b063c1c6f3795e150b88342ad\"",
       "items_seen": 10,
       "kind": "official",
-      "last_checked": "2026-12-14T22:44:06+00:00",
+      "last_checked": "2026-12-15T01:18:46+00:00",
       "last_modified": "Mon, 14 Dec 2026 15:16:42 GMT",
-      "last_success": "2026-12-14T22:44:07+00:00",
+      "last_success": "2026-12-15T01:18:46+00:00",
       "source_name": "PlayStation Blog",
-      "status": "ok"
+      "status": "ok_not_modified"
     },
     "siliconera": {
       "error": null,
-      "etag": "W/\"01bed8761e3abe819c63dd632c477153\"",
+      "etag": "W/\"5ec56bd3889c94d3e52a2f931782730d\"",
       "items_seen": 15,
       "kind": "press",
-      "last_checked": "2026-12-14T22:44:08+00:00",
-      "last_modified": "Mon, 14 Dec 2026 22:00:14 GMT",
-      "last_success": "2026-12-14T22:44:08+00:00",
+      "last_checked": "2026-12-15T01:18:47+00:00",
+      "last_modified": "Mon, 14 Dec 2026 23:00:04 GMT",
+      "last_success": "2026-12-15T01:18:47+00:00",
       "source_name": "Siliconera - Japanese Gaming and Merchandise",
       "status": "ok"
     },
@@ -35068,11 +35342,11 @@
       "etag": "W/\"ca7698a0ac521cd710e905e014119a54\"",
       "items_seen": 10,
       "kind": "official",
-      "last_checked": "2026-12-14T22:44:07+00:00",
+      "last_checked": "2026-12-15T01:18:46+00:00",
       "last_modified": "Mon, 14 Dec 2026 22:00:00 GMT",
-      "last_success": "2026-12-14T22:44:07+00:00",
+      "last_success": "2026-12-15T01:18:46+00:00",
       "source_name": "Xbox Wire",
-      "status": "ok"
+      "status": "ok_not_modified"
     }
   },
   "trend_observations": {
