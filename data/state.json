@@ -1140,13 +1140,17 @@
       "url": "https://www.nintendolife.com/features/round-up-day-of-the-devs-the-game-awards-edition-2026-every-switch-1-and-2-announcement"
     },
     "10518716da04a2c046a8": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-16T16:00:08+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/80e74c29815fa/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/80e74c29815fa/1280x720.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-16T10:45:00+00:00",
+      "reviewed_at": "2026-12-16T16:59:32+00:00",
       "source": "nintendo_life",
       "summary": "Encore! Eidos Montreal has released a fresh update for Marvel's Guardians of the Galaxy: Encore Edition , and it's all about improving the Switch 2 performance. As shared on the game's social media accounts yesterday, the Encore Edition has been bumped up to ver. 1.3. The good news is that the word \"Improved\" crops up quite regularly in the (admittedly rather brief) patch notes, with the dev announcing that it has worked on the Switch 2 frame rate, load times, mirrors and more. Read the full article on nintendolife.com",
       "title": "Guardians Of The Galaxy Update Improves Switch 2 Performance, Here Are The Patch Notes",
@@ -2116,13 +2120,17 @@
       "url": "https://www.siliconera.com/review-curse-of-resthaven-pairs-a-roguelike-with-a-time-loop/"
     },
     "20be204ca847f689a7c0": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-16T16:00:07+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/Rideshare-Stimulator-Date_12-16-26.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-16T13:21:34+00:00",
+      "reviewed_at": "2026-12-16T16:59:31+00:00",
       "source": "gematsu",
       "summary": "Rideshare “Stimulator” will launch for PlayStation 5, Xbox Series, PC via Steam, and Luna on … Source",
       "title": "Rideshare “Stimulator” launches February 9, 2027",
@@ -2458,13 +2466,17 @@
       "url": "https://www.nintendolife.com/news/2026/11/one-of-2025s-best-roguelikes-will-soon-be-free-for-switch-online-members"
     },
     "22fd2ebc14af818c9b18": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-16T16:00:07+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/Into-the-Dead-Our-Darkest-Days-Date_12-16-26.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-16T08:00:18+00:00",
+      "reviewed_at": "2026-12-16T16:59:32+00:00",
       "source": "gematsu",
       "summary": "Zombie shelter survival game Into the Dead: Our Darkest Days will leave Early Access and … Source",
       "title": "Into the Dead: Our Darkest Days launches March 10, 2027",
@@ -3399,6 +3411,23 @@
       "title": "New Girls’ Frontline Game Trailer Shows Off The Lunasia Covenant",
       "url": "https://www.siliconera.com/new-girls-frontline-game-trailer-shows-off-the-lunasia-covenant/"
     },
+    "34b2aedb2619e7786651": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-16T16:59:29+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/final-fantasy-vii-acrylic-charms.png",
+      "kind": "press",
+      "news_category": "collector",
+      "news_interest": 5,
+      "published_at": "2026-12-16T16:00:21+00:00",
+      "reviewed_at": "2026-12-16T16:59:30+00:00",
+      "source": "siliconera",
+      "summary": "Square Enix has revealed that it will produce and release a new collection of acrylic charms featuring characters from Final Fantasy VII . The company has also opened pre-orders for the new merchandise, which it will release in April 2027. The lineup will particularly feature eight characters from the game. Basically speaking, it is set to include most of the RPG’s playable party members apart from Vincent Valentine . But instead of the modern models seen in the Final Fantasy VII Remake trilogy, Square Enix is using the classic polygonal models from the original 1997 PlayStation release. Cloud Strife Tifa Lockhart Barret Wallace Aerith Gainsborough Cait Sith Red XIII Cid Highwind Yuffie Kisaragi Image courtesy of Square Enix The acrylic charms will be available individually at 990 yen (~$6.10) apiece, although purchasing this way will only net a random item without any way for the buyer to make their choice. Square Enix is also offering an 8-in-1 box that costs 7,920 yen (~$48.90) but guarantees the inclusion of all eight unique characters. The Final Fantasy VII polygon character acrylic charms will be available on April 8, 2027. The models are based on the original Final Fantasy VII that came out for PlayStation in 1997 and is also accessible on PC, PlayStation 4, Xbox One, Nintendo Switch, and mobile devices.",
+      "title": "Final Fantasy VII Classic Characters Appear as Acrylic Charms",
+      "url": "https://www.siliconera.com/final-fantasy-vii-classic-characters-appear-as-acrylic-charms/"
+    },
     "35277028c4baac30ed58": {
       "analysis_status": "full_text",
       "candidate_count": 0,
@@ -4289,13 +4318,17 @@
       "url": "https://www.nintendolife.com/news/2026/11/zelda-switch-2-console-is-back-in-stock-soon-if-you-missed-out-us"
     },
     "444734e39d76c39f8c17": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-16T16:00:07+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/Console-Archives-Nekozamurai_12-16-26.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-16T10:10:36+00:00",
+      "reviewed_at": "2026-12-16T16:59:32+00:00",
       "source": "gematsu",
       "summary": "Console Archives Nekozamurai will launch for PlayStation 5 and Switch 2 on December 17 for $7.99 … Source",
       "title": "Console Archives Nekozamurai launches December 17",
@@ -4880,13 +4913,17 @@
       "url": "https://www.siliconera.com/siliconeras-2026-pc-game-and-gift-guide/"
     },
     "4c65848808e54a5e971c": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-16T16:00:07+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/Bless-You-Again-Date_12-16-26.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-16T12:00:27+00:00",
+      "reviewed_at": "2026-12-16T16:59:31+00:00",
       "source": "gematsu",
       "summary": "Anime-style 3D roguelite action game Bless You Again will launch for PC via Steam on … Source",
       "title": "Bless You Again launches January 26, 2027",
@@ -5288,6 +5325,23 @@
       "summary": "Darling, it's better, down where it's wetter. Ever since Stardew Valley launched about 10 (!) years ago, farm sims have seen something of a resurgence as player interest in the cosy genre expanded. Some, such as Atomicrops or Graveyard Keeper , endeavour to take the traditional gameplay in an innovative and weird new direction, while others like My Time at Sandrock and Fields of Mistria , refine the existing formula with more modest adjustments and quality-of-life improvements. Coral Island falls more in the latter group, trading the generic rural setting for an Indonesian-themed one and building upon many of the traditional gameplay mechanics you all know and love with modest additions like bug-catching and diving. This one started in early access in 2023 and has grown and changed quite a bit over the years, shaping up into a mature, content-rich, and (most importantly) charming game. Read the full article on nintendolife.com",
       "title": "Review: Coral Island (Switch 2) - An Addictive, Well-Written Farm Sim With A Few Hiccups",
       "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/coral-island"
+    },
+    "54189f8bc14b13fff8b1": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-16T16:59:30+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/Squad-42-Date_12-16-26.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-16T16:04:56+00:00",
+      "reviewed_at": "2026-12-16T16:59:31+00:00",
+      "source": "gematsu",
+      "summary": "Squadron 42, the cinematic single-player science-fiction adventure game set in the Star Citizen universe, will … Source",
+      "title": "Squadron 42 launches June 30, 2027",
+      "url": "https://www.gematsu.com/2026/12/squadron-42-launches-june-30-2027"
     },
     "5443f71c557e2f45235e": {
       "first_seen": "2026-12-09T18:59:45+00:00",
@@ -9384,6 +9438,23 @@
       "title": "Gallery: Okami Fans Will Go Nuts Over Fangamer's Latest Merch Drop",
       "url": "https://www.nintendolife.com/news/2026/12/gallery-okami-fans-will-go-nuts-over-fangamers-latest-merch-drop"
     },
+    "9513ab3b6f6e8e4879b1": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-16T16:59:30+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/2bc8364392df9/1280x720.jpg",
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-12-16T16:00:00+00:00",
+      "reviewed_at": "2026-12-16T16:59:31+00:00",
+      "source": "nintendo_life",
+      "summary": "A previous leak nearly derailed it. A new report from Bloomberg claims that Geoff Keighley almost pulled the trailer for Star Wars: Knights of the Old Republic Remake from The Game Awards after it leaked ahead of time. The game was reportedly meant to be the big finale for the show ahead of the Game of the Year announcement, but various assets – including the trailer itself – leaked online ahead of time. According to those familiar with the matter, Keighley informed Saber Interactive's marketing team that he would be pulling the trailer. Read the full article on nintendolife.com",
+      "title": "Report Claims Geoff Keighley Almost Pulled Star Wars: KOTOR Remake From The Game Awards",
+      "url": "https://www.nintendolife.com/news/2026/12/report-claims-geoff-keighley-almost-pulled-star-wars-kotor-remake-from-the-game-awards"
+    },
     "952131623359fc7a9206": {
       "first_seen": "2026-11-30T16:58:11+00:00",
       "image_type": "feed_preview",
@@ -9988,13 +10059,17 @@
       "url": "https://www.gematsu.com/2026/11/sentimental-graffiti-re-launches-march-25-2027-in-japan"
     },
     "9ef55507f341d73ff65e": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-16T16:00:08+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/031405a1d954a/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/031405a1d954a/1280x720.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-16T09:45:00+00:00",
+      "reviewed_at": "2026-12-16T16:59:32+00:00",
       "source": "nintendo_life",
       "summary": "Vroom! Hamster's Arcade Archives has added another title to its growing line-up, and this one's a doozy. Available from 17th December 2026, Ridge Racer 2 will be playable on both Switch 1 and 2. Originally released in June 1994, Ridge Racer 2 was basically more of the same after the first entry, adding in a few quality-of-life enhancements to make for a better experience. You'll be able to play solo on Switch 1, but if you opt for the Arcade Archives 2 version on Switch 2, you can race with up to three additional players. Read the full article on nintendolife.com",
       "title": "Arcade Archives Adds A Namco Classic With Ridge Racer 2",
@@ -10603,13 +10678,17 @@
       "url": "https://www.nintendo.com/jp/topics/article/8cf1e987-b681-4b53-a68e-483b8d455ee7"
     },
     "ac9ac975979e719f8978": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-16T16:00:07+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/11/Iron-Saga-VS-PS5-Date_11-30-26.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-16T07:31:38+00:00",
+      "reviewed_at": "2026-12-16T16:59:32+00:00",
       "source": "gematsu",
       "summary": "The PlayStation 5 version of mecha fighting game Iron Saga VS will launch on December … Source",
       "title": "Iron Saga VS for PS5 launches December 18",
@@ -12202,13 +12281,17 @@
       "url": "https://www.siliconera.com/crunchyroll-winter-2027-anime-lineup-shared/"
     },
     "c689a42bee35296963ba": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-16T16:00:08+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/dca0d1d9b5813/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/dca0d1d9b5813/1280x720.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-16T13:00:00+00:00",
+      "reviewed_at": "2026-12-16T16:59:31+00:00",
       "source": "nintendo_life",
       "summary": "This belongs in an 8-bit museum! Like most kids with parents turned tourists, Alex quickly gets bored with the temple tour guide and wanders off on his own, only to accidentally fall deep into said temple’s interior. One leather whip discovery later and a tease of the titular locked Ruby Chest is all the plot you need to be hooked onto this retro-inspired, faux Game Boy Color Metroidvania. It is not easy to grab attention in this saturated indie genre, but Raider Kid and the Ruby Chest absolutely excels in its self-restricted 8-bit game design imposed by GBC standards, delivering a well-presented and spot-on controlled experience that will absolutely delight you while it lasts. Read the full article on nintendolife.com",
       "title": "Mini Review: Raider Kid And The Ruby Chest (Switch) - A Winning GBC-Style 'Microvania'",
@@ -14837,13 +14920,17 @@
       "url": "https://www.nintendolife.com/news/2026/12/vanillawares-upcoming-wii-remaster-continues-to-shine-in-new-gameplay-footage"
     },
     "f91dbf91ad63ec046af6": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-16T16:00:07+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/Arcade-Archives-RR2_12-16-26.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-16T08:05:37+00:00",
+      "reviewed_at": "2026-12-16T16:59:32+00:00",
       "source": "gematsu",
       "summary": "Arcade Archives 2 Ridge Racer 2 will launch for PlayStation 5, Xbox Series, and Switch 2… Source",
       "title": "Arcade Archives Ridge Racer 2 launches December 17",
@@ -23726,10 +23813,48 @@
     "6fad01eeffb5ef504fcc": {
       "aliases": [],
       "competition": {
-        "checked_at": "2026-12-16T16:00:11+00:00",
-        "query_attempts": 1,
-        "reason": "api_or_response_error",
-        "status": "failed"
+        "checked_at": "2026-12-16T16:59:33+00:00",
+        "contextual_name_candidates": 0,
+        "coverage": "multi_query_search_samples_only_no_visual_confirmation",
+        "listings": [
+          {
+            "currency": "EUR",
+            "match": "name_only_candidate",
+            "name": "Chozo statue controller stand",
+            "price": 2.32,
+            "published_at": "2024-03-19T06:53:12Z",
+            "url": "https://cults3d.com/:1865301"
+          },
+          {
+            "currency": "EUR",
+            "match": "name_only_candidate",
+            "name": "Chozo statue remix + morph ball",
+            "price": 0.0,
+            "published_at": "2023-03-22T00:01:34Z",
+            "url": "https://cults3d.com/:1127900"
+          }
+        ],
+        "name_only_candidates": 2,
+        "queries": [
+          "Chozo Statue"
+        ],
+        "queries_failed": 0,
+        "queries_successful": 1,
+        "query_reports": [
+          {
+            "query": "Chozo Statue",
+            "sample_size": 13,
+            "search_total": 13,
+            "status": "sampled"
+          }
+        ],
+        "sample_limit": 20,
+        "sample_size": 13,
+        "schema_version": 3,
+        "search_total": null,
+        "similar_name_candidates": 0,
+        "status": "sampled",
+        "verified_exact_count": null
       },
       "demand_evidence": [],
       "design_hypothesis": {
@@ -23776,15 +23901,14 @@
       "score": {
         "blockers": [
           "demand_not_checked",
-          "competition_not_checked",
           "fdm_geometry_not_tested",
           "originality_not_reviewed"
         ],
         "confidence": 25,
         "coverage": {
-          "checked": 1,
+          "checked": 2,
           "dimensions": {
-            "competition": false,
+            "competition": true,
             "demand": false,
             "event": true,
             "fdm": false,
@@ -23795,8 +23919,8 @@
         "decision": "WATCH",
         "dimensions": {
           "competition": {
-            "sampled": null,
-            "status": "failed",
+            "sampled": 13,
+            "status": "sampled",
             "verified_exact_count": null
           },
           "concept": {
@@ -23828,6 +23952,63 @@
         "score_version": "evidence-gates-v3",
         "upper": null
       },
+      "score_history": [
+        {
+          "blockers": [
+            "demand_not_checked",
+            "competition_not_checked",
+            "fdm_geometry_not_tested",
+            "originality_not_reviewed"
+          ],
+          "confidence": 25,
+          "coverage": {
+            "checked": 1,
+            "dimensions": {
+              "competition": false,
+              "demand": false,
+              "event": true,
+              "fdm": false,
+              "timing": false
+            },
+            "total": 5
+          },
+          "decision": "WATCH",
+          "dimensions": {
+            "competition": {
+              "sampled": null,
+              "status": "failed",
+              "verified_exact_count": null
+            },
+            "concept": {
+              "status": "untested"
+            },
+            "demand": {
+              "independent_hosts": 0,
+              "levels": [],
+              "status": "not_checked"
+            },
+            "fdm": {
+              "geometry_tested": false,
+              "risk": "unknown",
+              "status": "preliminary_only"
+            },
+            "timing": {
+              "date_source": "not_checked",
+              "status": "unknown"
+            }
+          },
+          "lower": null,
+          "missing_factors": [
+            "gap",
+            "demand",
+            "fdm",
+            "timing"
+          ],
+          "notes": "Search samples and editorial news are not verified buying demand.",
+          "score_version": "evidence-gates-v3",
+          "upper": null
+        }
+      ],
       "source_kind": "press",
       "timing_precheck": {
         "date_source": "not_checked",
@@ -25142,10 +25323,168 @@
     "87fedc5592c18c56767d": {
       "aliases": [],
       "competition": {
-        "checked_at": "2026-12-16T16:00:11+00:00",
-        "query_attempts": 1,
-        "reason": "api_or_response_error",
-        "status": "failed"
+        "checked_at": "2026-12-16T16:59:33+00:00",
+        "contextual_name_candidates": 17,
+        "coverage": "multi_query_search_samples_only_no_visual_confirmation",
+        "listings": [
+          {
+            "currency": "EUR",
+            "match": "contextual_name_candidate",
+            "name": "Camilla Fire Emblem Fates Black Crown Black Horns Head Piece Head Bands Cosplay",
+            "price": 0.0,
+            "published_at": "2021-05-09T12:02:49Z",
+            "url": "https://cults3d.com/:422678"
+          },
+          {
+            "currency": "EUR",
+            "match": "contextual_name_candidate",
+            "name": "Tharja From Fire Emblem Magic Book Cosplay",
+            "price": 0.0,
+            "published_at": "2021-06-02T15:32:16Z",
+            "url": "https://cults3d.com/:442352"
+          },
+          {
+            "currency": "EUR",
+            "match": "contextual_name_candidate",
+            "name": "Fire Emblem Black Knight",
+            "price": 0.0,
+            "published_at": "2022-12-17T03:36:07Z",
+            "url": "https://cults3d.com/:966173"
+          },
+          {
+            "currency": "EUR",
+            "match": "contextual_name_candidate",
+            "name": "Fire Emblem Fates Camilla Silver Axe Cosplay Weapon",
+            "price": 0.0,
+            "published_at": "2021-05-08T15:53:45Z",
+            "url": "https://cults3d.com/:422138"
+          },
+          {
+            "currency": "EUR",
+            "match": "contextual_name_candidate",
+            "name": "Ike (Fire Emblem)",
+            "price": 4.66,
+            "published_at": "2023-01-04T11:46:45Z",
+            "url": "https://cults3d.com/:992888"
+          },
+          {
+            "currency": "EUR",
+            "match": "contextual_name_candidate",
+            "name": "Ingrid Galatea - Fire Emblem Three-Houses  Game Figurine STL for 3D Printing",
+            "price": 16.92,
+            "published_at": "2023-11-17T13:10:26Z",
+            "url": "https://cults3d.com/:1584007"
+          },
+          {
+            "currency": "EUR",
+            "match": "contextual_name_candidate",
+            "name": "Tharja [Fire Emblem]",
+            "price": 11.19,
+            "published_at": "2024-08-08T16:04:10Z",
+            "url": "https://cults3d.com/:2192724"
+          },
+          {
+            "currency": "EUR",
+            "match": "contextual_name_candidate",
+            "name": "Byleth (Fire Emblem)",
+            "price": 4.66,
+            "published_at": "2023-09-10T22:49:14Z",
+            "url": "https://cults3d.com/:1442230"
+          },
+          {
+            "currency": "EUR",
+            "match": "contextual_name_candidate",
+            "name": "Lucina - Fire Emblem",
+            "price": 18.65,
+            "published_at": "2022-06-14T17:10:07Z",
+            "url": "https://cults3d.com/:754995"
+          },
+          {
+            "currency": "EUR",
+            "match": "contextual_name_candidate",
+            "name": "Petra MacNeary, Fire Emblem: Three Houses",
+            "price": 14.92,
+            "published_at": "2023-12-21T03:45:37Z",
+            "url": "https://cults3d.com/:1656912"
+          },
+          {
+            "currency": "EUR",
+            "match": "contextual_name_candidate",
+            "name": "Corrin - Fire Emblem",
+            "price": 18.65,
+            "published_at": "2022-03-11T18:16:49Z",
+            "url": "https://cults3d.com/:661956"
+          },
+          {
+            "currency": "EUR",
+            "match": "contextual_name_candidate",
+            "name": "Fire Emblem Awakening Falchion Sword - Weapon for Cosplay",
+            "price": 16.0,
+            "published_at": "2019-08-17T16:35:11Z",
+            "url": "https://cults3d.com/:69306"
+          },
+          {
+            "currency": "EUR",
+            "match": "contextual_name_candidate",
+            "name": "Marianne: fire emblem bunny version",
+            "price": 12.13,
+            "published_at": "2023-09-19T01:07:40Z",
+            "url": "https://cults3d.com/:1459744"
+          },
+          {
+            "currency": "EUR",
+            "match": "contextual_name_candidate",
+            "name": "Veronica - Fire emblem",
+            "price": 9.33,
+            "published_at": "2024-01-17T03:27:59Z",
+            "url": "https://cults3d.com/:1718111"
+          },
+          {
+            "currency": "EUR",
+            "match": "contextual_name_candidate",
+            "name": "Fire Emblem - Black Knight",
+            "price": 0.0,
+            "published_at": "2023-12-17T12:20:29Z",
+            "url": "https://cults3d.com/:1648038"
+          },
+          {
+            "currency": "EUR",
+            "match": "contextual_name_candidate",
+            "name": "Fire Emblem Awakening Robin Levin Sword - Weapon Cosplay 3D print model",
+            "price": 16.0,
+            "published_at": "2019-05-20T17:17:01Z",
+            "url": "https://cults3d.com/:57365"
+          },
+          {
+            "currency": "EUR",
+            "match": "contextual_name_candidate",
+            "name": "Tharja From Fire Emblem Bangle Cosplay",
+            "price": 0.0,
+            "published_at": "2021-06-02T15:35:56Z",
+            "url": "https://cults3d.com/:442357"
+          }
+        ],
+        "name_only_candidates": 0,
+        "queries": [
+          "Fire Emblem"
+        ],
+        "queries_failed": 0,
+        "queries_successful": 1,
+        "query_reports": [
+          {
+            "query": "Fire Emblem",
+            "sample_size": 20,
+            "search_total": 621,
+            "status": "sampled"
+          }
+        ],
+        "sample_limit": 20,
+        "sample_size": 20,
+        "schema_version": 3,
+        "search_total": null,
+        "similar_name_candidates": 0,
+        "status": "sampled",
+        "verified_exact_count": null
       },
       "demand_evidence": [],
       "design_hypothesis": {
@@ -25192,15 +25531,14 @@
       "score": {
         "blockers": [
           "demand_not_checked",
-          "competition_not_checked",
           "fdm_geometry_not_tested",
           "originality_not_reviewed"
         ],
         "confidence": 25,
         "coverage": {
-          "checked": 1,
+          "checked": 2,
           "dimensions": {
-            "competition": false,
+            "competition": true,
             "demand": false,
             "event": true,
             "fdm": false,
@@ -25211,8 +25549,8 @@
         "decision": "WATCH",
         "dimensions": {
           "competition": {
-            "sampled": null,
-            "status": "failed",
+            "sampled": 20,
+            "status": "sampled",
             "verified_exact_count": null
           },
           "concept": {
@@ -25244,6 +25582,63 @@
         "score_version": "evidence-gates-v3",
         "upper": null
       },
+      "score_history": [
+        {
+          "blockers": [
+            "demand_not_checked",
+            "competition_not_checked",
+            "fdm_geometry_not_tested",
+            "originality_not_reviewed"
+          ],
+          "confidence": 25,
+          "coverage": {
+            "checked": 1,
+            "dimensions": {
+              "competition": false,
+              "demand": false,
+              "event": true,
+              "fdm": false,
+              "timing": false
+            },
+            "total": 5
+          },
+          "decision": "WATCH",
+          "dimensions": {
+            "competition": {
+              "sampled": null,
+              "status": "failed",
+              "verified_exact_count": null
+            },
+            "concept": {
+              "status": "untested"
+            },
+            "demand": {
+              "independent_hosts": 0,
+              "levels": [],
+              "status": "not_checked"
+            },
+            "fdm": {
+              "geometry_tested": false,
+              "risk": "unknown",
+              "status": "preliminary_only"
+            },
+            "timing": {
+              "date_source": "not_checked",
+              "status": "unknown"
+            }
+          },
+          "lower": null,
+          "missing_factors": [
+            "gap",
+            "demand",
+            "fdm",
+            "timing"
+          ],
+          "notes": "Search samples and editorial news are not verified buying demand.",
+          "score_version": "evidence-gates-v3",
+          "upper": null
+        }
+      ],
       "source_kind": "press",
       "timing_precheck": {
         "date_source": "not_checked",
@@ -30254,7 +30649,7 @@
     "c45d9ee3537ffa8cde38": {
       "aliases": [],
       "competition": {
-        "checked_at": "2026-12-16T16:00:12+00:00",
+        "checked_at": "2026-12-16T16:59:55+00:00",
         "query_attempts": 1,
         "reason": "api_or_response_error",
         "status": "failed"
@@ -37200,18 +37595,18 @@
   "source_health": {
     "community_placeholder": {
       "kind": "community",
-      "last_checked": "2026-12-16T16:00:08+00:00",
+      "last_checked": "2026-12-16T16:59:30+00:00",
       "source_name": "Authorized community feed (configure before enabling)",
       "status": "disabled"
     },
     "gematsu": {
       "error": null,
-      "etag": "W/\"2d4320919a18c798dd1a15ffbb32f261\"",
+      "etag": "W/\"31aab3dfb0293254b3d34b752053be03\"",
       "items_seen": 20,
       "kind": "press",
-      "last_checked": "2026-12-16T16:00:07+00:00",
-      "last_modified": "Wed, 16 Dec 2026 15:32:08 GMT",
-      "last_success": "2026-12-16T16:00:07+00:00",
+      "last_checked": "2026-12-16T16:59:29+00:00",
+      "last_modified": "Wed, 16 Dec 2026 16:07:19 GMT",
+      "last_success": "2026-12-16T16:59:30+00:00",
       "source_name": "Gematsu - Japanese Gaming Announcements",
       "status": "ok"
     },
@@ -37220,9 +37615,9 @@
       "etag": null,
       "items_seen": 25,
       "kind": "official",
-      "last_checked": "2026-12-16T16:00:07+00:00",
-      "last_modified": "Wed, 16 Dec 2026 15:45:09 GMT",
-      "last_success": "2026-12-16T16:00:07+00:00",
+      "last_checked": "2026-12-16T16:59:29+00:00",
+      "last_modified": "Wed, 16 Dec 2026 16:45:09 GMT",
+      "last_success": "2026-12-16T16:59:29+00:00",
       "source_name": "Nintendo Japan",
       "status": "ok"
     },
@@ -37231,9 +37626,9 @@
       "etag": null,
       "items_seen": 25,
       "kind": "press",
-      "last_checked": "2026-12-16T16:00:07+00:00",
+      "last_checked": "2026-12-16T16:59:30+00:00",
       "last_modified": null,
-      "last_success": "2026-12-16T16:00:08+00:00",
+      "last_success": "2026-12-16T16:59:30+00:00",
       "source_name": "Nintendo Life - Games and Merchandise",
       "status": "ok"
     },
@@ -37242,20 +37637,20 @@
       "etag": "\"5ffcd701cbf2a5578682ddf132b33476\"",
       "items_seen": 10,
       "kind": "official",
-      "last_checked": "2026-12-16T16:00:06+00:00",
+      "last_checked": "2026-12-16T16:59:29+00:00",
       "last_modified": "Wed, 16 Dec 2026 02:18:13 GMT",
-      "last_success": "2026-12-16T16:00:07+00:00",
+      "last_success": "2026-12-16T16:59:29+00:00",
       "source_name": "PlayStation Blog",
-      "status": "ok"
+      "status": "ok_not_modified"
     },
     "siliconera": {
       "error": null,
-      "etag": "W/\"5994b169173f08812641274103cde363\"",
+      "etag": "W/\"2fa6eb763495007b4ecde65ee032e65f\"",
       "items_seen": 15,
       "kind": "press",
-      "last_checked": "2026-12-16T16:00:07+00:00",
-      "last_modified": "Wed, 16 Dec 2026 15:00:45 GMT",
-      "last_success": "2026-12-16T16:00:07+00:00",
+      "last_checked": "2026-12-16T16:59:29+00:00",
+      "last_modified": "Wed, 16 Dec 2026 16:00:31 GMT",
+      "last_success": "2026-12-16T16:59:29+00:00",
       "source_name": "Siliconera - Japanese Gaming and Merchandise",
       "status": "ok"
     },
@@ -37264,11 +37659,11 @@
       "etag": "W/\"bd5b4bfbe10457c82e4cc791c6df8d94\"",
       "items_seen": 10,
       "kind": "official",
-      "last_checked": "2026-12-16T16:00:07+00:00",
+      "last_checked": "2026-12-16T16:59:29+00:00",
       "last_modified": "Wed, 16 Dec 2026 15:00:00 GMT",
-      "last_success": "2026-12-16T16:00:07+00:00",
+      "last_success": "2026-12-16T16:59:29+00:00",
       "source_name": "Xbox Wire",
-      "status": "ok"
+      "status": "ok_not_modified"
     }
   },
   "trend_observations": {
@@ -42712,7 +43107,7 @@
         "distinct_events": 3
       },
       {
-        "cults_samples": 3,
+        "cults_samples": 4,
         "date": "2026-12-16",
         "direct_evidence_links": 0,
         "distinct_events": 4
@@ -43442,7 +43837,7 @@
     ],
     "daf7fc5afe9a9cb39393": [
       {
-        "cults_samples": 0,
+        "cults_samples": 1,
         "date": "2026-12-16",
         "direct_evidence_links": 0,
         "distinct_events": 1
