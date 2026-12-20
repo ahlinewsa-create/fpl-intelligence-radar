@@ -39300,6 +39300,12 @@
       "report_sha256": "38ab1cbcf05ece107cc4cebf4dcc3caf2295309e78cf6536f4104084e3de9895",
       "status": "SENT",
       "token": "50483659078:1"
+    },
+    "tal3d-hunter:2026-12-20:Asia-Riyadh:primary": {
+      "claimed_at": "2026-12-20T11:55:58+00:00",
+      "report_sha256": "805fef0d23386a47aecbc0f1cd73c8f380867d7ddabfed84af2f1d60fd134d1d",
+      "status": "ATTEMPTING",
+      "token": "50621774916:1"
     }
   },
   "product_registry": {
