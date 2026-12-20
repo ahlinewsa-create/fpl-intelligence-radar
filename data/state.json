@@ -39302,9 +39302,11 @@
       "token": "50483659078:1"
     },
     "tal3d-hunter:2026-12-20:Asia-Riyadh:primary": {
+      "accepted_at": "2026-12-20T11:56:02+00:00",
       "claimed_at": "2026-12-20T11:55:58+00:00",
+      "provider_reference": "smtp_accepted",
       "report_sha256": "805fef0d23386a47aecbc0f1cd73c8f380867d7ddabfed84af2f1d60fd134d1d",
-      "status": "ATTEMPTING",
+      "status": "SENT",
       "token": "50621774916:1"
     }
   },
