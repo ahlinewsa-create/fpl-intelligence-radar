@@ -572,13 +572,17 @@
       "url": "https://www.nintendolife.com/news/2026/12/pikmin-4-has-been-updated-to-version-2-0-1-here-are-the-full-patch-notes"
     },
     "081cc36e8009e243e8cf": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-22T12:43:57+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/Monsterest-Date-EA_12-21-26.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-22T02:00:16+00:00",
+      "reviewed_at": "2026-12-22T13:49:45+00:00",
       "source": "gematsu",
       "summary": "Cozy monster inn management game Monsterest will launch in Early Access for PC via Steam … Source",
       "title": "Monsterest launches in Early Access on February 16, 2027",
@@ -1555,13 +1559,17 @@
       "url": "https://www.siliconera.com/chiikawa-shows-the-value-of-unanswered-questions/"
     },
     "131b87507e38f5b377e2": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-22T12:43:58+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/5127b1ca03df0/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/5127b1ca03df0/1280x720.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-22T00:55:00+00:00",
+      "reviewed_at": "2026-12-22T13:49:46+00:00",
       "source": "nintendo_life",
       "summary": "Switch 1 & 2 players can now adventure together. Last December, Larian Studios released a Switch 2 version of its critically acclaimed RPG Divinity: Original Sin 2 - Definitive Edition . Now, in a \"small\" but significant update this week, the team has added cross-generation multiplayer to the title. This works with Switch and Switch 2, and users playing between PlayStation 4 and PlayStation 5 can now also adventure together. And that's it, that's the update! Read the full article on nintendolife.com",
       "title": "Divinity: Original Sin 2 Adds Cross-Gen Multiplayer In Surprise Game Update",
@@ -1692,13 +1700,17 @@
       "url": "https://www.gematsu.com/2026/12/cyberpunk-night-city-stories-animated-anthology-series-announced"
     },
     "154145b0ef5c7f5fc9cd": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-22T12:43:58+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/e579e5955660a/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/e579e5955660a/1280x720.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-22T03:30:00+00:00",
+      "reviewed_at": "2026-12-22T13:49:45+00:00",
       "source": "nintendo_life",
       "summary": "Here are the best-selling games of November in the US. November was a huge month in video game history ( and also on the Switch 2 ), and we've now got a look at the US chart data. Read the full article on nintendolife.com",
       "title": "GTA 6 Delivers \"Biggest Video Game Launch In US History\", Zelda Debuts In Second And DK Bananza Returns",
@@ -1767,6 +1779,19 @@
       "summary": "Train is beauty. As one Daniel Craig once so exhaustedly said, \"Ladies and gentlemen, the weekend\". It was a rather busy one in Nintendo Land this week, as we rejoiced at hearing Kirby and the World Beyond 's release date , got excited over its new set of tie-in Joy-Con , and then felt thoroughly disappointed to learn that it would all be coming out on a Game-Key Card . Read the full article on nintendolife.com",
       "title": "Talking Point: What Are You Playing This Weekend? (5th December)",
       "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-5th-december"
+    },
+    "167943527dd71de811b7": {
+      "first_seen": "2026-12-22T13:49:44+00:00",
+      "image_type": "feed_preview",
+      "image_url": "https://images.nintendolife.com/c5f615cebc594/small.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-20T14:00:00+00:00",
+      "source": "nintendo_life",
+      "summary": "Discounted until 2027. Updated with additions from the Play the Hits sale. If you've got a bit more budget to play with, check out everything else discounted on the eShop. As you (hopefully) put your feet up and relax over the holidays, we'd wager you'll be playing a video game or two - possibly one gifted by Santa or a beloved member of the family. Read the full article on nintendolife.com",
+      "title": "Guide: Here Are 100+ Switch eShop Games Under $10 To Pick Up Over The Holidays (North America)",
+      "url": "https://www.nintendolife.com/guides/here-are-100plus-switch-eshop-games-under-usd10-to-pick-up-over-the-holidays-north-america"
     },
     "1786cc2fe0d26101b900": {
       "analysis_status": "full_text",
@@ -1867,13 +1892,17 @@
       "url": "https://www.nintendolife.com/news/2026/11/rayman-2-and-3-revivals-could-happen-but-nothing-is-planned-right-now"
     },
     "1902a381eafab484a95e": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-22T12:43:57+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://assets.topics.apps-jp.nintendo.com/image/2026/12/21104358932862/1280/37a434dd388a4e85ac3e89c1fcbfd69e.jpg",
       "kind": "official",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-22T01:02:57+00:00",
+      "reviewed_at": "2026-12-22T13:49:46+00:00",
       "source": "nintendo_jp",
       "summary": "",
       "title": "「Hello! インディー」ZUN × トビー・フォックス インタビュー（第2回）",
@@ -3393,13 +3422,17 @@
       "url": "https://www.nintendolife.com/news/2026/12/nintendo-discounts-another-switch-2-bundle-just-in-time-for-christmas-us"
     },
     "2ac1c66f304d7047ce94": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-22T12:43:57+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/Mortal-Shell-2-Sales_12-21-26.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-21T18:01:31+00:00",
+      "reviewed_at": "2026-12-22T13:49:47+00:00",
       "source": "gematsu",
       "summary": "Total sales for Soulslike action RPG sequel Mortal Shell II have surpassed one million units… Source",
       "title": "Mortal Shell II sales top one million",
@@ -8409,13 +8442,17 @@
       "url": "https://www.nintendolife.com/news/2026/12/report-sheds-light-on-nintendos-ndsr-upscaler-for-switch-2"
     },
     "6f5352a2018a158ee944": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-22T12:43:56+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://blog.playstation.com/tachyon/2026/12/78d184699001815b48777c94788215223d777189.jpg",
       "kind": "official",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-21T15:00:28+00:00",
+      "reviewed_at": "2026-12-22T13:49:44+00:00",
       "source": "playstation_blog",
       "summary": "Today, we’re launching official mod support for S.T.A.L.K.E.R. 2: Heart of Chornobyl on PS5 through the in-game Mod Browser. You can expect: The most popular mods, available to install today Mods of every size, from small tweaks to big changes and overhauls One-click installs More mods on the way Plus, a first look at what’s next for modding. The Day 0 mods, already available We wanted to pick the team’s favorites for this post, since almost everyone on the GSC Game World team has tried a S.T.A.L.K.E.R. mod at least once, whether in the original trilogy or in S.T.A.L.K.E.R. 2. But we quickly found out that everyone has a different favorite. Some of us go for weapon mods, some for combat and peaceful AI adjustments, some try new or overhauled mechanics, and some just want to tweak or add one small thing. There’s far more on PS5 than fits in one post, so here’s a selection from across the board to start with. Add some challenge to your survival and make combat a bit more realistic and hardcore. With Master difficulty on top, good luck surviving that. With Better Ballistics Redux , tougher mechanics, scarce loot and brutal gunplay make every move a fight for survival. Realistic Death Animations show you exactly where your shot landed. Living Zone sends the worst mutants out after dark and keeps some regions deadly no matter how far you’ve come. Tacticool gives you a more aggressive grip on your weapon. Or live the stalker’s life, wandering off the road and taking whatever work turns up. MoreSideQuestOptions lets you pick any side job a quest-giver has. BetterQuestRewards makes the long, dangerous trips pay off more. Alife Found A Way changes where stalkers and mutants come from, so you never quite know who you’ll meet on a familiar road. With RareNPCDrops , the odd fallen enemy might be carrying a detector or an artifact. Then there’s the look and sound of the Zone. Dynamic Weather Overhaul brings 14 weather types, from hazy overcast to lightning-charged supercells, and can turn a clear morning into a storm by noon. Enhanced Combat VFX reworks muzzle flashes and gunsmoke for every type of weapon. When an Emission rolls in, the Emission Warning System sounds the sirens. Make time for a trip to Kaimanov’s Duga , where lightning and psi-radiation now crackle around the giant radar. And if you only want to change one thing, that works too. Travel lighter and run further with Shay’s QoL changes . Distant Horizons lets you spot life further out. Steady your aim behind the scope with HoldYourBreath . NoFallDamage lets you drop from any height without a scratch. All of these come from S.T.A.L.K.E.R. 2’s modding community, hundreds of modmakers strong, and we want to thank every one of them, especially Shay, Kazz, Feliche, sdwvit, letswoolgather and Kaimanov, whose work you just read about. Our content creators are keeping up, too: take a look at this Modding Showcase trailer made by our community member Mozi. Play Video How do I get mods on PS5? It takes a few inputs: open the Mod Browser from the main menu, pick a mod you like, press Download, and you’re set. Read each mod’s description carefully before you install, as some mods change the same parts o",
       "title": "S.T.A.L.K.E.R. 2 mods arrive on PS5, ready to install today",
@@ -9949,6 +9986,23 @@
       "title": "Splatoon Raiders Demo Arrives With 3 Stages",
       "url": "https://www.siliconera.com/splatoon-raiders-demo-arrives-with-3-stages/"
     },
+    "827944dadf6b9907a27c": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-22T13:49:44+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/94e1d878734c7/1280x720.jpg",
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-12-22T13:30:00+00:00",
+      "reviewed_at": "2026-12-22T13:49:44+00:00",
+      "source": "nintendo_life",
+      "summary": "Trailer time, baby. After what's felt like yonks , Nintendo is finally lifting the lid on its upcoming The Legend of Zelda movie with a Direct presentation. Kicking off at 2pm GMT / 6am PT / 9am ET / 3pm CET , we're not sure exactly how long the presentation will last at this point, but we're expecting a brief introduction from Shigeru Miyamoto, maybe a word from a couple of actors, and finally the trailer. So, 5 minutes then? 10 at the most? Something like that. Read the full article on nintendolife.com",
+      "title": "Watch: The Legend Of Zelda Movie Direct - Live!",
+      "url": "https://www.nintendolife.com/news/2026/12/watch-the-legend-of-zelda-movie-direct-live"
+    },
     "8373ffa9bd24653b72d5": {
       "first_seen": "2026-11-20T14:03:44+00:00",
       "image_type": "feed_preview",
@@ -10060,6 +10114,23 @@
       "title": "Video: Final Fantasy VII Revelation Unveils New 'Battle For The Planet' Trailer",
       "url": "https://www.nintendolife.com/news/2026/12/video-final-fantasy-vii-revelation-unveils-new-battle-for-the-planet-trailer"
     },
+    "8533714debea311d9668": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-22T13:49:43+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/WHITE-ALBUM2-Visual-Enhanced-Ann_12-22-26_001.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-22T09:30:49+00:00",
+      "reviewed_at": "2026-12-22T13:49:45+00:00",
+      "source": "gematsu",
+      "summary": "AQUAPLUS has announced WHITE ALBUM2 Visual Enhanced, an updated and enhanced version of its acclaimed … Source",
+      "title": "WHITE ALBUM2 Visual Enhanced announced for Switch, PC",
+      "url": "https://www.gematsu.com/2026/12/white-album2-visual-enhanced-announced-for-switch-pc"
+    },
     "853da7ba16c6bf9a3f28": {
       "first_seen": "2026-12-10T20:55:21+00:00",
       "image_type": "feed_preview",
@@ -10121,13 +10192,17 @@
       "url": "https://www.siliconera.com/monster-hunter-wilds-is-striking-on-switch-2/"
     },
     "86585b0e41cb1d9a77bb": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-22T12:43:57+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/Saturday-AM-PS5_12-21-26.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-21T19:30:08+00:00",
+      "reviewed_at": "2026-12-22T13:49:46+00:00",
       "source": "gematsu",
       "summary": "Two-versus-two tag-team fighting game Saturday AM: Battle Manga will launch for PlayStation 5 and PC … Source",
       "title": "Saturday AM: Battle Manga adds PS5 version, launches in 2027",
@@ -12538,13 +12613,17 @@
       "url": "https://www.nintendolife.com/news/2026/12/upcoming-pokemon-tcg-movie-continues-to-look-weird-and-wonderful-in-new-teaser"
     },
     "a8f94bfc4a34db9349d4": {
+      "analysis_status": "full_text",
+      "candidate_count": 1,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-22T12:43:57+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Wire_EP292-5629a96b0958cfd06e0e.jpg",
       "kind": "official",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-21T18:05:00+00:00",
+      "reviewed_at": "2026-12-22T13:49:47+00:00",
       "source": "xbox_wire",
       "summary": "On this episode of the Official XBOX Podcast, we’re sitting down with Jason Beaumont of the XBOX Experiences Team to go over all of the big updates to the console experience from this past year. TRANSCRIPT SPEAKER 1: Games in this podcast range from E to M. [ XBOX Sound ] JOSH STEIN: Hey, everybody. Welcome to the Official XBOX Podcast. It’s the only podcast coming to you from inside XBOX. I’m Josh, and with 2026 quickly coming to a close, we felt like it was the perfect time to sit down with one of our favorite people here at XBOX to talk about the updates and changes to the console experience from this whole year. Joining us from the XBOX Experiences team is none other than Jason Beaumont. Jason, welcome back to the show. JASON BEAUMONT: I’m so glad to be here. I always love stopping by. This is a lot of fun. JOSH STEIN: I know. We usually get to sit in the hallways and talk about video games, but now they want to make us do some work and talk about console updates. JASON BEAUMONT: That is most of our conversations. I totally agree. JOSH STEIN: Honestly, talking about console updates and games is both equally fun, so I’m going to jump in. This year, players saw a steady run of updates, more than I think they’ve ever seen before. If you’re an XBOX Console player, what changed for you this year? Players told us they wanted more ways to make their XBOX their own. This year, we brought that to life through a whole bunch of different features, including things like groups on “Home,” greater customization, and really just finding new ways to give players more control over how their console looks and feels. Whether that’s something that you do every day, like finding the game you want and making that easier, or things that maybe you do less often, like making search better or making that clearer and cleaner, adding richer artwork to find all your favorites. One thing we added was making it so that through Cloud Gaming, you can then jump into your games while they’re downloading or updating, so your downloads are continuing in the background, and then as the network conditions allow, we allow you to play the game over the cloud. JOSH STEIN: No more waiting to play. No more waiting to play. You can just jump right in. We also wanted to find new ways for players to celebrate what they’ve accomplished. That’s everything from tracking the progress you’ve had in the game to showcasing badges and milestones on your profile and in other places. Really, a lot of the themes this year were about also finding and making it easier to show that kind of progress and things that you’ve earned while playing games. JOSH STEIN: So when you look back, there were a lot of updates this year. What would you say is the theme of it all? If I were to pick one, it’s really about giving players more control. That was everything from adding additional features to customize “Home,” your profile. It’s also a bunch of small behaviors that you do every night. The mix of this was interesting. Maybe there are really big features like changing the startup animations or adding new dynamic backgrounds, but then we also want to intermingle those with some smaller features. That way, we",
       "title": "2026 XBOX Console Experience Wrap Up | Official XBOX Podcast",
@@ -15215,13 +15294,17 @@
       "url": "https://www.siliconera.com/try-the-stranger-than-heaven-prologue-demo-on-consoles/"
     },
     "d142893c91df9504f881": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-22T12:43:57+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/ss-d51d3ccb39019124c45bf851bbe6a76e2461fab31920x1080.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-21T21:00:00+00:00",
+      "reviewed_at": "2026-12-22T13:49:46+00:00",
       "source": "siliconera",
       "summary": "Larian announced a new patch for Divinity: Original Sin 2 that adds cross-generation multiplayer for select consoles on social media . It is now live on Nintendo and PlayStation platforms. As a reminder, there is no cross-platform multiplayer, so it still isn’t possible to play with someone on a different console or PC. Here’s how it works. If you download this new Divinity: Original Sin 2 multiplayer patch, then PS4 and PS5 owners can play together and Switch and Switch 2 players can join parties. Previously, up to four people could play locally or online together in a party. They can then cooperatively go through the campaign. Note that the person who is acting as host will need to be online for the group to make progress in a multiplayer game like that. When it first debuted, Divinity: Original Sin 2 showed up on PCs. A year after that, it appeared on the PS4 and Xbox Series X. Eventually, Switch , Switch 2, PS5, Xbox Series X, and iOS versions appeared. Divinity: Original Sin 2 is available on the Switch, Switch 2, PS4, PS5, Xbox One, Xbox Series X, and PC, and cross-generation multiplayer is live for between the Switch and Switch 2 versions and PS4 and PS5 releases as of December 21, 2026.",
       "title": "Divinity: Original Sin 2 Gets Cross-Generation Multiplayer",
@@ -16610,13 +16693,17 @@
       "url": "https://news.xbox.com/en-us/2026/12/10/forza-horizon-6-dlc-racers-paradise/"
     },
     "e7324c9af6e0087a1c20": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-22T12:43:58+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/25481f7ca7e2f/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/25481f7ca7e2f/1280x720.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-22T10:15:00+00:00",
+      "reviewed_at": "2026-12-22T13:49:45+00:00",
       "source": "nintendo_life",
       "summary": "Catch up right here. We've reviewed a lot of games this year. Our lovely video team has adapted quite a few of them too – over 80 of them, in fact! So it's only natural that a few have slipped under your radar. If that's the case, Alex and Mai have gone ahead and edited every single video review from 2026 into one 'Ultra Marathon'. Clocking in at almost 10 hours in length, it could well be the ideal background video whilst you wrap those last remaining gifts and tidy up the house ready for the big day. Read the full article on nintendolife.com",
       "title": "Missed Any Nintendo Life Video Reviews This Year? We Got You",
@@ -18676,6 +18763,14 @@
         "https://www.siliconera.com/fire-emblemfortunes-weave-gets-playable-anna-aurora-jurah-and-smyrnos-in-december/"
       ],
       "title": "Fire Emblem:Fortune’s Weave Gets Playable Anna, Aurora, Jurah, and Smyrnos in December"
+    },
+    "7f16bf0e3e24190fb148": {
+      "first_seen": "2026-12-21T18:05:00+00:00",
+      "id": "7f16bf0e3e24190fb148",
+      "source_urls": [
+        "https://news.xbox.com/en-us/2026/12/21/2026-xbox-console-experience-wrap-up-official-xbox-podcast/"
+      ],
+      "title": "2026 XBOX Console Experience Wrap Up | Official XBOX Podcast"
     },
     "7ff0e31c4852eb2ac06d": {
       "first_seen": "2026-12-13T18:57:50+00:00",
@@ -34655,7 +34750,7 @@
     "c45d9ee3537ffa8cde38": {
       "aliases": [],
       "competition": {
-        "checked_at": "2026-12-22T12:44:22+00:00",
+        "checked_at": "2026-12-22T13:50:09+00:00",
         "query_attempts": 1,
         "reason": "api_or_response_error",
         "status": "failed"
@@ -38349,6 +38444,137 @@
         "status": "unknown"
       }
     },
+    "e9cb6fe4bc7c4d38a02c": {
+      "aliases": [],
+      "competition": {
+        "checked_at": "2026-12-22T13:49:47+00:00",
+        "contextual_name_candidates": 0,
+        "coverage": "multi_query_search_samples_only_no_visual_confirmation",
+        "listings": [],
+        "name_only_candidates": 0,
+        "queries": [
+          "Milestone Badges"
+        ],
+        "queries_failed": 0,
+        "queries_successful": 1,
+        "query_reports": [
+          {
+            "query": "Milestone Badges",
+            "sample_size": 7,
+            "search_total": 7,
+            "status": "sampled"
+          }
+        ],
+        "sample_limit": 20,
+        "sample_size": 7,
+        "schema_version": 3,
+        "search_total": null,
+        "similar_name_candidates": 0,
+        "status": "sampled",
+        "verified_exact_count": null
+      },
+      "demand_evidence": [],
+      "design_hypothesis": {
+        "demand_evidence": "not_checked",
+        "derived_from_product_id": "3cf63190c846ca26cb85",
+        "id": "3d12ec34ea83fc73536b",
+        "kind": "decorative_badge",
+        "originality": "requires_human_review",
+        "status": "untested",
+        "title": "Original customizable flat decorative badge"
+      },
+      "discovery_date": "2026-12-22T13:49:47+00:00",
+      "discovery_note": "Re-extracted from previously seen news",
+      "document_first_seen": "2026-12-22T12:43:57+00:00",
+      "event_id": "7f16bf0e3e24190fb148",
+      "evidence": [
+        {
+          "excerpt": " bit about Mythic Achievements, including new ways to show off their profile badges, but they also got Milestone Badges, of course, the legendary Mythic Achievements. What do you think ",
+          "extraction_confidence": 0.6,
+          "extraction_method": "named_object_in_source",
+          "source_span": "but they also got Milestone Badges",
+          "type": "official_article",
+          "url": "https://news.xbox.com/en-us/2026/12/21/2026-xbox-console-experience-wrap-up-official-xbox-podcast/"
+        }
+      ],
+      "fdm_precheck": {
+        "geometry_tested": false,
+        "reason": "relief and backing geometry still unknown",
+        "risk": "low_provisional",
+        "status": "preliminary_only"
+      },
+      "first_signal_date": "2026-12-21T18:05:00+00:00",
+      "id": "e9cb6fe4bc7c4d38a02c",
+      "image_type": "official_article_preview",
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Wire_EP292-5629a96b0958cfd06e0e.jpg",
+      "kind": "badge",
+      "language": "en",
+      "last_changed": "2026-12-22T13:49:47+00:00",
+      "name": "Milestone Badges",
+      "origin": "2026 XBOX Console Experience Wrap Up | Official XBOX Podcast",
+      "product_id": "3cf63190c846ca26cb85",
+      "region": "global",
+      "rights_status": "unverified",
+      "score": {
+        "blockers": [
+          "demand_not_checked",
+          "fdm_geometry_not_tested",
+          "originality_not_reviewed"
+        ],
+        "confidence": 25,
+        "coverage": {
+          "checked": 2,
+          "dimensions": {
+            "competition": true,
+            "demand": false,
+            "event": true,
+            "fdm": false,
+            "timing": false
+          },
+          "total": 5
+        },
+        "decision": "WATCH",
+        "dimensions": {
+          "competition": {
+            "sampled": 7,
+            "status": "sampled",
+            "verified_exact_count": null
+          },
+          "concept": {
+            "status": "untested"
+          },
+          "demand": {
+            "independent_hosts": 0,
+            "levels": [],
+            "status": "not_checked"
+          },
+          "fdm": {
+            "geometry_tested": false,
+            "risk": "low_provisional",
+            "status": "preliminary_only"
+          },
+          "timing": {
+            "date_source": "not_checked",
+            "status": "unknown"
+          }
+        },
+        "lower": null,
+        "missing_factors": [
+          "gap",
+          "demand",
+          "fdm",
+          "timing"
+        ],
+        "notes": "Search samples and editorial news are not verified buying demand.",
+        "score_version": "evidence-gates-v3",
+        "upper": null
+      },
+      "source_kind": "official",
+      "timing_precheck": {
+        "date_source": "not_checked",
+        "status": "unknown"
+      }
+    },
     "ea11a2056b12cfb62574": {
       "aliases": [],
       "competition": {
@@ -40561,6 +40787,21 @@
         "5f03ce17fa891e7f5d9e"
       ]
     },
+    "3cf63190c846ca26cb85": {
+      "active": true,
+      "aliases": [],
+      "event_ids": [
+        "7f16bf0e3e24190fb148"
+      ],
+      "evidence_status": "source_backed_only",
+      "first_seen": "2026-12-22T13:49:47+00:00",
+      "id": "3cf63190c846ca26cb85",
+      "kind": "badge",
+      "name": "Milestone Badges",
+      "opportunity_ids": [
+        "e9cb6fe4bc7c4d38a02c"
+      ]
+    },
     "3e93668216d642c061c5": {
       "active": true,
       "aliases": [],
@@ -41909,6 +42150,13 @@
       "sha256": "72dc3906e7744e92fe94992f17c941f32e42fe3a8fa57c30783542e54a880e50",
       "status": "saved"
     },
+    "2026-12-22": {
+      "created_at": "2026-12-22T13:50:10+00:00",
+      "mode": "scheduled",
+      "path": "reports/2026-12-22.html",
+      "sha256": "9e7dcd3f5e3c39fcfbfe2b18f32ff82414caa66bb4296ff4c697dcc8c40154b6",
+      "status": "saved"
+    },
     "manual:2026-11-19:44428789206:1": {
       "created_at": "2026-11-19T00:25:07+00:00",
       "mode": "manual",
@@ -41963,18 +42211,18 @@
   "source_health": {
     "community_placeholder": {
       "kind": "community",
-      "last_checked": "2026-12-22T12:43:58+00:00",
+      "last_checked": "2026-12-22T13:49:44+00:00",
       "source_name": "Authorized community feed (configure before enabling)",
       "status": "disabled"
     },
     "gematsu": {
       "error": null,
-      "etag": "W/\"88964bbfdc02cee6a7de4c0d478cbfd9\"",
+      "etag": "W/\"d85d4fe0e94d5586ac9124c687e48b54\"",
       "items_seen": 20,
       "kind": "press",
-      "last_checked": "2026-12-22T12:43:57+00:00",
-      "last_modified": "Tue, 22 Dec 2026 05:53:29 GMT",
-      "last_success": "2026-12-22T12:43:57+00:00",
+      "last_checked": "2026-12-22T13:49:43+00:00",
+      "last_modified": "Tue, 22 Dec 2026 13:41:17 GMT",
+      "last_success": "2026-12-22T13:49:43+00:00",
       "source_name": "Gematsu - Japanese Gaming Announcements",
       "status": "ok"
     },
@@ -41983,9 +42231,9 @@
       "etag": null,
       "items_seen": 25,
       "kind": "official",
-      "last_checked": "2026-12-22T12:43:57+00:00",
-      "last_modified": "Tue, 22 Dec 2026 12:30:09 GMT",
-      "last_success": "2026-12-22T12:43:57+00:00",
+      "last_checked": "2026-12-22T13:49:42+00:00",
+      "last_modified": "Tue, 22 Dec 2026 13:45:08 GMT",
+      "last_success": "2026-12-22T13:49:43+00:00",
       "source_name": "Nintendo Japan",
       "status": "ok"
     },
@@ -41994,9 +42242,9 @@
       "etag": null,
       "items_seen": 25,
       "kind": "press",
-      "last_checked": "2026-12-22T12:43:57+00:00",
+      "last_checked": "2026-12-22T13:49:43+00:00",
       "last_modified": null,
-      "last_success": "2026-12-22T12:43:58+00:00",
+      "last_success": "2026-12-22T13:49:44+00:00",
       "source_name": "Nintendo Life - Games and Merchandise",
       "status": "ok"
     },
@@ -42005,33 +42253,33 @@
       "etag": "\"76a2c4f78a2859a75c0ab7ec879abf8b\"",
       "items_seen": 10,
       "kind": "official",
-      "last_checked": "2026-12-22T12:43:56+00:00",
+      "last_checked": "2026-12-22T13:49:41+00:00",
       "last_modified": "Tue, 22 Dec 2026 10:22:02 GMT",
-      "last_success": "2026-12-22T12:43:56+00:00",
+      "last_success": "2026-12-22T13:49:42+00:00",
       "source_name": "PlayStation Blog",
-      "status": "ok"
+      "status": "ok_not_modified"
     },
     "siliconera": {
       "error": null,
       "etag": "W/\"8c8d9ca4384705d924b43614a1a52fe7\"",
       "items_seen": 15,
       "kind": "press",
-      "last_checked": "2026-12-22T12:43:57+00:00",
+      "last_checked": "2026-12-22T13:49:43+00:00",
       "last_modified": "Mon, 21 Dec 2026 23:00:26 GMT",
-      "last_success": "2026-12-22T12:43:57+00:00",
+      "last_success": "2026-12-22T13:49:43+00:00",
       "source_name": "Siliconera - Japanese Gaming and Merchandise",
-      "status": "ok"
+      "status": "ok_not_modified"
     },
     "xbox_wire": {
       "error": null,
       "etag": "W/\"421e677ea4bd2997e11c53cf042f1495\"",
       "items_seen": 10,
       "kind": "official",
-      "last_checked": "2026-12-22T12:43:56+00:00",
+      "last_checked": "2026-12-22T13:49:42+00:00",
       "last_modified": "Mon, 21 Dec 2026 18:05:00 GMT",
-      "last_success": "2026-12-22T12:43:57+00:00",
+      "last_success": "2026-12-22T13:49:42+00:00",
       "source_name": "Xbox Wire",
-      "status": "ok"
+      "status": "ok_not_modified"
     }
   },
   "trend_observations": {
@@ -44816,6 +45064,14 @@
         "direct_evidence_links": 0,
         "distinct_events": 1
       },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-22",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      }
+    ],
+    "3cf63190c846ca26cb85": [
       {
         "cults_samples": 1,
         "date": "2026-12-22",
