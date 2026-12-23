@@ -571,6 +571,19 @@
       "title": "Pikmin 4 Has Been Updated To Version 2.0.1, Here Are The Full Patch Notes",
       "url": "https://www.nintendolife.com/news/2026/12/pikmin-4-has-been-updated-to-version-2-0-1-here-are-the-full-patch-notes"
     },
+    "07043f337a0e22ad647f": {
+      "first_seen": "2026-12-23T13:31:26+00:00",
+      "image_type": "feed_preview",
+      "image_url": null,
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-23T09:05:13+00:00",
+      "source": "gematsu",
+      "summary": "Arcade Archives 2 Gaiapolis will launch for PlayStation 5, Xbox Series, and Switch 2, and Arcade … Source",
+      "title": "Arcade Archives Gaiapolis launches December 24",
+      "url": "https://www.gematsu.com/2026/12/arcade-archives-gaiapolis-launches-december-24"
+    },
     "081cc36e8009e243e8cf": {
       "analysis_status": "full_text",
       "candidate_count": 0,
@@ -1269,13 +1282,17 @@
       "url": "https://www.siliconera.com/disgaea-7-getting-crossover-character-dlc-and-ultimate-edition/"
     },
     "0f04d682e90cad2e9b8c": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-23T12:21:49+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/madame-ping-is-playable-in-genshin-impact-as-pingmo.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-22T16:00:00+00:00",
+      "reviewed_at": "2026-12-23T13:31:29+00:00",
       "source": "siliconera",
       "summary": "HoYoVerse announced that Madame Ping will finally become a playable character in Genshin Impact when she debuts as Pingmo in 7.4. However, she will resemble her younger self when she debuts in 2027. Initial art showed up on social media via the typical drip marketing. Editor’s Note: There will be spoilers for Madame Ping and Pingmo in Genshin Impact below. Madame Ping is an individual who’s appeared in various Genshin Impact stories over the years since the game launched. She’s a fixture in Liyue Harbor, and the character is also tied to the Serenitea Pot we eventually get. She’s an Adeptus, like other playable characters Ganyu, Cloud Retainer Xianyun, Xiao, and Zibai. She’s also strongly connected to folks like Xiangling, Yanfei, and Yaoyao, acting essentially as a mentor figure to them. Her one official description reflects this, and the other mentions fellow Adepti. She’s referred to as the Streetward Rambler with the Vas Ambrosiae Constellation. She will deal Hydro damage when she attacks, and it looks like she will be a polearm user. Go Ad-Free With Siliconera+ View the site with no ads, be able to provide direct feedback about what we cover, and be automatically entered into our monthly PC game giveaway. Join Siliconera+ Here’s the official art for Pingmo. Image via HoYoVerse She’s the only confirmed character for Genshin Impact 7.4 so far. In 7.3, we saw the Archon Quest storyline come to a resolution and saw the Cryo Archon Tsaritsa Anastasya and Danica appear as the two five-star characters. Their featured banners run until January 5, 2027. Genshin Impact is available for the PS5, Xbox Series X, PC, and mobile devices, and playable Madame Ping joins as Pingmo in 7.4 in 2027.",
       "title": "Madame Ping Is Playable in Genshin Impact as Pingmo",
@@ -3051,13 +3068,17 @@
       "url": "https://www.nintendolife.com/news/2026/12/japanese-charts-professor-layton-steams-its-way-to-the-gold-medal"
     },
     "2499a3b085cc83c223e3": {
+      "analysis_status": "full_text",
+      "candidate_count": 1,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-23T12:21:50+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/e09ac94b1d968/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/e09ac94b1d968/1280x720.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-22T16:40:00+00:00",
+      "reviewed_at": "2026-12-23T13:31:29+00:00",
       "source": "nintendo_life",
       "summary": "It's dangerous to watch alone. Well folks, Nintendo has given us our first look at The Legend of Zelda movie, and it's all...very much as we'd expect, honestly! The two-minute trailer was absolutely jammed with details. There's a good bit of Breath of the Wild and Tears of the Kingdom in here (which makes sense, for the new fans), but expect elements from other series entries to make an appearance, too. Read the full article on nintendolife.com",
       "title": "Feature: 25 Details You Might Have Missed In The Zelda Movie Trailer",
@@ -3682,6 +3703,19 @@
       "title": "Site News: Nintendo Life's Black Friday Sale",
       "url": "https://www.nintendolife.com/news/2026/11/site-news-nintendo-lifes-black-friday-sale"
     },
+    "2d97d51276e472d92d6b": {
+      "first_seen": "2026-12-23T13:31:26+00:00",
+      "image_type": "feed_preview",
+      "image_url": null,
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-23T10:05:10+00:00",
+      "source": "gematsu",
+      "summary": "Console Archives Raiden DX will launch for PlayStation 5 and Switch 2 on December 24 for … Source",
+      "title": "Console Archives Raiden DX launches December 24",
+      "url": "https://www.gematsu.com/2026/12/console-archives-raiden-dx-launches-december-24"
+    },
     "2da58d6b4c9f4341f940": {
       "first_seen": "2026-12-03T05:05:36+00:00",
       "image_type": "feed_preview",
@@ -4007,6 +4041,19 @@
       "summary": "The original Rayman Legends stands out as one of the best examples of high quality platforming from the 2010s with both the original release and ensuing Definitive Edition . Given the nature of the gaming industry, some sort of revival seemed likely. Now that it’s over ten years old, it happened. While bigger doesn’t always mean better, that is trye with Rayman Legends Retold . This starts with a more fleshed out story. Granted, it’s still told in a similar, sparse sort of manner, so it might not feel too influential. The Glade of Dreams is in danger, with corruption and danger spreading throughout familiar and formerly peaceful places. Betilla and the Bubble Dreamer task Rayman, Barbara, Globox, and Grand Minimus with investigating the situation and doing what established heroes do: save the day. This means facing the cloaked, unknown individual who turned the realms’ guardians against the people they used to protect. While Rayman Legends Retold looks different, due to the shift from 2D to more of a 2.5D and 3D paired approach, it feels very much the same in the right way. This is still a platformer filled with Teensies to rescue, Lums to grab, enemies to beat, and timing to work out to successfully get through certain challenges. There’s still a good balance to the difficulty, with heart bottles showing up for an extra try and an optional golden heart bottle that appears if you fail enough in a level to allow you invincibility if you fail enough times. While I do think the original Rayman Legends art direction looked better and could be more timeless, I get why Ubisoft went in this direction and think it does look good too. There are a variety of new types of stages available in Rayman Legends Retold , which is also nice and in some cases blends seamlessly into the existing worlds. For example, I didn’t realize the first new music stage I encountered was new until I played it, and it felt perfectly integrated. Though, to be fair, the musical stages did feel like one of the best parts of the original Rayman Legends. So it isn’t surprising that the new ones here are still great! (I’d play a full Rayman game that only consisted of those.) Cave of Bad Dreams, Cave of Trials, and unlockable infested stages stages feel like an incentive for people looking for additional difficulty, and they’re fine for folks who want them. Surprisingly, the new Land of the Livid Dead world also fits perfectly into this retelling and consists of some pretty clever level design too. I was a bit worried, but it’s fine! However, I do think one of the new additions isn’t entirely necessary. There are now some dragon-riding stages sprinkled into some worlds. They’re fine, but I found they often weren’t as mechanically interesting or challenging as the original stages and new musical and Land of the Livid Dead ones. Instead, they came across more as bland, on-rail shooter levels shoved into a game otherwise filled with personality and clever moments. Fortunately, I do think the Rayman Legends Retold Kung Foot Evo changes are more positive ones. Right when you kick things off, you can choose Local, Local GameShare, or GameChat GameShare on the Switch 2. There are trainin",
       "title": "Review: Rayman Legends Retold Is Better This Time Around",
       "url": "https://www.siliconera.com/review-rayman-legends-retold-is-better-this-time-around/"
+    },
+    "32d230a029322a3b2ec6": {
+      "first_seen": "2026-12-23T13:31:26+00:00",
+      "image_type": "feed_preview",
+      "image_url": "https://images.nintendolife.com/8d91231799b64/small.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-23T13:00:00+00:00",
+      "source": "nintendo_life",
+      "summary": "Twilight zone. The Wii’s 20th anniversary may conjure memories of smashed television sets, questionable Miis, and a time when the term ‘waggle’ was drafted into daily lexicon, but for those who did get one at launch in 2006, the biggest dose of nostalgia might be tied to the console’s other major launch title, The Legend of Zelda: Twilight Princess . Nintendo originally developed it as a GameCube exclusive, but the Wii ended up with the defining version when it launched (albeit a week apart in the UK) as a cross-gen game – with both the pros and cons of the console’s gimmicks. Read the full article on nintendolife.com",
+      "title": "Opinion: 20 Years After The Best Christmas Ever, I Need A Different Zelda Remake",
+      "url": "https://www.nintendolife.com/features/opinion-20-years-after-the-best-christmas-ever-i-need-a-different-zelda-remake"
     },
     "32d4a711e8f9000ecb26": {
       "analysis_status": "full_text",
@@ -4346,13 +4393,17 @@
       "url": "https://www.nintendolife.com/news/2026/12/dispatch-is-going-fully-uncensored-on-switch-1-and-2-in-an-upcoming-update"
     },
     "37a6a90c280a525e8210": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-23T12:21:50+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/Story-Seasons-Grand-Bazaar-Sales_12-22-26.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-23T01:11:25+00:00",
+      "reviewed_at": "2026-12-23T13:31:27+00:00",
       "source": "gematsu",
       "summary": "Total shipments and digital sales for Story of Seasons: Grand Bazaar have surpassed one million … Source",
       "title": "Story of Seasons: Grand Bazaar shipments and digital sales top one million",
@@ -6146,13 +6197,17 @@
       "url": "https://news.xbox.com/en-us/2026/12/16/achievement-unlocked-the-story-behind-fiesta-online/"
     },
     "4f85a4a1a332cff26921": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-23T12:21:50+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/aa4bfdf59ce96/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/aa4bfdf59ce96/1280x720.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-22T19:30:00+00:00",
+      "reviewed_at": "2026-12-23T13:31:28+00:00",
       "source": "nintendo_life",
       "summary": "Every game we scored 9/10 or higher. Hot off the back of Europe's ' Holiday Deals ' sale, Nintendo of America has introduced one of its own for those across the pond. The ' Play the Hits ' eShop sale is now live and will be sticking around until 3rd January at 11:59pm PT . This is a huge one, with hundreds of games seeing a price cut for the holiday season. If only there was some way that you could see the best of them at a glance, eh? Read the full article on nintendolife.com",
       "title": "Guide: 60+ Of The Best Switch 1 & 2 Games Discounted In Nintendo's 'Play The Hits' Sale (North America)",
@@ -9965,6 +10020,23 @@
       "title": "UK Charts: Stage Tour Brings The Rhythm Genre Back Into The Top Ten",
       "url": "https://www.nintendolife.com/news/2026/12/uk-charts-stage-tour-brings-the-rhythm-genre-back-into-the-top-ten"
     },
+    "7f92a24415142a6ede71": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-23T13:31:26+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/Inazuma-Eleven-RE-Delay_12-23-26.jpg",
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-12-23T10:15:00+00:00",
+      "reviewed_at": "2026-12-23T13:31:27+00:00",
+      "source": "gematsu",
+      "summary": "LEVEL-5 has delayed character collection and football simulation RPG remake Inazuma Eleven RE from its … Source",
+      "title": "Inazuma Eleven RE delayed to unannounced date",
+      "url": "https://www.gematsu.com/2026/12/inazuma-eleven-re-delayed-to-unannounced-date"
+    },
     "7fd8487050ec77be9313": {
       "analysis_status": "full_text",
       "candidate_count": 0,
@@ -9981,6 +10053,19 @@
       "summary": "Larian Studios will reveal over an hour of live Divinity gameplay at PAX East 2027 … Source",
       "title": "Divinity gameplay reveal set for PAX East 2027",
       "url": "https://www.gematsu.com/2026/12/divinity-gameplay-reveal-set-for-pax-east-2027"
+    },
+    "7fdeb339ce147dd2eadf": {
+      "first_seen": "2026-12-23T13:31:26+00:00",
+      "image_type": "feed_preview",
+      "image_url": null,
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-23T10:20:25+00:00",
+      "source": "gematsu",
+      "summary": "LEVEL-5 has postponed its Holy Horror Mansion Cross-Media Presentation, originally scheduled for 2026, to 2027. Source",
+      "title": "Holy Horror Mansion Cross-Media Presentation postponed to 2027",
+      "url": "https://www.gematsu.com/2026/12/holy-horror-mansion-cross-media-presentation-postponed-to-2027"
     },
     "8022fd3134ef5df3280a": {
       "analysis_status": "full_text",
@@ -11240,13 +11325,17 @@
       "url": "https://blog.playstation.com/2026/12/08/announcing-nickelodeon-cozy-adventures-coming-to-ps5-spring-2027/"
     },
     "9249bf16eceadcedf8f8": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-23T12:21:49+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/see-the-silver-palace-ashley-the-new-assistant-costume-art.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-22T20:00:00+00:00",
+      "reviewed_at": "2026-12-23T13:31:28+00:00",
       "source": "siliconera",
       "summary": "Elementa took to social media to reveal official art for the additional costume Ashley: The New Assistant that players can earn in Silver Palace . The outfit is free to unlock. All someone needs to do is finish the main campaign quest “Epilogue” during “A Long Farewell” in the “Burned to Cinders” Act VI storyline. However, you do also need to have the character to use the skin in-game. Editor’s Note: There will be Silver Palace spoilers for Ashley below. The reason the Ashley costume The New Assistant is an completion reward in Silver Palace is because it is tied to revelations in that campaign quest’s storyline. Once you finish the mission and learn all the details, it becomes possible to change Cinderella into the outfit if you acquired her from the featured character banner called “The Ant’s Revenge.” She’s available there via that Revelation until January 4, 2027. Since she is a limited character, you can’t get a chance to pull for her again after that ends until a rerun banner appears. You don’t just get the costume for finishing the campaign questline. There’s another cosmetic bonus. People also get a The New Assistant portrait. This can be used on your player card to add Ashley’s appearance. Here’s the full art for the new costume. Image via Elementa Silver Palace is available for the PS5, PC, and mobile devices, and the Cinderella banner is available until January 4, 2027.",
       "title": "See the Silver Palace Ashley: The New Assistant Costume Art",
@@ -11718,13 +11807,17 @@
       "url": "https://www.gematsu.com/2026/12/sonic-racing-crossworlds-dlc-evangelion-pack-launches-january-13-2027"
     },
     "9704fcbd104b52019078": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-23T12:21:50+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/2ac7a44dc6ea0/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/2ac7a44dc6ea0/1280x720.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-22T18:45:00+00:00",
+      "reviewed_at": "2026-12-23T13:31:28+00:00",
       "source": "nintendo_life",
       "summary": "About time this little game got some recognition. Japanese publication Famitsu has revealed its Game of the Year, as decided by a total of 186 industry developers, producers, and voice actors (thanks, Kotaku ). Although a lot of award shows have recognised Grand Theft Auto VI as Game of the Year (quite rightly too; it's awesome), all participants involved with Famitsu's event submitted their top five games of 2026, with the combined results used to create the final ranking. Read the full article on nintendolife.com",
       "title": "Japan's Top Industry Figures Vote Zelda: Ocarina Of Time As Their Favourite Game Of The Year",
@@ -12598,13 +12691,17 @@
       "url": "https://www.gematsu.com/2026/11/seasons-of-books-and-keys-launches-january-28-2027"
     },
     "a1d872411d9ce43f0a2f": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-23T12:21:49+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/next-ananta-characters-reveals-are-mechanika-alan-and-hendrick.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-22T22:00:00+00:00",
+      "reviewed_at": "2026-12-23T13:31:28+00:00",
       "source": "siliconera",
       "summary": "NetEase has been using social media to announce different Ananta characters we’ll get to use in the game and revealed Mechanika, Alan, and Hendrick over the last few days. In each case we got official art for the individuals, details about who they are, and relationship charts showing how they connect to other members of the cast. Since this free-to-play game doesn’t involve a character gacha, all of these playable folks will be unlocked via other free methods. Like everyone shown on social media so far, every one of these individuals was born in Nova City. Of the three, Mechanika is youngest. She’s 18. Both Alan and Hendrick are 24. Mechanika is associated with mechas, as her name suggests. She’s also the most social of the three, as her relationship chart seems to show she’s tied to the Radionaut sheep Detecto, Hatter, Pompa, and Propeller in addition to the Captain’s Yeet Squad. Hendrick’s diagram shows his sister is Lily, another notable resident of Nova City. Meanwhile, Alan’s only friends seem to be the Captain player avatar and a basketball. Here are the official images introducing the Ananta characters Alan, Hendrick, and Mechanika: Images via NetEase This has been a gradual rollout that’s basically involved NetEase sharing an Ananta character pretty much every day on social media. The last batch involved folks like Anonym, Garm, Mimiko, Richie, Ringo, Seymour, and Taffy . We still haven’t seen some already revealed folks like Shi Ye and Yinglong get profiles or relationship diagrams yet. Ananta will come to the PS5, PC, and mobile devices on January 15, 2027, and an offline playtest will be held in Shanghai, China between January 8-9, 2027.",
       "title": "Next Ananta Characters Reveals Are Mechanika, Alan, and Hendrick",
@@ -12675,13 +12772,17 @@
       "url": "https://www.siliconera.com/wave-race-blue-storm-joins-switch-2-nintendo-gamecube-classics/"
     },
     "a353575ed7c131801363": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-23T12:21:49+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/pragmata-diana-and-hugh-get-cup-noodle-themed-costumes-in-game.png",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-22T18:00:52+00:00",
+      "reviewed_at": "2026-12-23T13:31:28+00:00",
       "source": "siliconera",
       "summary": "Capcom revealed that Nissin has worked with it to launch a Cup Noodle-themed collaboration for Pragmata . The former has released a free DLC set that adds Cup Noodles-inspired costumes for both Diana and Hugh in the actual game on PlayStation 5 , Xbox Series X , Switch 2 , and PC via Steam . The set features two new costumes for each character. Each costume takes inspiration from the regular Cup Noodles and Cup Noodles Seafood, respectively. While both costumes for Hugh have the instant noodle cup attached to his left chest, the regular Cup Noodles costume for Diana will particularly put her in a large replica of the noodle cup. Here are the official preview screenshots showing what the new crossover costumes will look like in the game: Images via Capcom and Nissin Capcom has also published a new trailer promoting the Cup Noodle crossover costumes on the Japanese official social media account for Pragmata : オシャレな衣装を​実装開始します。​ #プラグマタ #PRAGMATA pic.twitter.com/T09tyzAaYo — 「プラグマタ」公式 (@PRAGMATA_JP) December 21, 2026 While Nissin has been known to bring Cup Noodles crossovers to many franchises including Guilty Gear , El Shaddai , and Yu-Gi-Oh , some of them appear as in-game content just like Pragmata . Examples of the latter include Final Fantasy XV and Project Sekai . Pragmata is readily available worldwide on PlayStation 5, Xbox Series X, Switch 2, and PC. The Cup Noodles Pack DLC is also immediately downloadable on all aforementioned platforms.",
       "title": "New Pragmata Diana Costume Makes Her Cup Noodle Ramen",
@@ -13115,13 +13216,17 @@
       "url": "https://www.gematsu.com/2026/12/the-legend-of-zelda-movie-direct-set-for-december-22"
     },
     "ab702766659e948df90d": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-23T12:21:50+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/f58b1610acc60/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/f58b1610acc60/1280x720.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-23T00:55:00+00:00",
+      "reviewed_at": "2026-12-23T13:31:28+00:00",
       "source": "nintendo_life",
       "summary": "That's a lot of rupees. Nintendo has finally released a trailer for The Legend of Zelda live-action movie, and while it said not to expect any game-related updates, there is some news doing the rounds. If you haven't already taken a look at Sony's official website for the new movie , there's a synopsis of the series and included in this is a reported update on the lifetime sales of the Zelda video games. Since starting out in 1986 , the series has now sold more than 163 million copies globally. Read the full article on nintendolife.com",
       "title": "The Legend Of Zelda Series Has Now Sold Over 163 Million Copies Globally",
@@ -15529,6 +15634,19 @@
       "title": "Inside ARK: Survival Ascended’s 2026 and Beyond",
       "url": "https://news.xbox.com/en-us/2026/12/11/ark-survival-ascended-2026-and-beyond/"
     },
+    "ce15fd5996928b002c61": {
+      "first_seen": "2026-12-23T13:31:26+00:00",
+      "image_type": "feed_preview",
+      "image_url": "https://images.nintendolife.com/bda3d891cec24/small.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-23T12:30:00+00:00",
+      "source": "nintendo_life",
+      "summary": "Not making its 2026 window? What a surprise! In perhaps the least surprising bit of news of the year, Level-5 has rolled out yet another delay message, this time for the upcoming Inazuma Eleven RE . This remake of the first game in the series was announced back in 2024 and has been sitting with a vague '2026' release window ever since. We've had the odd trailer here and there, but today, the studio confirmed that the game will not release in the next... eight days. Who could have seen that coming! Read the full article on nintendolife.com",
+      "title": "Level-5's Inazuma Eleven Remake Has Been Delayed",
+      "url": "https://www.nintendolife.com/news/2026/12/level-5s-inazuma-eleven-remake-has-been-delayed"
+    },
     "ce62154be3eea82c5cf5": {
       "first_seen": "2026-12-11T21:59:50+00:00",
       "image_type": "feed_preview",
@@ -17480,6 +17598,23 @@
       "title": "Cassette Beasts' Switch 2 Sequel Mixes Up March 2027 Release",
       "url": "https://www.nintendolife.com/news/2026/12/cassette-beasts-switch-2-sequel-mixes-up-march-2027-release"
     },
+    "eb261d73c5980ee39692": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-23T13:31:26+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/AfterZero-The-Last-Drive_2026_12-23-26_005.jpg",
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-12-23T13:00:36+00:00",
+      "reviewed_at": "2026-12-23T13:31:26+00:00",
+      "source": "gematsu",
+      "summary": "3DClouds has released a new gameplay trailer and screenshots for story-driven single-player driving survival adventure … Source",
+      "title": "AfterZero: The Last Drive ‘Old Grizzly’ gameplay trailer, screenshots",
+      "url": "https://www.gematsu.com/2026/12/afterzero-the-last-drive-old-grizzly-gameplay-trailer-screenshots"
+    },
     "eb54be7f9c676aa55469": {
       "analysis_status": "full_text",
       "candidate_count": 4,
@@ -17950,13 +18085,17 @@
       "url": "https://www.nintendolife.com/news/2026/11/tomodachi-life-living-the-dream-soundtrack-added-to-nintendo-music-heres-every-song-included"
     },
     "f266ffad55ec2683d366": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-23T12:21:49+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://assets.topics.apps-jp.nintendo.com/image/2026/12/11060711593445/1280/f4f5c1255675466084c3757b7f7a1eb0.jpg",
       "kind": "official",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-23T01:02:48+00:00",
+      "reviewed_at": "2026-12-23T13:31:28+00:00",
       "source": "nintendo_jp",
       "summary": "",
       "title": "年末年始にじっくり冒険。Nintendo Switch 2 で遊べる「ゼルダの伝説」をまとめてご紹介。",
@@ -19166,6 +19305,14 @@
       ],
       "title": "Kingdom Hearts Oathkeeper and Oblivion Keyblade Replicas Light Up"
     },
+    "434b2acf5d287decce78": {
+      "first_seen": "2026-12-22T16:40:00+00:00",
+      "id": "434b2acf5d287decce78",
+      "source_urls": [
+        "https://www.nintendolife.com/features/25-details-you-might-have-missed-in-the-zelda-movie-trailer"
+      ],
+      "title": "Feature: 25 Details You Might Have Missed In The Zelda Movie Trailer"
+    },
     "438f533ba593a9fe9005": {
       "first_seen": "2026-12-07T14:00:00+00:00",
       "id": "438f533ba593a9fe9005",
@@ -20209,7 +20356,31 @@
     "078c2d837dca376a5ac5": {
       "aliases": [],
       "competition": {
-        "status": "not_checked"
+        "checked_at": "2026-12-23T13:31:30+00:00",
+        "contextual_name_candidates": 0,
+        "coverage": "multi_query_search_samples_only_no_visual_confirmation",
+        "listings": [],
+        "name_only_candidates": 0,
+        "queries": [
+          "NEX figure"
+        ],
+        "queries_failed": 0,
+        "queries_successful": 1,
+        "query_reports": [
+          {
+            "query": "NEX figure",
+            "sample_size": 12,
+            "search_total": 12,
+            "status": "sampled"
+          }
+        ],
+        "sample_limit": 20,
+        "sample_size": 12,
+        "schema_version": 3,
+        "search_total": null,
+        "similar_name_candidates": 0,
+        "status": "sampled",
+        "verified_exact_count": null
       },
       "demand_evidence": [],
       "design_hypothesis": {
@@ -20256,15 +20427,14 @@
       "score": {
         "blockers": [
           "demand_not_checked",
-          "competition_not_checked",
           "fdm_geometry_not_tested",
           "originality_not_reviewed"
         ],
         "confidence": 25,
         "coverage": {
-          "checked": 1,
+          "checked": 2,
           "dimensions": {
-            "competition": false,
+            "competition": true,
             "demand": false,
             "event": true,
             "fdm": false,
@@ -20275,8 +20445,8 @@
         "decision": "WATCH",
         "dimensions": {
           "competition": {
-            "sampled": null,
-            "status": "not_checked",
+            "sampled": 12,
+            "status": "sampled",
             "verified_exact_count": null
           },
           "concept": {
@@ -20308,6 +20478,63 @@
         "score_version": "evidence-gates-v3",
         "upper": null
       },
+      "score_history": [
+        {
+          "blockers": [
+            "demand_not_checked",
+            "competition_not_checked",
+            "fdm_geometry_not_tested",
+            "originality_not_reviewed"
+          ],
+          "confidence": 25,
+          "coverage": {
+            "checked": 1,
+            "dimensions": {
+              "competition": false,
+              "demand": false,
+              "event": true,
+              "fdm": false,
+              "timing": false
+            },
+            "total": 5
+          },
+          "decision": "WATCH",
+          "dimensions": {
+            "competition": {
+              "sampled": null,
+              "status": "not_checked",
+              "verified_exact_count": null
+            },
+            "concept": {
+              "status": "untested"
+            },
+            "demand": {
+              "independent_hosts": 0,
+              "levels": [],
+              "status": "not_checked"
+            },
+            "fdm": {
+              "geometry_tested": false,
+              "risk": "unknown",
+              "status": "preliminary_only"
+            },
+            "timing": {
+              "date_source": "not_checked",
+              "status": "unknown"
+            }
+          },
+          "lower": null,
+          "missing_factors": [
+            "gap",
+            "demand",
+            "fdm",
+            "timing"
+          ],
+          "notes": "Search samples and editorial news are not verified buying demand.",
+          "score_version": "evidence-gates-v3",
+          "upper": null
+        }
+      ],
       "source_kind": "press",
       "timing_precheck": {
         "date_source": "not_checked",
@@ -28253,7 +28480,38 @@
         "Revival figure"
       ],
       "competition": {
-        "status": "not_checked"
+        "checked_at": "2026-12-23T13:31:31+00:00",
+        "contextual_name_candidates": 0,
+        "coverage": "multi_query_search_samples_only_no_visual_confirmation",
+        "listings": [],
+        "name_only_candidates": 0,
+        "queries": [
+          "Revival Teddie Figure",
+          "Revival figure"
+        ],
+        "queries_failed": 0,
+        "queries_successful": 2,
+        "query_reports": [
+          {
+            "query": "Revival Teddie Figure",
+            "sample_size": 11,
+            "search_total": 11,
+            "status": "sampled"
+          },
+          {
+            "query": "Revival figure",
+            "sample_size": 20,
+            "search_total": 62,
+            "status": "sampled"
+          }
+        ],
+        "sample_limit": 20,
+        "sample_size": 31,
+        "schema_version": 3,
+        "search_total": null,
+        "similar_name_candidates": 0,
+        "status": "sampled",
+        "verified_exact_count": null
       },
       "demand_evidence": [],
       "design_hypothesis": {
@@ -28300,15 +28558,14 @@
       "score": {
         "blockers": [
           "demand_not_checked",
-          "competition_not_checked",
           "fdm_geometry_not_tested",
           "originality_not_reviewed"
         ],
         "confidence": 25,
         "coverage": {
-          "checked": 1,
+          "checked": 2,
           "dimensions": {
-            "competition": false,
+            "competition": true,
             "demand": false,
             "event": true,
             "fdm": false,
@@ -28319,8 +28576,8 @@
         "decision": "WATCH",
         "dimensions": {
           "competition": {
-            "sampled": null,
-            "status": "not_checked",
+            "sampled": 31,
+            "status": "sampled",
             "verified_exact_count": null
           },
           "concept": {
@@ -28352,6 +28609,63 @@
         "score_version": "evidence-gates-v3",
         "upper": null
       },
+      "score_history": [
+        {
+          "blockers": [
+            "demand_not_checked",
+            "competition_not_checked",
+            "fdm_geometry_not_tested",
+            "originality_not_reviewed"
+          ],
+          "confidence": 25,
+          "coverage": {
+            "checked": 1,
+            "dimensions": {
+              "competition": false,
+              "demand": false,
+              "event": true,
+              "fdm": false,
+              "timing": false
+            },
+            "total": 5
+          },
+          "decision": "WATCH",
+          "dimensions": {
+            "competition": {
+              "sampled": null,
+              "status": "not_checked",
+              "verified_exact_count": null
+            },
+            "concept": {
+              "status": "untested"
+            },
+            "demand": {
+              "independent_hosts": 0,
+              "levels": [],
+              "status": "not_checked"
+            },
+            "fdm": {
+              "geometry_tested": false,
+              "risk": "unknown",
+              "status": "preliminary_only"
+            },
+            "timing": {
+              "date_source": "not_checked",
+              "status": "unknown"
+            }
+          },
+          "lower": null,
+          "missing_factors": [
+            "gap",
+            "demand",
+            "fdm",
+            "timing"
+          ],
+          "notes": "Search samples and editorial news are not verified buying demand.",
+          "score_version": "evidence-gates-v3",
+          "upper": null
+        }
+      ],
       "source_kind": "press",
       "timing_precheck": {
         "date_source": "not_checked",
@@ -38093,6 +38407,305 @@
         "status": "unknown"
       }
     },
+    "d630090e31588b2168b0": {
+      "aliases": [],
+      "competition": {
+        "checked_at": "2026-12-23T13:31:29+00:00",
+        "contextual_name_candidates": 0,
+        "coverage": "multi_query_search_samples_only_no_visual_confirmation",
+        "listings": [
+          {
+            "currency": "EUR",
+            "match": "similar_name_candidate",
+            "name": "Master Sword Zelda with flame base",
+            "price": 3.85,
+            "published_at": "2025-12-16T16:11:00Z",
+            "url": "https://cults3d.com/:3815210"
+          },
+          {
+            "currency": "EUR",
+            "match": "similar_name_candidate",
+            "name": "Master Sword Zelda with flame base - Separate Sword",
+            "price": 3.85,
+            "published_at": "2025-12-16T16:16:13Z",
+            "url": "https://cults3d.com/:3815236"
+          },
+          {
+            "currency": "EUR",
+            "match": "similar_name_candidate",
+            "name": "Dante,Demon Hunter Sword Master with Diorama Base - 32mm / 75mm Fantasy Statue STL for 3D Printing",
+            "price": 11.99,
+            "published_at": "2026-09-17T15:05:05Z",
+            "url": "https://cults3d.com/:4925824"
+          },
+          {
+            "currency": "EUR",
+            "match": "similar_name_candidate",
+            "name": "Decayed Master Sword HD – Tears of the Kingdom Vertical Display Statue",
+            "price": 6.91,
+            "published_at": "2026-08-08T08:14:38Z",
+            "url": "https://cults3d.com/:4758685"
+          },
+          {
+            "currency": "EUR",
+            "match": "name_only_candidate",
+            "name": "[MULTI-PART] Kirby Master Sword Statue - Link Zelda Crossover 3D Print Model (STL &) 3MF",
+            "price": 9.99,
+            "published_at": "2026-09-24T06:09:49Z",
+            "url": "https://cults3d.com/:4958293"
+          },
+          {
+            "currency": "EUR",
+            "match": "similar_name_candidate",
+            "name": "Link The Legend Of Zelda Master Sword Hylian Shield Statue 3D Model OBJ RAR",
+            "price": 4.31,
+            "published_at": "2026-09-10T19:49:50Z",
+            "url": "https://cults3d.com/:4895807"
+          },
+          {
+            "currency": "EUR",
+            "match": "similar_name_candidate",
+            "name": "Princess Zelda Hero Statue – Fantasy Princess Collectible with Master Sword and Sheikah Slate for 3D Printing",
+            "price": 2.5,
+            "published_at": "2026-07-23T18:23:25Z",
+            "url": "https://cults3d.com/:4701204"
+          },
+          {
+            "currency": "EUR",
+            "match": "similar_name_candidate",
+            "name": "Master Sword",
+            "price": 4.0,
+            "published_at": "2025-09-30T05:11:48Z",
+            "url": "https://cults3d.com/:3499799"
+          },
+          {
+            "currency": "EUR",
+            "match": "name_only_candidate",
+            "name": "Master Sword (Full Size) - Legend of Zelda",
+            "price": 0.0,
+            "published_at": "2016-03-29T05:41:10Z",
+            "url": "https://cults3d.com/:5543"
+          },
+          {
+            "currency": "EUR",
+            "match": "name_only_candidate",
+            "name": "Master Sword",
+            "price": 0.0,
+            "published_at": "2021-12-29T04:22:47Z",
+            "url": "https://cults3d.com/:595015"
+          },
+          {
+            "currency": "EUR",
+            "match": "name_only_candidate",
+            "name": "Master Sword",
+            "price": 5.86,
+            "published_at": "2022-12-13T07:03:18Z",
+            "url": "https://cults3d.com/:960597"
+          },
+          {
+            "currency": "EUR",
+            "match": "name_only_candidate",
+            "name": "Master Sword",
+            "price": 0.0,
+            "published_at": "2018-04-12T14:31:27Z",
+            "url": "https://cults3d.com/:23977"
+          },
+          {
+            "currency": "EUR",
+            "match": "name_only_candidate",
+            "name": "Master Sword",
+            "price": 3.75,
+            "published_at": "2023-07-02T22:51:22Z",
+            "url": "https://cults3d.com/:1303192"
+          },
+          {
+            "currency": "EUR",
+            "match": "name_only_candidate",
+            "name": "Master sword",
+            "price": 10.0,
+            "published_at": "2020-11-07T11:00:16Z",
+            "url": "https://cults3d.com/:223970"
+          },
+          {
+            "currency": "EUR",
+            "match": "name_only_candidate",
+            "name": "Master Sword",
+            "price": 0.5,
+            "published_at": "2022-09-17T18:18:13Z",
+            "url": "https://cults3d.com/:850014"
+          },
+          {
+            "currency": "EUR",
+            "match": "name_only_candidate",
+            "name": "Master Sword",
+            "price": 2.15,
+            "published_at": "2023-06-15T04:29:37Z",
+            "url": "https://cults3d.com/:1272568"
+          },
+          {
+            "currency": "EUR",
+            "match": "name_only_candidate",
+            "name": "master sword",
+            "price": 0.0,
+            "published_at": "2024-07-12T20:36:55Z",
+            "url": "https://cults3d.com/:2130532"
+          },
+          {
+            "currency": "EUR",
+            "match": "name_only_candidate",
+            "name": "Master Sword",
+            "price": 10.75,
+            "published_at": "2025-01-22T22:46:03Z",
+            "url": "https://cults3d.com/:2669021"
+          },
+          {
+            "currency": "EUR",
+            "match": "similar_name_candidate",
+            "name": "Sword Master",
+            "price": 6.99,
+            "published_at": "2023-12-19T13:44:57Z",
+            "url": "https://cults3d.com/:1653259"
+          },
+          {
+            "currency": "EUR",
+            "match": "name_only_candidate",
+            "name": "Master Sword",
+            "price": 4.68,
+            "published_at": "2023-06-09T02:43:27Z",
+            "url": "https://cults3d.com/:1262095"
+          }
+        ],
+        "name_only_candidates": 12,
+        "queries": [
+          "Master Sword Statue",
+          "Master Sword"
+        ],
+        "queries_failed": 0,
+        "queries_successful": 2,
+        "query_reports": [
+          {
+            "query": "Master Sword Statue",
+            "sample_size": 20,
+            "search_total": 142,
+            "status": "sampled"
+          },
+          {
+            "query": "Master Sword",
+            "sample_size": 20,
+            "search_total": 1782,
+            "status": "sampled"
+          }
+        ],
+        "sample_limit": 20,
+        "sample_size": 40,
+        "schema_version": 3,
+        "search_total": null,
+        "similar_name_candidates": 8,
+        "status": "sampled",
+        "verified_exact_count": null
+      },
+      "demand_evidence": [],
+      "design_hypothesis": {
+        "demand_evidence": "not_checked",
+        "derived_from_product_id": "784d37979a4a060fbe4b",
+        "id": "fa543299a20a67610448",
+        "kind": "collectible_display_base",
+        "originality": "requires_human_review",
+        "status": "untested",
+        "title": "Original stable stand for figurine displays"
+      },
+      "discovery_date": "2026-12-23T13:31:29+00:00",
+      "discovery_note": "Re-extracted from previously seen news",
+      "document_first_seen": "2026-12-23T12:21:50+00:00",
+      "event_id": "434b2acf5d287decce78",
+      "evidence": [
+        {
+          "excerpt": "g off some Bokoblins shows the piggy foes burst into Malice-like flames upon defeat. Master Sword Statue Zelda seems to be visiting a mysterious statue in the woods, but what's that bla",
+          "extraction_confidence": 0.6,
+          "extraction_method": "named_object_in_source",
+          "source_span": "Master Sword Statue",
+          "type": "press_article",
+          "url": "https://www.nintendolife.com/features/25-details-you-might-have-missed-in-the-zelda-movie-trailer"
+        }
+      ],
+      "fdm_precheck": {
+        "geometry_tested": false,
+        "reason": "scale and supports unknown",
+        "risk": "unknown",
+        "status": "preliminary_only"
+      },
+      "first_signal_date": "2026-12-22T16:40:00+00:00",
+      "id": "d630090e31588b2168b0",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/e09ac94b1d968/1280x720.jpg",
+      "kind": "statue",
+      "language": "en",
+      "last_changed": "2026-12-23T13:31:29+00:00",
+      "name": "Master Sword Statue",
+      "origin": "Feature: 25 Details You Might Have Missed In The Zelda Movie Trailer",
+      "product_id": "784d37979a4a060fbe4b",
+      "region": "global",
+      "rights_status": "unverified",
+      "score": {
+        "blockers": [
+          "demand_not_checked",
+          "fdm_geometry_not_tested",
+          "originality_not_reviewed"
+        ],
+        "confidence": 25,
+        "coverage": {
+          "checked": 2,
+          "dimensions": {
+            "competition": true,
+            "demand": false,
+            "event": true,
+            "fdm": false,
+            "timing": false
+          },
+          "total": 5
+        },
+        "decision": "WATCH",
+        "dimensions": {
+          "competition": {
+            "sampled": 40,
+            "status": "sampled",
+            "verified_exact_count": null
+          },
+          "concept": {
+            "status": "untested"
+          },
+          "demand": {
+            "independent_hosts": 0,
+            "levels": [],
+            "status": "not_checked"
+          },
+          "fdm": {
+            "geometry_tested": false,
+            "risk": "unknown",
+            "status": "preliminary_only"
+          },
+          "timing": {
+            "date_source": "not_checked",
+            "status": "unknown"
+          }
+        },
+        "lower": null,
+        "missing_factors": [
+          "gap",
+          "demand",
+          "fdm",
+          "timing"
+        ],
+        "notes": "Search samples and editorial news are not verified buying demand.",
+        "score_version": "evidence-gates-v3",
+        "upper": null
+      },
+      "source_kind": "press",
+      "timing_precheck": {
+        "date_source": "not_checked",
+        "status": "unknown"
+      }
+    },
     "dc159109c2aa7e6fcbe2": {
       "aliases": [],
       "competition": {
@@ -40352,7 +40965,38 @@
     "ef259660b96176eafb8c": {
       "aliases": [],
       "competition": {
-        "status": "not_checked"
+        "checked_at": "2026-12-23T13:31:33+00:00",
+        "contextual_name_candidates": 0,
+        "coverage": "multi_query_search_samples_only_no_visual_confirmation",
+        "listings": [],
+        "name_only_candidates": 0,
+        "queries": [
+          "He will stand",
+          "He will"
+        ],
+        "queries_failed": 0,
+        "queries_successful": 2,
+        "query_reports": [
+          {
+            "query": "He will stand",
+            "sample_size": 19,
+            "search_total": 3007,
+            "status": "sampled"
+          },
+          {
+            "query": "He will",
+            "sample_size": 20,
+            "search_total": 46893,
+            "status": "sampled"
+          }
+        ],
+        "sample_limit": 20,
+        "sample_size": 39,
+        "schema_version": 3,
+        "search_total": null,
+        "similar_name_candidates": 0,
+        "status": "sampled",
+        "verified_exact_count": null
       },
       "demand_evidence": [],
       "design_hypothesis": {
@@ -40399,15 +41043,14 @@
       "score": {
         "blockers": [
           "demand_not_checked",
-          "competition_not_checked",
           "fdm_geometry_not_tested",
           "originality_not_reviewed"
         ],
         "confidence": 25,
         "coverage": {
-          "checked": 1,
+          "checked": 2,
           "dimensions": {
-            "competition": false,
+            "competition": true,
             "demand": false,
             "event": true,
             "fdm": false,
@@ -40418,8 +41061,8 @@
         "decision": "WATCH",
         "dimensions": {
           "competition": {
-            "sampled": null,
-            "status": "not_checked",
+            "sampled": 39,
+            "status": "sampled",
             "verified_exact_count": null
           },
           "concept": {
@@ -40451,6 +41094,63 @@
         "score_version": "evidence-gates-v3",
         "upper": null
       },
+      "score_history": [
+        {
+          "blockers": [
+            "demand_not_checked",
+            "competition_not_checked",
+            "fdm_geometry_not_tested",
+            "originality_not_reviewed"
+          ],
+          "confidence": 25,
+          "coverage": {
+            "checked": 1,
+            "dimensions": {
+              "competition": false,
+              "demand": false,
+              "event": true,
+              "fdm": false,
+              "timing": false
+            },
+            "total": 5
+          },
+          "decision": "WATCH",
+          "dimensions": {
+            "competition": {
+              "sampled": null,
+              "status": "not_checked",
+              "verified_exact_count": null
+            },
+            "concept": {
+              "status": "untested"
+            },
+            "demand": {
+              "independent_hosts": 0,
+              "levels": [],
+              "status": "not_checked"
+            },
+            "fdm": {
+              "geometry_tested": false,
+              "risk": "low_provisional",
+              "status": "preliminary_only"
+            },
+            "timing": {
+              "date_source": "not_checked",
+              "status": "unknown"
+            }
+          },
+          "lower": null,
+          "missing_factors": [
+            "gap",
+            "demand",
+            "fdm",
+            "timing"
+          ],
+          "notes": "Search samples and editorial news are not verified buying demand.",
+          "score_version": "evidence-gates-v3",
+          "upper": null
+        }
+      ],
       "source_kind": "press",
       "timing_precheck": {
         "date_source": "not_checked",
@@ -42833,6 +43533,21 @@
         "50e864209ebb23e01159"
       ]
     },
+    "784d37979a4a060fbe4b": {
+      "active": true,
+      "aliases": [],
+      "event_ids": [
+        "434b2acf5d287decce78"
+      ],
+      "evidence_status": "source_backed_only",
+      "first_seen": "2026-12-23T13:31:29+00:00",
+      "id": "784d37979a4a060fbe4b",
+      "kind": "statue",
+      "name": "Master Sword Statue",
+      "opportunity_ids": [
+        "d630090e31588b2168b0"
+      ]
+    },
     "7cdb44eedd644f016293": {
       "active": false,
       "aliases": [],
@@ -43888,6 +44603,13 @@
       "sha256": "9e7dcd3f5e3c39fcfbfe2b18f32ff82414caa66bb4296ff4c697dcc8c40154b6",
       "status": "saved"
     },
+    "2026-12-23": {
+      "created_at": "2026-12-23T13:31:33+00:00",
+      "mode": "scheduled",
+      "path": "reports/2026-12-23.html",
+      "sha256": "f0947b2e1432d99b941ac67d94b285a5edeec2ebfdc2252601cd379f43494563",
+      "status": "saved"
+    },
     "manual:2026-11-19:44428789206:1": {
       "created_at": "2026-11-19T00:25:07+00:00",
       "mode": "manual",
@@ -43942,18 +44664,18 @@
   "source_health": {
     "community_placeholder": {
       "kind": "community",
-      "last_checked": "2026-12-23T12:21:50+00:00",
+      "last_checked": "2026-12-23T13:31:26+00:00",
       "source_name": "Authorized community feed (configure before enabling)",
       "status": "disabled"
     },
     "gematsu": {
       "error": null,
-      "etag": "W/\"9e192d48f088fa7a724bd06cba2840c8\"",
+      "etag": "W/\"e9d2958c8f76c5dba3cb3a5375012e52\"",
       "items_seen": 20,
       "kind": "press",
-      "last_checked": "2026-12-23T12:21:49+00:00",
-      "last_modified": "Wed, 23 Dec 2026 06:09:53 GMT",
-      "last_success": "2026-12-23T12:21:50+00:00",
+      "last_checked": "2026-12-23T13:31:26+00:00",
+      "last_modified": "Wed, 23 Dec 2026 13:26:51 GMT",
+      "last_success": "2026-12-23T13:31:26+00:00",
       "source_name": "Gematsu - Japanese Gaming Announcements",
       "status": "ok"
     },
@@ -43962,9 +44684,9 @@
       "etag": null,
       "items_seen": 25,
       "kind": "official",
-      "last_checked": "2026-12-23T12:21:49+00:00",
-      "last_modified": "Wed, 23 Dec 2026 12:15:08 GMT",
-      "last_success": "2026-12-23T12:21:49+00:00",
+      "last_checked": "2026-12-23T13:31:25+00:00",
+      "last_modified": "Wed, 23 Dec 2026 13:30:09 GMT",
+      "last_success": "2026-12-23T13:31:26+00:00",
       "source_name": "Nintendo Japan",
       "status": "ok"
     },
@@ -43973,9 +44695,9 @@
       "etag": null,
       "items_seen": 25,
       "kind": "press",
-      "last_checked": "2026-12-23T12:21:50+00:00",
+      "last_checked": "2026-12-23T13:31:26+00:00",
       "last_modified": null,
-      "last_success": "2026-12-23T12:21:50+00:00",
+      "last_success": "2026-12-23T13:31:26+00:00",
       "source_name": "Nintendo Life - Games and Merchandise",
       "status": "ok"
     },
@@ -43984,33 +44706,33 @@
       "etag": "\"d148db96441948797ef016b657c46f28\"",
       "items_seen": 10,
       "kind": "official",
-      "last_checked": "2026-12-23T12:21:45+00:00",
+      "last_checked": "2026-12-23T13:31:25+00:00",
       "last_modified": "Wed, 23 Dec 2026 00:00:09 GMT",
-      "last_success": "2026-12-23T12:21:48+00:00",
+      "last_success": "2026-12-23T13:31:25+00:00",
       "source_name": "PlayStation Blog",
-      "status": "ok"
+      "status": "ok_not_modified"
     },
     "siliconera": {
       "error": null,
       "etag": "W/\"e14e5aad9a58bc777bef173daa9b4e43\"",
       "items_seen": 15,
       "kind": "press",
-      "last_checked": "2026-12-23T12:21:49+00:00",
+      "last_checked": "2026-12-23T13:31:26+00:00",
       "last_modified": "Tue, 22 Dec 2026 22:00:25 GMT",
-      "last_success": "2026-12-23T12:21:49+00:00",
+      "last_success": "2026-12-23T13:31:26+00:00",
       "source_name": "Siliconera - Japanese Gaming and Merchandise",
-      "status": "ok"
+      "status": "ok_not_modified"
     },
     "xbox_wire": {
       "error": null,
       "etag": "W/\"e97993faaf197ca4b3e26a36c989ce2a\"",
       "items_seen": 10,
       "kind": "official",
-      "last_checked": "2026-12-23T12:21:48+00:00",
+      "last_checked": "2026-12-23T13:31:25+00:00",
       "last_modified": "Tue, 22 Dec 2026 18:30:00 GMT",
-      "last_success": "2026-12-23T12:21:49+00:00",
+      "last_success": "2026-12-23T13:31:25+00:00",
       "source_name": "Xbox Wire",
-      "status": "ok"
+      "status": "ok_not_modified"
     }
   },
   "trend_observations": {
@@ -48840,7 +49562,7 @@
     ],
     "6eae3887efbd0beda5ec": [
       {
-        "cults_samples": 0,
+        "cults_samples": 1,
         "date": "2026-12-23",
         "direct_evidence_links": 0,
         "distinct_events": 1
@@ -49483,6 +50205,14 @@
         "direct_evidence_links": 0,
         "distinct_events": 1
       },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-23",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      }
+    ],
+    "784d37979a4a060fbe4b": [
       {
         "cults_samples": 1,
         "date": "2026-12-23",
@@ -52194,7 +52924,7 @@
     ],
     "bc06e4457d70987fa5ef": [
       {
-        "cults_samples": 0,
+        "cults_samples": 1,
         "date": "2026-12-23",
         "direct_evidence_links": 0,
         "distinct_events": 1
@@ -52966,7 +53696,7 @@
     ],
     "cd584766397e1e06ec1d": [
       {
-        "cults_samples": 0,
+        "cults_samples": 1,
         "date": "2026-12-23",
         "direct_evidence_links": 0,
         "distinct_events": 1
