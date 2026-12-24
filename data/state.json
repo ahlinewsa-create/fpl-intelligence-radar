@@ -824,13 +824,17 @@
       "url": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-release-date-coming-next-week-in-new-presentation"
     },
     "0b8c3d5a00619c07247d": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-23T12:21:50+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/77c575e499286/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/77c575e499286/1280x720.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-22T15:20:00+00:00",
+      "reviewed_at": "2026-12-24T13:38:50+00:00",
       "source": "nintendo_life",
       "summary": "Will you be parting with your rupees? The first trailer for The Legend of Zelda movie has dropped, and of course everyone has opinions. Directed by Wes Ball and starring Benjamin Evan Ainsworth as Link and Bo Bragason as Zelda, the film is pulling from various different Zelda games, but most notably, Breath of the Wild with a touch of Ocarina of Time. Read the full article on nintendolife.com",
       "title": "Talking Point: What Did You Think Of The First Zelda Movie Trailer?",
@@ -3387,6 +3391,23 @@
       "title": "Persona Felissimo Kraso Kitty Plushies Get More Characters",
       "url": "https://www.siliconera.com/persona-felissimo-kraso-kitty-plushies-get-more-characters/"
     },
+    "27aa7b805e5139d47bf0": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-24T13:38:48+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/Shade-Marionette-PV_12-24-26.jpg",
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-12-24T08:15:24+00:00",
+      "reviewed_at": "2026-12-24T13:38:49+00:00",
+      "source": "gematsu",
+      "summary": "Kiwi Walks has released the second official trailer and new screenshots for Shade of the … Source",
+      "title": "Shade of the Marionette: The Story of Piyorita second trailer, screenshots",
+      "url": "https://www.gematsu.com/2026/12/shade-of-the-marionette-the-story-of-piyorita-second-trailer-screenshots"
+    },
     "2833db9321aa391d50e9": {
       "analysis_status": "full_text",
       "candidate_count": 0,
@@ -3717,13 +3738,17 @@
       "url": "https://www.nintendolife.com/news/2026/12/dragon-quest-monsters-the-withered-world-is-getting-a-free-update-early-next-month"
     },
     "2b62cbbbe4d432df23b9": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-24T12:31:20+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/screenshot-2026-12-23-at-84644am.png",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-23T15:00:00+00:00",
+      "reviewed_at": "2026-12-24T13:38:49+00:00",
       "source": "siliconera",
       "summary": "Sega announced the release date for the Evangelion DLC pack for Sonic Racing: CrossWorlds and shared a new trailer for the characters, vehicles, and tracks. It will show up on January 12, 2027. It’s the second Season Pass 2 crossover, following Godzilla . We knew that Evangelion Sonic Racing: CrossWorlds characters Asuka Shikinami Langley and Rei Ayanami and machines based on EVA-00, EVA-01, and EVA-02 would join the game in early 2027, thanks to that released roadmap. The new trailer gives us an idea of how that will look. It also shows the Tokyo-3 course with some of the new music playing. When we drive through it, we’ll see EVA-01 fighting the Sixth and Eighth Angels in the background. The battle will look a bit like the Godzilla stage effects. Here’s how that DLC trailer looks: We do know what to expect from the next few add-ons for Sonic Racing: CrossWorlds . Both Sanrio Puroland and Segaland will show up between Spring 2027 and Summer 2027. In Summer 2027 and Winter 2027, we’ll see FFVII Remake and Persona 3 Reload/4 Revival/5 Royal releases. The Sanrio DLC will be the next one. That adds Hello Kitty and Kuromi as racers. They’ll come with custom vehicles and Virtual Sanrio Puroland. Sonic Racing: CrossWorlds is on the Switch, Switch 2, PS4, PS5, Xbox One, Xbox Series X, and PC, and the Evangelion DLC debuts on January 12, 2027. The Evangelion anime and movies can be found on Netflix.",
       "title": "Sonic Racing: CrossWorlds Evangelion DLC Arrives in January",
@@ -4768,6 +4793,23 @@
       "title": "Lords Of The Fallen 2 Launches April 2027, Final Date Coming Next Month",
       "url": "https://www.nintendolife.com/news/2026/11/lords-of-the-fallen-2-launches-april-2027-final-date-coming-next-month"
     },
+    "3a66a5d47c8d0ac0e365": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-24T13:38:48+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/Raiden-Collection_12-24-26.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-24T13:10:19+00:00",
+      "reviewed_at": "2026-12-24T13:38:51+00:00",
+      "source": "gematsu",
+      "summary": "MOSS has announced Raiden I•II•DX Collection, a tentatively titled collection featuring nine versions of the … Source",
+      "title": "Raiden I•II•DX Collection announced",
+      "url": "https://www.gematsu.com/2026/12/raiden-i-ii-dx-collection-announced"
+    },
     "3a6c3afac841da7988b1": {
       "analysis_status": "full_text",
       "candidate_count": 0,
@@ -5773,13 +5815,17 @@
       "url": "https://www.siliconera.com/rebuild-of-evangelion-movies-will-stream-on-netflix-next-month/"
     },
     "47c0abebf54951ba3210": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-23T12:21:49+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.nintendo.co.jp/corporate/release/2026/img_261222/sns.png",
       "kind": "official",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-22T14:07:35+00:00",
+      "reviewed_at": "2026-12-24T13:38:51+00:00",
       "source": "nintendo_jp",
       "summary": "",
       "title": "ニュースリリース「映画『ゼルダの伝説』のオフィシャルトレーラーおよび新たなキャストを公開」を公開しました。",
@@ -6039,13 +6085,17 @@
       "url": "https://www.gematsu.com/2026/12/rockbeasts-launches-january-27-2027-for-ps5-and-pc-later-in-2027-for-xbox-series-and-switch-2"
     },
     "4ad676be926d66761d8b": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-23T12:21:50+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/Zelda-Movie-Trailer_12-22-26.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-22T14:19:26+00:00",
+      "reviewed_at": "2026-12-24T13:38:50+00:00",
       "source": "gematsu",
       "summary": "Nintendo, Sony Pictures Entertainment, Columbia Pictures, and A2 Productions have released the first trailer for … Source",
       "title": "The Legend of Zelda live-action movie debut trailer",
@@ -6631,6 +6681,23 @@
       "summary": "",
       "title": "「Hello! インディー」遊べるテーブルゲームは40種類以上『テーブルゲームワールド CCFOLIA for Nintendo Switch 2』",
       "url": "https://www.nintendo.com/jp/topics/article/e77acfd6-fdd4-4265-9d2f-d682b85430d9"
+    },
+    "525095ba9c1932963ea7": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-24T13:38:49+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/263dc12e0e7e9/1280x720.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-24T13:00:00+00:00",
+      "reviewed_at": "2026-12-24T13:38:51+00:00",
+      "source": "nintendo_life",
+      "summary": "Etude of Jam. Ever since Ocarina of Time returned, we've been tinkering with the titular instrument one way or another. The 1998 original was many people's introduction to the little clay instrument — gamers who hadn't played Link's Awakening , at least — and I've often wondered if I'd even recognise one had I not played Zelda. The in-game ocarina — a word of Italian origin meaning dumpy flute * — is a more versatile digital instrument than its five main notes suggest, with the ability to 'bend' notes meaning you can play much more than just the 13 songs in the game itself. Read the full article on nintendolife.com",
+      "title": "Feature: Making Music In Ocarina Of Time Using The Game, The Zelda App & An Actual Instrument",
+      "url": "https://www.nintendolife.com/features/making-music-in-ocarina-of-time-using-the-game-the-zelda-app-and-an-actual-instrument"
     },
     "526f2ad5a7ec56c994c5": {
       "analysis_status": "full_text",
@@ -10663,13 +10730,17 @@
       "url": "https://www.gematsu.com/2026/12/cozy-camping-simulation-game-nickelodeon-cozy-adventures-announced-for-ps5-xbox-series-switch-2-switch-and-pc"
     },
     "86e13d1cb53bece66df3": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-23T12:21:50+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/d0580f6474755/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/d0580f6474755/1280x720.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-22T14:08:00+00:00",
+      "reviewed_at": "2026-12-24T13:38:50+00:00",
       "source": "nintendo_life",
       "summary": "Hyrule or Hydrool? Unsurprisingly, The Legend of Zelda movie Direct has given us our first look at the upcoming live-action adaptation with a full-blown trailer, and it looks good. This is our first proper look at Benjamin Evan Ainsworth's Link and Bo Bragason's Zelda (outside of those official shots, of course), but more importantly, it showcases the Hylian vibe that director Wes Ball is going for in this one. Read the full article on nintendolife.com",
       "title": "The Legend Of Zelda Movie First Trailer Is Here",
@@ -11176,13 +11247,17 @@
       "url": "https://blog.playstation.com/2026/12/07/playstation-portal-update-brings-cloud-streaming-for-child-accounts-redesigned-quick-menu-more/"
     },
     "8e36579815271191bd50": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-24T12:31:21+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/8efa469517556/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/8efa469517556/1280x720.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-23T16:45:00+00:00",
+      "reviewed_at": "2026-12-24T13:38:49+00:00",
       "source": "nintendo_life",
       "summary": "Pharloom and Away. If the news of Hollow Knight: Silksong 's next expansion wasn't exciting enough, Team Cherry has now released a new update to make sure that the DLC's predecessor, Sea of Sorrow , is all running as intended. The ver. 1.1.33502 patch is now live. It's not the biggest update we've seen — don't expect any new content here — but as far as bug-targeting is concerned, we'd say this looks like a pretty efficient one. Read the full article on nintendolife.com",
       "title": "Hollow Knight: Silksong's Latest Update Is Now Live, Here Are The Full Patch Notes",
@@ -13196,13 +13271,17 @@
       "url": "https://blog.playstation.com/2026/12/22/10-playstation-ps-plus-classics-added-in-2026-worth-revisiting/"
     },
     "a7bb81cec3a2a5c57195": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-24T12:31:21+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/51f4be17670ff/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/51f4be17670ff/1280x720.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-24T09:30:00+00:00",
+      "reviewed_at": "2026-12-24T13:38:52+00:00",
       "source": "nintendo_life",
       "summary": "PUXtreme. Nintendo has announced its intention to acquire additional shares of PUX Corporation from Morpho Inc. to officially make it a subsidiary. Not heard of PUX Corporation? Don't worry. The two entities joined into a capital alliance back in 2013 after PUX was formed as part of Panasonic's internal venture program. Nintendo initially acquired a 27% stake before upping this to 49.22% in 2023. Read the full article on nintendolife.com",
       "title": "Nintendo To Acquire New Subsidiary To Strengthen Its Game Development",
@@ -15711,6 +15790,23 @@
       "summary": "Our guide to the best games on Wii. 19th November 2026 marks the 20th anniversary of Wii's Japanese launch, so it's the perfect time to revisit our list of the best games on the system. Keep an eye out for more Revolution-ary features coming later today and over the weekend! Nintendo changed the game with Wii, the little motion-controlled console which broke away from the competition and started a revolution. Its brilliantly compact design (the size of three DVD boxes, remember? ) and approachable controller helped it open up gaming to a whole new audience, young and old alike. Read the full article on nintendolife.com",
       "title": "Guide: 50 Best Wii Games Of All Time",
       "url": "https://www.nintendolife.com/guides/50-best-wii-games-of-all-time"
+    },
+    "c8d1332d2b23c6b07a77": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-24T13:38:48+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/Famitsu-Sales_12-24-26.webp",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-24T13:06:00+00:00",
+      "reviewed_at": "2026-12-24T13:38:51+00:00",
+      "source": "gematsu",
+      "summary": "Famitsu has published its estimated physical game software data for Japan for the week of … Source",
+      "title": "Famitsu Sales: 12/14/26 – 12/20/26",
+      "url": "https://www.gematsu.com/2026/12/famitsu-sales-12-14-26-12-20-26"
     },
     "c8e784d8d47d18bcc17b": {
       "first_seen": "2026-12-11T21:59:49+00:00",
@@ -18318,13 +18414,17 @@
       "url": "https://www.siliconera.com/review-you-can-see-cozy-groves-roots-in-spirit-crossing/"
     },
     "ef3630e96646656ee468": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-23T12:21:49+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/the-legend-of-zelda-movie-directed-showed-ganondorf-trailer.jpg",
       "kind": "press",
       "news_category": "gaming",
       "news_interest": 2,
       "published_at": "2026-12-22T15:00:00+00:00",
+      "reviewed_at": "2026-12-24T13:38:50+00:00",
       "source": "siliconera",
       "summary": "The Nintendo Direct for The Legend of Zelda movie involved a first movie trailer showing different locations around Hyrule and involved a cast reveal that included Ganondorf. He’ll be played by Uli Latukefu. It also confirmed Sam Neill, who died earlier in 2026, appears as Princess Zelda’s father King Rhoam. The presentation began with a trailer. We got to see different locations like Hyrule castle, the Zora Domain, and the city where the Gorons live. This also means a first look at some other races like the Gorons. We also see an area that looks like the Kokiri Forest, complete with Kokiri. Link and Zelda are the two primary focuses here. However, after that the focus turns to the cast. Initially, we see the official photos of Benjamin Evan Ainsworth as Link and Bo Bragason as Zelda. However, we then see official The Legend of Zelda movie photos of Uli Latukefu as Ganondorf, Dichen Lachma as Impa, Sam Neill as King Rhoam, and Simon Helberg as Beedle. Here’s the full The Legend of Zelda movie Nintendo Direct that showcase from YouTube that starts with a trailer and follows up with the Ganondorf, King Rhoam, Impa, and Beedle reveal. The Legend of Zelda movie will appear in theaters on April 30, 2027. It will be in standard formats as well as IMAX showings.",
       "title": "The Legend of Zelda Movie Directed Showed Ganondorf, Trailer",
@@ -28587,10 +28687,38 @@
     "694a773fb6497ccf9293": {
       "aliases": [],
       "competition": {
-        "checked_at": "2026-12-24T12:31:26+00:00",
-        "query_attempts": 2,
-        "reason": "api_or_response_error",
-        "status": "failed"
+        "checked_at": "2026-12-24T13:38:53+00:00",
+        "contextual_name_candidates": 0,
+        "coverage": "multi_query_search_samples_only_no_visual_confirmation",
+        "listings": [],
+        "name_only_candidates": 0,
+        "queries": [
+          "Kraso Cat Club mascot",
+          "Kraso Cat Club"
+        ],
+        "queries_failed": 0,
+        "queries_successful": 2,
+        "query_reports": [
+          {
+            "query": "Kraso Cat Club mascot",
+            "sample_size": 7,
+            "search_total": 7,
+            "status": "sampled"
+          },
+          {
+            "query": "Kraso Cat Club",
+            "sample_size": 5,
+            "search_total": 5,
+            "status": "sampled"
+          }
+        ],
+        "sample_limit": 20,
+        "sample_size": 12,
+        "schema_version": 3,
+        "search_total": null,
+        "similar_name_candidates": 0,
+        "status": "sampled",
+        "verified_exact_count": null
       },
       "demand_evidence": [],
       "design_hypothesis": {
@@ -28637,15 +28765,14 @@
       "score": {
         "blockers": [
           "demand_not_checked",
-          "competition_not_checked",
           "fdm_geometry_not_tested",
           "originality_not_reviewed"
         ],
         "confidence": 25,
         "coverage": {
-          "checked": 1,
+          "checked": 2,
           "dimensions": {
-            "competition": false,
+            "competition": true,
             "demand": false,
             "event": true,
             "fdm": false,
@@ -28656,8 +28783,8 @@
         "decision": "WATCH",
         "dimensions": {
           "competition": {
-            "sampled": null,
-            "status": "failed",
+            "sampled": 12,
+            "status": "sampled",
             "verified_exact_count": null
           },
           "concept": {
@@ -28689,6 +28816,63 @@
         "score_version": "evidence-gates-v3",
         "upper": null
       },
+      "score_history": [
+        {
+          "blockers": [
+            "demand_not_checked",
+            "competition_not_checked",
+            "fdm_geometry_not_tested",
+            "originality_not_reviewed"
+          ],
+          "confidence": 25,
+          "coverage": {
+            "checked": 1,
+            "dimensions": {
+              "competition": false,
+              "demand": false,
+              "event": true,
+              "fdm": false,
+              "timing": false
+            },
+            "total": 5
+          },
+          "decision": "WATCH",
+          "dimensions": {
+            "competition": {
+              "sampled": null,
+              "status": "failed",
+              "verified_exact_count": null
+            },
+            "concept": {
+              "status": "untested"
+            },
+            "demand": {
+              "independent_hosts": 0,
+              "levels": [],
+              "status": "not_checked"
+            },
+            "fdm": {
+              "geometry_tested": false,
+              "risk": "unknown",
+              "status": "preliminary_only"
+            },
+            "timing": {
+              "date_source": "not_checked",
+              "status": "unknown"
+            }
+          },
+          "lower": null,
+          "missing_factors": [
+            "gap",
+            "demand",
+            "fdm",
+            "timing"
+          ],
+          "notes": "Search samples and editorial news are not verified buying demand.",
+          "score_version": "evidence-gates-v3",
+          "upper": null
+        }
+      ],
       "source_kind": "press",
       "timing_precheck": {
         "date_source": "not_checked",
@@ -35416,10 +35600,38 @@
     "b7a7b31b9c9fadc14c08": {
       "aliases": [],
       "competition": {
-        "checked_at": "2026-12-24T12:31:26+00:00",
-        "query_attempts": 2,
-        "reason": "api_or_response_error",
-        "status": "failed"
+        "checked_at": "2026-12-24T13:38:55+00:00",
+        "contextual_name_candidates": 0,
+        "coverage": "multi_query_search_samples_only_no_visual_confirmation",
+        "listings": [],
+        "name_only_candidates": 0,
+        "queries": [
+          "Cat Club acrylic stands",
+          "Cat Club acrylic"
+        ],
+        "queries_failed": 0,
+        "queries_successful": 2,
+        "query_reports": [
+          {
+            "query": "Cat Club acrylic stands",
+            "sample_size": 1,
+            "search_total": 1,
+            "status": "sampled"
+          },
+          {
+            "query": "Cat Club acrylic",
+            "sample_size": 1,
+            "search_total": 1,
+            "status": "sampled"
+          }
+        ],
+        "sample_limit": 20,
+        "sample_size": 2,
+        "schema_version": 3,
+        "search_total": null,
+        "similar_name_candidates": 0,
+        "status": "sampled",
+        "verified_exact_count": null
       },
       "demand_evidence": [],
       "design_hypothesis": {
@@ -35466,15 +35678,14 @@
       "score": {
         "blockers": [
           "demand_not_checked",
-          "competition_not_checked",
           "fdm_geometry_not_tested",
           "originality_not_reviewed"
         ],
         "confidence": 25,
         "coverage": {
-          "checked": 1,
+          "checked": 2,
           "dimensions": {
-            "competition": false,
+            "competition": true,
             "demand": false,
             "event": true,
             "fdm": false,
@@ -35485,8 +35696,8 @@
         "decision": "WATCH",
         "dimensions": {
           "competition": {
-            "sampled": null,
-            "status": "failed",
+            "sampled": 2,
+            "status": "sampled",
             "verified_exact_count": null
           },
           "concept": {
@@ -35518,6 +35729,63 @@
         "score_version": "evidence-gates-v3",
         "upper": null
       },
+      "score_history": [
+        {
+          "blockers": [
+            "demand_not_checked",
+            "competition_not_checked",
+            "fdm_geometry_not_tested",
+            "originality_not_reviewed"
+          ],
+          "confidence": 25,
+          "coverage": {
+            "checked": 1,
+            "dimensions": {
+              "competition": false,
+              "demand": false,
+              "event": true,
+              "fdm": false,
+              "timing": false
+            },
+            "total": 5
+          },
+          "decision": "WATCH",
+          "dimensions": {
+            "competition": {
+              "sampled": null,
+              "status": "failed",
+              "verified_exact_count": null
+            },
+            "concept": {
+              "status": "untested"
+            },
+            "demand": {
+              "independent_hosts": 0,
+              "levels": [],
+              "status": "not_checked"
+            },
+            "fdm": {
+              "geometry_tested": false,
+              "risk": "low_provisional",
+              "status": "preliminary_only"
+            },
+            "timing": {
+              "date_source": "not_checked",
+              "status": "unknown"
+            }
+          },
+          "lower": null,
+          "missing_factors": [
+            "gap",
+            "demand",
+            "fdm",
+            "timing"
+          ],
+          "notes": "Search samples and editorial news are not verified buying demand.",
+          "score_version": "evidence-gates-v3",
+          "upper": null
+        }
+      ],
       "source_kind": "press",
       "timing_precheck": {
         "date_source": "not_checked",
@@ -37122,7 +37390,7 @@
     "c45d9ee3537ffa8cde38": {
       "aliases": [],
       "competition": {
-        "checked_at": "2026-12-24T12:31:27+00:00",
+        "checked_at": "2026-12-24T13:39:20+00:00",
         "query_attempts": 1,
         "reason": "api_or_response_error",
         "status": "failed"
@@ -42980,10 +43248,38 @@
     "fee895923d14499411d2": {
       "aliases": [],
       "competition": {
-        "checked_at": "2026-12-24T12:31:25+00:00",
-        "query_attempts": 2,
-        "reason": "api_or_response_error",
-        "status": "failed"
+        "checked_at": "2026-12-24T13:38:58+00:00",
+        "contextual_name_candidates": 0,
+        "coverage": "multi_query_search_samples_only_no_visual_confirmation",
+        "listings": [],
+        "name_only_candidates": 0,
+        "queries": [
+          "Persona series protagonist Cat Club mascot",
+          "Persona series protagonist Cat Club"
+        ],
+        "queries_failed": 0,
+        "queries_successful": 2,
+        "query_reports": [
+          {
+            "query": "Persona series protagonist Cat Club mascot",
+            "sample_size": 3,
+            "search_total": 3,
+            "status": "sampled"
+          },
+          {
+            "query": "Persona series protagonist Cat Club",
+            "sample_size": 3,
+            "search_total": 3,
+            "status": "sampled"
+          }
+        ],
+        "sample_limit": 20,
+        "sample_size": 6,
+        "schema_version": 3,
+        "search_total": null,
+        "similar_name_candidates": 0,
+        "status": "sampled",
+        "verified_exact_count": null
       },
       "demand_evidence": [],
       "design_hypothesis": {
@@ -43030,15 +43326,14 @@
       "score": {
         "blockers": [
           "demand_not_checked",
-          "competition_not_checked",
           "fdm_geometry_not_tested",
           "originality_not_reviewed"
         ],
         "confidence": 25,
         "coverage": {
-          "checked": 1,
+          "checked": 2,
           "dimensions": {
-            "competition": false,
+            "competition": true,
             "demand": false,
             "event": true,
             "fdm": false,
@@ -43049,8 +43344,8 @@
         "decision": "WATCH",
         "dimensions": {
           "competition": {
-            "sampled": null,
-            "status": "failed",
+            "sampled": 6,
+            "status": "sampled",
             "verified_exact_count": null
           },
           "concept": {
@@ -43082,6 +43377,63 @@
         "score_version": "evidence-gates-v3",
         "upper": null
       },
+      "score_history": [
+        {
+          "blockers": [
+            "demand_not_checked",
+            "competition_not_checked",
+            "fdm_geometry_not_tested",
+            "originality_not_reviewed"
+          ],
+          "confidence": 25,
+          "coverage": {
+            "checked": 1,
+            "dimensions": {
+              "competition": false,
+              "demand": false,
+              "event": true,
+              "fdm": false,
+              "timing": false
+            },
+            "total": 5
+          },
+          "decision": "WATCH",
+          "dimensions": {
+            "competition": {
+              "sampled": null,
+              "status": "failed",
+              "verified_exact_count": null
+            },
+            "concept": {
+              "status": "untested"
+            },
+            "demand": {
+              "independent_hosts": 0,
+              "levels": [],
+              "status": "not_checked"
+            },
+            "fdm": {
+              "geometry_tested": false,
+              "risk": "unknown",
+              "status": "preliminary_only"
+            },
+            "timing": {
+              "date_source": "not_checked",
+              "status": "unknown"
+            }
+          },
+          "lower": null,
+          "missing_factors": [
+            "gap",
+            "demand",
+            "fdm",
+            "timing"
+          ],
+          "notes": "Search samples and editorial news are not verified buying demand.",
+          "score_version": "evidence-gates-v3",
+          "upper": null
+        }
+      ],
       "source_kind": "press",
       "timing_precheck": {
         "date_source": "not_checked",
@@ -45442,6 +45794,13 @@
       "sha256": "f0947b2e1432d99b941ac67d94b285a5edeec2ebfdc2252601cd379f43494563",
       "status": "saved"
     },
+    "2026-12-24": {
+      "created_at": "2026-12-24T13:39:21+00:00",
+      "mode": "scheduled",
+      "path": "reports/2026-12-24.html",
+      "sha256": "f746ccf1bd02219b7b3207a4514282d0d6ed73634ecc308af462a64704355bb3",
+      "status": "saved"
+    },
     "manual:2026-11-19:44428789206:1": {
       "created_at": "2026-11-19T00:25:07+00:00",
       "mode": "manual",
@@ -45496,18 +45855,18 @@
   "source_health": {
     "community_placeholder": {
       "kind": "community",
-      "last_checked": "2026-12-24T12:31:21+00:00",
+      "last_checked": "2026-12-24T13:38:49+00:00",
       "source_name": "Authorized community feed (configure before enabling)",
       "status": "disabled"
     },
     "gematsu": {
       "error": null,
-      "etag": "W/\"ddd0dea2d9264e5b5e8dd7940c12175b\"",
+      "etag": "W/\"f54f61850714ed57a470f11fbccd6455\"",
       "items_seen": 20,
       "kind": "press",
-      "last_checked": "2026-12-24T12:31:20+00:00",
-      "last_modified": "Thu, 24 Dec 2026 07:11:04 GMT",
-      "last_success": "2026-12-24T12:31:21+00:00",
+      "last_checked": "2026-12-24T13:38:48+00:00",
+      "last_modified": "Thu, 24 Dec 2026 13:36:55 GMT",
+      "last_success": "2026-12-24T13:38:48+00:00",
       "source_name": "Gematsu - Japanese Gaming Announcements",
       "status": "ok"
     },
@@ -45516,9 +45875,9 @@
       "etag": null,
       "items_seen": 25,
       "kind": "official",
-      "last_checked": "2026-12-24T12:31:20+00:00",
-      "last_modified": "Thu, 24 Dec 2026 12:30:10 GMT",
-      "last_success": "2026-12-24T12:31:20+00:00",
+      "last_checked": "2026-12-24T13:38:47+00:00",
+      "last_modified": "Thu, 24 Dec 2026 13:30:09 GMT",
+      "last_success": "2026-12-24T13:38:48+00:00",
       "source_name": "Nintendo Japan",
       "status": "ok"
     },
@@ -45527,9 +45886,9 @@
       "etag": null,
       "items_seen": 25,
       "kind": "press",
-      "last_checked": "2026-12-24T12:31:21+00:00",
+      "last_checked": "2026-12-24T13:38:48+00:00",
       "last_modified": null,
-      "last_success": "2026-12-24T12:31:21+00:00",
+      "last_success": "2026-12-24T13:38:49+00:00",
       "source_name": "Nintendo Life - Games and Merchandise",
       "status": "ok"
     },
@@ -45538,31 +45897,31 @@
       "etag": "\"b29238b7d8e99873144f2970153098ae\"",
       "items_seen": 10,
       "kind": "official",
-      "last_checked": "2026-12-24T12:31:19+00:00",
+      "last_checked": "2026-12-24T13:38:47+00:00",
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT",
-      "last_success": "2026-12-24T12:31:20+00:00",
+      "last_success": "2026-12-24T13:38:47+00:00",
       "source_name": "PlayStation Blog",
-      "status": "ok"
+      "status": "ok_not_modified"
     },
     "siliconera": {
       "error": null,
       "etag": "W/\"4820c6cad5a4dd52124940e48682ab8d\"",
       "items_seen": 15,
       "kind": "press",
-      "last_checked": "2026-12-24T12:31:20+00:00",
+      "last_checked": "2026-12-24T13:38:48+00:00",
       "last_modified": "Wed, 23 Dec 2026 23:00:33 GMT",
-      "last_success": "2026-12-24T12:31:20+00:00",
+      "last_success": "2026-12-24T13:38:48+00:00",
       "source_name": "Siliconera - Japanese Gaming and Merchandise",
-      "status": "ok"
+      "status": "ok_not_modified"
     },
     "xbox_wire": {
       "error": null,
       "etag": "W/\"e97993faaf197ca4b3e26a36c989ce2a\"",
       "items_seen": 10,
       "kind": "official",
-      "last_checked": "2026-12-24T12:31:20+00:00",
+      "last_checked": "2026-12-24T13:38:47+00:00",
       "last_modified": "Tue, 22 Dec 2026 18:30:00 GMT",
-      "last_success": "2026-12-24T12:31:20+00:00",
+      "last_success": "2026-12-24T13:38:47+00:00",
       "source_name": "Xbox Wire",
       "status": "ok_not_modified"
     }
@@ -46974,7 +47333,7 @@
     ],
     "1e608f3c102c3aac4583": [
       {
-        "cults_samples": 0,
+        "cults_samples": 1,
         "date": "2026-12-24",
         "direct_evidence_links": 0,
         "distinct_events": 1
@@ -53818,7 +54177,7 @@
     ],
     "b58917c757bdb9592233": [
       {
-        "cults_samples": 0,
+        "cults_samples": 1,
         "date": "2026-12-24",
         "direct_evidence_links": 0,
         "distinct_events": 1
@@ -54082,7 +54441,7 @@
     ],
     "b8cae1f672badc7a3a70": [
       {
-        "cults_samples": 0,
+        "cults_samples": 1,
         "date": "2026-12-24",
         "direct_evidence_links": 0,
         "distinct_events": 1
