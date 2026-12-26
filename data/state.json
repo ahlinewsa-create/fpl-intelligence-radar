@@ -45598,6 +45598,12 @@
       "report_sha256": "800b47cc160c90aac76798845333faa6a4a2093f4d7ce5b11170da8d5fbe7862",
       "status": "SENT",
       "token": "51792499905:1"
+    },
+    "tal3d-hunter:2026-12-26:Asia-Riyadh:primary": {
+      "claimed_at": "2026-12-26T12:48:04+00:00",
+      "report_sha256": "4b70d704f93f43ea8da46118cbbf39b93f70c475066b863b016d6f8f0d9bd706",
+      "status": "ATTEMPTING",
+      "token": "51949831126:1"
     }
   },
   "product_registry": {
