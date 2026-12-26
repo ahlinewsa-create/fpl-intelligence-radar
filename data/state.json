@@ -3328,13 +3328,17 @@
       "url": "https://www.nintendolife.com/news/2026/12/the-house-in-fata-morgana-devs-next-game-officially-unveiled"
     },
     "26357d88be67382bae5b": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-24T12:31:20+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/screenshot-2026-12-23-at-92515am.png",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-23T18:00:00+00:00",
+      "reviewed_at": "2026-12-26T11:42:57+00:00",
       "source": "siliconera",
       "summary": "Capcom announced two special crossover costumes based on Dante from Devil May Cry and the group Babymetal for Leon S Kennedy and Grace Ashcroft in Resident Evil Requiem . These will be part of the Anniversary Edition that celebrates the 30th birthday of the series as a whole and also includes things like the base game, Echoes of Spencer DLC, three Resident Evil Fragments shorts, and footage from the orchestral concert. That releases on March 19, 2027. First, there are two screenshots of the costume. One shows Leon in full DMC Dante attire for Resident Evil Requiem . The pose shown in the screenshot shows him wielding a sword. For the Grace one, she’s making a heart with her hands in an idol-style pose. Images via Capcom Go Ad-Free With Siliconera+ View the site with no ads, be able to provide direct feedback about what we cover, and be automatically entered into our monthly PC game giveaway. Join Siliconera+ As for the Babymetal Grace costume for Resident Evil Requiem , it comes after Capcom promised the crossover with the group wouldn’t involve music . Instead of just a screenshot, we actually get a YouTube Short . It features Su-metal with Moametal and Momometal introducing the crossover and costume, then shows Grace in the attire inspired by the group’s costumes. Here’s a photo of everything you’ll get in the Resident Evil Requiem Anniversary Edition alongside the Babymetal Grace and DMC Dante Leon costumes. Image via Capcom Resident Evil Requiem is out now on the Switch 2, PS5, Xbox Series X, and PC, and the Anniversary Edition debuts on March 19, 2027.",
       "title": "DMC Dante and Babymetal Costumes Headed to Resident Evil Requiem",
@@ -3458,6 +3462,23 @@
       "summary": "Kiwi Walks has released the second official trailer and new screenshots for Shade of the … Source",
       "title": "Shade of the Marionette: The Story of Piyorita second trailer, screenshots",
       "url": "https://www.gematsu.com/2026/12/shade-of-the-marionette-the-story-of-piyorita-second-trailer-screenshots"
+    },
+    "27eb997f76a2224c786c": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-26T11:42:55+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/Famitsu-Creator-Interviews-2027_12-25-26.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-26T01:27:49+00:00",
+      "reviewed_at": "2026-12-26T11:42:56+00:00",
+      "source": "gematsu",
+      "summary": "Famitsu has published the 2027 edition of its annual end-of-year interviews with Japanese game creators. Source",
+      "title": "Japanese game creators discuss 2027 ambitions",
+      "url": "https://www.gematsu.com/2026/12/japanese-game-creators-discuss-2027-ambitions"
     },
     "2833db9321aa391d50e9": {
       "analysis_status": "full_text",
@@ -10227,6 +10248,23 @@
       "title": "『ファイアーエムブレム 万紫千紅 エキスパンション・パス』追加コンテンツ第2弾の配信が12月16日に決定。新たな仲間「アンナ」の加入やコラボアクセサリーが手に入る無料アップデートも同日配信。 ※本作の対象年齢は「15歳以上」です。",
       "url": "https://www.nintendo.com/jp/topics/article/b5c040d8-7f95-460f-a1a4-e3dfcbc77c7e"
     },
+    "7c61531dc2231c3f159c": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-26T11:42:55+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/Nintendo-PUX_12-24-26.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-24T08:00:40+00:00",
+      "reviewed_at": "2026-12-26T11:42:57+00:00",
+      "source": "gematsu",
+      "summary": "Nintendo has entered into a transfer agreement with Morpho for additional shares of of PUX … Source",
+      "title": "Nintendo acquires PUX Corporation",
+      "url": "https://www.gematsu.com/2026/12/nintendo-acquires-pux-corporation"
+    },
     "7c778a78605576356afb": {
       "first_seen": "2026-11-20T01:56:55+00:00",
       "image_type": "feed_preview",
@@ -13387,6 +13425,23 @@
       "title": "6 New Devolver Digital Games on the Way",
       "url": "https://www.siliconera.com/6-new-devolver-digital-games-on-the-way/"
     },
+    "a6478798f0aac7dd684e": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-26T11:42:55+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/Sugar-Lies-Switch_12-25-26.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-25T09:00:39+00:00",
+      "reviewed_at": "2026-12-26T11:42:57+00:00",
+      "source": "gematsu",
+      "summary": "The Switch version of romance visual novel Sugar Lies will launch on April 28, 2027 … Source",
+      "title": "Sugar Lies for Switch launches April 28, 2027",
+      "url": "https://www.gematsu.com/2026/12/sugar-lies-for-switch-launches-april-28-2027"
+    },
     "a6b504561c1294b118e0": {
       "analysis_status": "full_text",
       "candidate_count": 0,
@@ -13830,6 +13885,23 @@
       "summary": "",
       "title": "【11月24日追加】「ニンテンドー ゲームキューブ Nintendo Classics」に『ウェーブレース ブルーストーム』を追加。",
       "url": "https://www.nintendo.com/jp/topics/article/8cf1e987-b681-4b53-a68e-483b8d455ee7"
+    },
+    "ac5424b19c04815ce284": {
+      "analysis_status": "full_text",
+      "candidate_count": 1,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-26T11:42:55+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/11/1.png",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-25T14:00:00+00:00",
+      "reviewed_at": "2026-12-26T11:42:57+00:00",
+      "source": "siliconera",
+      "summary": "With Vampire Survivor style survivaton roguelikes, we’re always tasked with moving around a space and staying alive as long as possible for rewards. Reverie in Moonlight feels like an attempt to combine that type of title with a cuter and cozier approach. It generally works fairly well, still providing opportunities for various challenges. It’s just a shame that when I played Reverie in the Moonlight on the Switch 2, crashes became a regular affair. While there is a story behind Reverie in the Moonlight told between waves, it’s quite simplistic. Tete finds himself besieged by monsters every night, and it is affecting his sleep. A person named Luna comes to him and reveals plushies can become forces who fight back each night and protect him. She promises that turning the tables and hunting the monsters could provide respite. However, it seems the longer things go on and more Tete tries to do that, even greater and stronger numbers of opponents show up. And so, each night we must move around Tete’s room and keep him alive for a set amount of time to continue moving forward and get answers. While I definitely think Reverie in the Moonlight is a survivaton roguelike like Vampire Survivors , it almost feels a bit like a real-time strategy title in some ways. Tete himself can’t actually fight. He can put on different outfits that change what possible buffs or bonuses you get as you play and force you into certain strategies. (The Doggie Friend costume only lets you use units who are dogs, as an example.) Aside from moving around the room to avoid attacks or try to lure enemies into certain situations, his only recourse during each timed stage is to employ an option to get all the plushies available to come to his location. The plushies themselves are varied, serving in various roles. Some are close or short-range attackers. Others are designed to support via defense boosts or healing. There can be specialty units who poison or are designed to perform quick saves. Sometimes, you’ll see a unit with a description that specifically notes putting them in the same party as two other characters will enhance their power. While it is possible to level plushes up, there are no combinations or evolutions as in Vampire Survivors . Instead, it’s about picking the right loadouts that combine with the costumes and items you choose for specific buffs, and dealing with the trade-offs to prioritize different ranges and strategies. Images via Room6 In general, it works well! The main campaign isn’t too difficult or long, though it may take one or two runs and perhaps picking a different unlocked outfit for Tete to find a groove that works for you. Diversifying is good early on, until you start seeing plush you want to prioritize. I also appreciated that the shop lets you lock in certain items to guarantee they’ll appear in case you didn’t have the necessary cash. It’s also quite cute! The plush units themselves are adorable. The designs are great. Tete is also an absolute cutie. It’s a bit disappointing that there aren’t more varied environments and stages. Instead, we’re approaching the same area each time with similar or the same monsters, and it’s quite repetitive",
+      "title": "Review: Reverie in the Moonlight Is a Lighter Vampire Survivors Style Roguelike",
+      "url": "https://www.siliconera.com/review-reverie-in-the-moonlight-is-a-lighter-vampire-survivors-style-roguelike/"
     },
     "ac9ac975979e719f8978": {
       "analysis_status": "full_text",
@@ -14990,13 +15062,17 @@
       "url": "https://www.siliconera.com/apothecary-diaries-puzzle-game-headed-to-mobile-devices/"
     },
     "bd7e01ab979d35be49af": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-24T12:31:20+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/screenshot-2026-12-23-at-11556pm.png",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-23T22:00:00+00:00",
+      "reviewed_at": "2026-12-26T11:42:57+00:00",
       "source": "siliconera",
       "summary": "President and CEO Atsushi Inaba announced the Project G.G. game is “on hold” in the first part of its “Action, Reinvented: Where PlatinumGames Stands Today and What Comes Next” blog series. Vice President and Chief Business Officer Takao Yamane mentioned that the team “decided to prioritize” another title that is in development, which contributed to this game being suspended. This would have been the third part of the Hideki Kamiya superhero trilogy that also included Viewtiful Joe and The Wonderful 101 . We first learned about PlatinumGames’ work on the new game Project G.G back in February 2020 . It was one of the Platinum 4 titles announced that year. At the time, the company stated Hideki Kamiya would direct the project and “about 15 people” were working on it. It also was supposedly going to be a Tokyo branch product. A trailer followed in February 2020. After stating development paused, Atsushi Inaba also said, “ Project G.G. was being built the old way. As we piled multiple new challenges onto a large-scale project, the fragility of the foundation supporting it came to the surface, and we had to suspend the project.” Takao Yamane then followed that by mentioning how “around the same time something else came up that we wanted to build even more strongly.” It was also Yamane who brought up the possible future for this game. As far as progress goes, he noted, “So I don’t think we can flatly say we’ll never develop Project G.G. again down the road—though nothing is set right now.” As a refresher, here’s how that first teaser trailer for the game looked. It hinted at the kind of huge superhero that would step up to help defend the city against possible kaiju-like opponents. (It also featured an incredibly cute Shiba inu.) We don’t actually see any actual gameplay footage during the video. Project G.G. is currently on hold and there’s no word on when PlatinumGames could resume work on the game.",
       "title": "PlatinumGames Project G.G. Game ‘on Hold’",
@@ -16260,13 +16336,17 @@
       "url": "https://www.siliconera.com/review-tom-the-postgirl-pairs-peeping-with-absurdity/"
     },
     "cd015844651084111ff2": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-24T12:31:20+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/coral-island-14-screenshot.png",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-23T14:00:00+00:00",
+      "reviewed_at": "2026-12-26T11:42:57+00:00",
       "source": "siliconera",
       "summary": "After being around on Steam since November 2023, we’re finally seeing Coral Island on the Switch 2. Frankly, it’s worth the wait. See, Coral Island is one of those farming life sims that feels designed to complement other titles in the genre by focusing on certain elements to offer a richer experience in certain areas. In this case, by offering a larger sense of community and worldbuilding that includes an underwater kingdom. Coral Island ’s story follows the same sort of pattern as other farming life sims. We’re an individual moving to a new place to experience a more relaxed, rural life. As in other titles in the genre, we’re familiar with our new home due to having visited family there as a child. Now we’re back, set up with an empty plot of land, and ready to make the island our home. If you’ve played any other farming life sim before, Coral Island will be second nature to you. You get a large starting plot of land and a home that needs a little touching up. This means using tools like an axe and pickaxe to clear the land, a hoe to till it, and watering can to water any crops you plant. It’s also possible to fish, as you’d expect from an island game. Tending livestock is a way to make money too, with traditional animals like chickens, cows, ducks, goats, and sheep appearing alongside less common ones in the genre like buffalo, luwak, and peafowl or underwater ones like carapoultry, mermoo, and seashroud. While there will be quests to help get you a bit settled and talking to people, the daily routine involves caring for crops and critters, selling them either by directly going to a shop or placing them in the shipping bin, visiting people around the area, and living a live that makes you enough money for your continued land development and interactions that keep you amused with personal activities. The real highlight of Coral Island is its character design. This is a community where our neighbors feel more realized. There are 72 humans and merfolk living in the village, not to mention six giants nearby. All of them feel pretty well-developed, with unique identities. They’re also incredibly diverse, with fantastic and varied character designs and builds. 30 of those people are romance options as well, which is fantastic, and four of them are even merfolk. None of which are gender-locked, which again is great for giving us the freedom for our characters to build a family and have kids with. Speaking of which, said children now grow up since the Switch 2 version of Coral Island arrives with the 1.4 patch applied . I love this, as it makes it feel like a real town. There’s no wondering how a community of like 20 people total survives. There’s also some wonderful worldbuilding here. Not just in terms of the lives we see people leave. Some seem to recognize you, since you visited the island in the past. Others have lives of their own, as evidenced by one of the love interests being a single mother and the player becoming a step-parent via that relationship. But there’s also backstory with the merfolk and giants that inhabit the area. So it isn’t just like Harvest Moon DS with Leia and the realization that, “Well, merpeople are real!” No, there ",
       "title": "Review: Coral Island Makes for a Pleasant Switch 2 Retreat",
@@ -16335,6 +16415,23 @@
       "summary": "The top 50 Switch (2) games of the year. 2026 saw Switch 2 enter its second year, with the release schedule really picking up the pace. It was a year of remakes and re-releases, yes, but also a swathe of brand-new games, both exclusives and multiplatform launches, some of which even came day-and-date with other platforms - a welcome novelty for Switch gamers after years of late-arriving ports. Read the full article on nintendolife.com",
       "title": "Guide: Best Nintendo Switch 1 & 2 Games Of 2026",
       "url": "https://www.nintendolife.com/guides/best-nintendo-switch-1-and-2-games-of-2026"
+    },
+    "ce02615c638999bd3631": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-26T11:42:56+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/12f59f1486538/1280x720.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-25T16:00:00+00:00",
+      "reviewed_at": "2026-12-26T11:42:57+00:00",
+      "source": "nintendo_life",
+      "summary": "\"Oh, you can't help that,\" said the Cat: \"We're all mad here.\". Schrödinger's Call launched on the Switch 1 eShop in May 2026 and October on Switch 2 . We weren't able to review it at the time, but as part of our new festive-catch-up tradition , let's open this book and take a look... Happy holidays from all of us here at Nintendo Life! What better way is there to help celebrate this time of connection, merriment, tradition, and nostalgia than a cosy little visual novel that explicates existential questions about regret, trauma, and the nature of one’s inevitable passage into death? Read the full article on nintendolife.com",
+      "title": "Review: Schrödinger's Call (Switch 2) - A Thrillingly Well-Told Narrative, Weird & Heavy",
+      "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/schrodingers-call"
     },
     "ce15fd5996928b002c61": {
       "first_seen": "2026-12-23T13:31:26+00:00",
@@ -16692,6 +16789,23 @@
       "title": "Ho-Ho-Holy Moly, Nintendo's Winter Range Is Awesome",
       "url": "https://www.nintendolife.com/news/2026/11/ho-ho-holy-moly-nintendos-winter-range-is-awesome"
     },
+    "d3aa8cda33e3d4bfc807": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-26T11:42:55+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/goty2026-pc.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-25T20:00:00+00:00",
+      "reviewed_at": "2026-12-26T11:42:56+00:00",
+      "source": "siliconera",
+      "summary": "The PC category is always the most fiercely fought in our Game of the Year selections, and that holds true for 2026. There’s so much good stuff! There’s also an increasingly untenable amount of unbelievably bad slop stuff, though. Given that, it’s entirely possible that you’ve missed some of the best games of the year. Make sure you’ve played our picks below! These awards represent the consensus of the Siliconera staff. Multiplatform games are considered on the platform for which they received the most staff support. For more of the year’s award selections, check out our Game of the Year 2026 archive . Sovereign Tower With light touches of worldbuilding, Sovereign Tower makes you eager to optimize assigning your knights and efficiently progress to learn more. It’s a little bit King of the Castle , a little bit Dispatch , and a lot more relaxed than either. We’ve played through again and again to see new timelines, and give quality time to each potential member of the court. Silver Pines It’s refreshing to set a survival horror game in a side-scrolling Metroidvania context, offering a different way to depict environments. It’s also an interesting setup for the combat and puzzle-solving, giving a strong aesthetic direction to the game! Silver Pines is black and brown and red all over, and worth a play on a dark, dreary evening. Image via Edmund McMillen and Tyler Glaiel PC Game of the Year 2026 Winner: Mewgenics While its humor and tone are… a bit of an acquired taste, the underlying mechanical depth of Mewgenics makes it the sort of title you can play for hundreds of hours and still not finish. You can get a whole evening of fun out of building around one specific weapon or ability, and the branching paths available allow you to tune the punishment how you’d like and progress at your own pace. (For more on the game, check out Siliconera’s review .)",
+      "title": "Siliconera’s PC Game of the Year 2026",
+      "url": "https://www.siliconera.com/siliconeras-pc-game-of-the-year-2026/"
+    },
     "d3be74fca3daaa544b71": {
       "analysis_status": "full_text",
       "candidate_count": 0,
@@ -16881,13 +16995,17 @@
       "url": "https://www.siliconera.com/level-5-forbids-professor-layton-and-the-new-world-of-steam-puzzle-solution-sharing/"
     },
     "d6d2dbca826994f200eb": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-24T12:31:20+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/goty2026-ps.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-23T20:00:00+00:00",
+      "reviewed_at": "2026-12-26T11:42:57+00:00",
       "source": "siliconera",
       "summary": "We’re starting our Game of the Year 2026 awards with PlayStation. While Sony’s first-party lineup hasn’t exactly shone in recent times, third parties are carrying the platform with unmissable experiences. Can you guess our winner? You know, this year… perhaps. These awards represent the consensus of the Siliconera staff. Multiplatform games are considered on the platform for which they received the most staff support. For more of the year’s award selections, check out our Game of the Year 2026 archive . Pragmata No, it’s not a Mega Man game. But Capcom’s popcorn-flick take on the sci-fi third-person shooter is well-crafted, with a story you’ll actually want to follow and a lot of gameplay variety. Its themes of technology and personhood are particularly resonant in 2026. Sporting a combination of experimentation and Capcom-level polish, it sits in an increasingly sparse area between indies and mega-franchises, and reminds us why we used to like having a lot more of those. (And hey, bonus kudos for making a genuinely enjoyable hacking minigame!) Control Resonant It takes a turn toward more of a combat-heavy focus than its predecessor, which you may or may not enjoy, but the best part of Control Resonant is taking a second dip into a world with such enticing lore. That makes sense! After all, the first game built on entire communities of enthusiast writing. But simply put, it’s a wild and wonderful setting in which to tell stories of any kind, and it compels you to keep pushing through the game to find more. Image via Rockstar PlayStation Game of the Year 2026 Winner: Grand Theft Auto VI Yep, if you played a PS5 in 2026? Chances are that Grand Theft Auto VI was a big part of it. One of the largest games of all time in both scope and societal importance, its delayed entry to PC made it the main reason to invest in the increasingly expensive console hardware market. Whether you’re getting invested in Jason and Lucia’s stories or you’re just taking the time to check out the wildly realistic Florida bird habitats, there’s a lot to love. Congrats, GTA VI ! Here’s another award for the pile.",
       "title": "Siliconera’s PlayStation Game of the Year 2026",
@@ -17581,6 +17699,23 @@
       "summary": "Publisher NetEase Games and developer Naked Rain have released an eight-minute overview trailer for free-to-play … Source",
       "title": "ANANTA ‘Game Overview’ trailer, PS5 pre-orders now available",
       "url": "https://www.gematsu.com/2026/12/ananta-game-overview-trailer-ps5-pre-orders-now-available"
+    },
+    "e211c9efea843ade7adc": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-26T11:42:56+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/96bd604289449/1280x720.jpg",
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2026-12-26T10:00:00+00:00",
+      "reviewed_at": "2026-12-26T11:42:56+00:00",
+      "source": "nintendo_life",
+      "summary": "The boxiest of boxing days. Hello friends, hope you all had a pleasant, restful Christmas – however you celebrate! It's been a bit of a quiet one here, but Nintendo did surprise us with the first trailer for The Legend of Zelda movie. We broke down everything you might have missed , and if you haven't seen the official poster yet, then be sure to check that out too. Read the full article on nintendolife.com",
+      "title": "Talking Point: What Are You Playing This Weekend? (26th December)",
+      "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-26th-december"
     },
     "e2734c355bd62b3dfbeb": {
       "analysis_status": "full_text",
@@ -19666,6 +19801,23 @@
       "title": "Fate/EXTRA Record ‘Combat Guide: Saber’ trailer",
       "url": "https://www.gematsu.com/2026/12/fate-extra-record-combat-guide-saber-trailer"
     },
+    "fc5a4d08612f88f04b6b": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2026-12-26T11:42:55+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/Melty-Blood-Type-Lumina-Sales_12-25-26.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2026-12-26T04:29:04+00:00",
+      "reviewed_at": "2026-12-26T11:42:56+00:00",
+      "source": "gematsu",
+      "summary": "Total shipments and digital sales for Melty Blood: Type Lumina have surpassed 800,000 units worldwide… Source",
+      "title": "Melty Blood: Type Lumina shipments and digital sales top 800,000",
+      "url": "https://www.gematsu.com/2026/12/melty-blood-type-lumina-shipments-and-digital-sales-top-800000"
+    },
     "fc639a869108ab20d9d7": {
       "first_seen": "2026-12-04T14:39:33+00:00",
       "image_type": "feed_preview",
@@ -20367,6 +20519,14 @@
         "https://www.nintendolife.com/guides/last-chance-to-check-out-these-43-switch-1-and-2-games-in-nintendos-adventure-awaits-eshop-sale-us"
       ],
       "title": "Guide: Last Chance To Check Out These 43 Switch 1 & 2 Games In Nintendo's 'Adventure Awaits' eShop Sale (US)"
+    },
+    "9f919be8011e33a9f56e": {
+      "first_seen": "2026-12-25T14:00:00+00:00",
+      "id": "9f919be8011e33a9f56e",
+      "source_urls": [
+        "https://www.siliconera.com/review-reverie-in-the-moonlight-is-a-lighter-vampire-survivors-style-roguelike/"
+      ],
+      "title": "Review: Reverie in the Moonlight Is a Lighter Vampire Survivors Style Roguelike"
     },
     "9fa16067c7cde734e053": {
       "first_seen": "2026-12-23T17:00:00+00:00",
@@ -23155,7 +23315,7 @@
           },
           "timing": {
             "date_source": "seasonal_heuristic_not_product_release",
-            "status": "tight"
+            "status": "time_available"
           }
         },
         "lower": null,
@@ -23275,16 +23435,69 @@
           "notes": "Search samples and editorial news are not verified buying demand.",
           "score_version": "evidence-gates-v3",
           "upper": null
+        },
+        {
+          "blockers": [
+            "demand_not_checked",
+            "fdm_geometry_not_tested",
+            "originality_not_reviewed"
+          ],
+          "confidence": 25,
+          "coverage": {
+            "checked": 3,
+            "dimensions": {
+              "competition": true,
+              "demand": false,
+              "event": true,
+              "fdm": false,
+              "timing": true
+            },
+            "total": 5
+          },
+          "decision": "WATCH",
+          "dimensions": {
+            "competition": {
+              "sampled": 21,
+              "status": "sampled",
+              "verified_exact_count": null
+            },
+            "concept": {
+              "status": "untested"
+            },
+            "demand": {
+              "independent_hosts": 0,
+              "levels": [],
+              "status": "not_checked"
+            },
+            "fdm": {
+              "geometry_tested": false,
+              "risk": "unknown",
+              "status": "preliminary_only"
+            },
+            "timing": {
+              "date_source": "seasonal_heuristic_not_product_release",
+              "status": "tight"
+            }
+          },
+          "lower": null,
+          "missing_factors": [
+            "gap",
+            "demand",
+            "fdm"
+          ],
+          "notes": "Search samples and editorial news are not verified buying demand.",
+          "score_version": "evidence-gates-v3",
+          "upper": null
         }
       ],
       "source_kind": "press",
       "timing_precheck": {
         "assumed_lead_days": 14,
         "date_source": "seasonal_heuristic_not_product_release",
-        "days_remaining": 0,
-        "estimated_peak": "2026-12-25",
+        "days_remaining": 364,
+        "estimated_peak": "2027-12-25",
         "season": "winter_holiday",
-        "status": "tight"
+        "status": "time_available"
       }
     },
     "20ea6d463af07853d83b": {
@@ -32378,7 +32591,7 @@
           },
           "timing": {
             "date_source": "seasonal_heuristic_not_product_release",
-            "status": "tight"
+            "status": "time_available"
           }
         },
         "lower": null,
@@ -32542,16 +32755,69 @@
           "notes": "Search samples and editorial news are not verified buying demand.",
           "score_version": "evidence-gates-v3",
           "upper": null
+        },
+        {
+          "blockers": [
+            "demand_not_checked",
+            "fdm_geometry_not_tested",
+            "originality_not_reviewed"
+          ],
+          "confidence": 25,
+          "coverage": {
+            "checked": 3,
+            "dimensions": {
+              "competition": true,
+              "demand": false,
+              "event": true,
+              "fdm": false,
+              "timing": true
+            },
+            "total": 5
+          },
+          "decision": "WATCH",
+          "dimensions": {
+            "competition": {
+              "sampled": 40,
+              "status": "sampled",
+              "verified_exact_count": null
+            },
+            "concept": {
+              "status": "untested"
+            },
+            "demand": {
+              "independent_hosts": 0,
+              "levels": [],
+              "status": "not_checked"
+            },
+            "fdm": {
+              "geometry_tested": false,
+              "risk": "not_applicable",
+              "status": "preliminary_only"
+            },
+            "timing": {
+              "date_source": "seasonal_heuristic_not_product_release",
+              "status": "tight"
+            }
+          },
+          "lower": null,
+          "missing_factors": [
+            "gap",
+            "demand",
+            "fdm"
+          ],
+          "notes": "Search samples and editorial news are not verified buying demand.",
+          "score_version": "evidence-gates-v3",
+          "upper": null
         }
       ],
       "source_kind": "press",
       "timing_precheck": {
         "assumed_lead_days": 14,
         "date_source": "seasonal_heuristic_not_product_release",
-        "days_remaining": 0,
-        "estimated_peak": "2026-12-25",
+        "days_remaining": 364,
+        "estimated_peak": "2027-12-25",
         "season": "winter_holiday",
-        "status": "tight"
+        "status": "time_available"
       }
     },
     "8c62b85bd646add6d71a": {
@@ -35940,6 +36206,117 @@
       "status": "superseded",
       "superseded_reason": "Merged or removed by object extraction v3"
     },
+    "ad095d1cc8f583b9489d": {
+      "aliases": [],
+      "competition": {
+        "checked_at": "2026-12-26T11:42:58+00:00",
+        "query_attempts": 2,
+        "reason": "api_or_response_error",
+        "status": "failed"
+      },
+      "demand_evidence": [],
+      "design_hypothesis": {
+        "demand_evidence": "not_checked",
+        "derived_from_product_id": "98f3cdd6ae34de8e4f5f",
+        "id": "97c0ac927e5d1d13f0e3",
+        "kind": "collectible_organizer",
+        "originality": "requires_human_review",
+        "status": "untested",
+        "title": "Original shelf organizer for soft-toy collections"
+      },
+      "discovery_date": "2026-12-26T11:42:57+00:00",
+      "discovery_note": "Discovered during article analysis",
+      "document_first_seen": "2026-12-26T11:42:55+00:00",
+      "event_id": "9f919be8011e33a9f56e",
+      "evidence": [
+        {
+          "excerpt": "results page before heading to plushie and item acquisition. No matter which job I’d choose for Tete or which plush loadout I’d go with, it would crash on the Switch 2. Fortunately, the",
+          "extraction_confidence": 0.6,
+          "extraction_method": "named_object_in_source",
+          "source_span": "choose for Tete or which plush",
+          "type": "press_article",
+          "url": "https://www.siliconera.com/review-reverie-in-the-moonlight-is-a-lighter-vampire-survivors-style-roguelike/"
+        }
+      ],
+      "fdm_precheck": {
+        "geometry_tested": false,
+        "reason": "plush textile is not an STL geometry",
+        "risk": "not_applicable",
+        "status": "preliminary_only"
+      },
+      "first_signal_date": "2026-12-25T14:00:00+00:00",
+      "id": "ad095d1cc8f583b9489d",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/11/1.png",
+      "kind": "plush",
+      "language": "en",
+      "last_changed": "2026-12-26T11:42:57+00:00",
+      "name": "Tete or which plush",
+      "origin": "Review: Reverie in the Moonlight Is a Lighter Vampire Survivors Style Roguelike",
+      "product_id": "98f3cdd6ae34de8e4f5f",
+      "region": "japan_global",
+      "rights_status": "unverified",
+      "score": {
+        "blockers": [
+          "demand_not_checked",
+          "competition_not_checked",
+          "fdm_geometry_not_tested",
+          "originality_not_reviewed"
+        ],
+        "confidence": 25,
+        "coverage": {
+          "checked": 1,
+          "dimensions": {
+            "competition": false,
+            "demand": false,
+            "event": true,
+            "fdm": false,
+            "timing": false
+          },
+          "total": 5
+        },
+        "decision": "WATCH",
+        "dimensions": {
+          "competition": {
+            "sampled": null,
+            "status": "failed",
+            "verified_exact_count": null
+          },
+          "concept": {
+            "status": "untested"
+          },
+          "demand": {
+            "independent_hosts": 0,
+            "levels": [],
+            "status": "not_checked"
+          },
+          "fdm": {
+            "geometry_tested": false,
+            "risk": "not_applicable",
+            "status": "preliminary_only"
+          },
+          "timing": {
+            "date_source": "not_checked",
+            "status": "unknown"
+          }
+        },
+        "lower": null,
+        "missing_factors": [
+          "gap",
+          "demand",
+          "fdm",
+          "timing"
+        ],
+        "notes": "Search samples and editorial news are not verified buying demand.",
+        "score_version": "evidence-gates-v3",
+        "upper": null
+      },
+      "source_kind": "press",
+      "timing_precheck": {
+        "date_source": "not_checked",
+        "status": "unknown"
+      }
+    },
     "adbac1451221e8765b40": {
       "aliases": [],
       "competition": {
@@ -38247,7 +38624,7 @@
     "c45d9ee3537ffa8cde38": {
       "aliases": [],
       "competition": {
-        "checked_at": "2026-12-25T13:30:00+00:00",
+        "checked_at": "2026-12-26T11:42:58+00:00",
         "query_attempts": 1,
         "reason": "api_or_response_error",
         "status": "failed"
@@ -40956,7 +41333,7 @@
           },
           "timing": {
             "date_source": "seasonal_heuristic_not_product_release",
-            "status": "tight"
+            "status": "time_available"
           }
         },
         "lower": null,
@@ -41077,16 +41454,69 @@
           "notes": "Search samples and editorial news are not verified buying demand.",
           "score_version": "evidence-gates-v3",
           "upper": null
+        },
+        {
+          "blockers": [
+            "demand_not_checked",
+            "fdm_geometry_not_tested",
+            "originality_not_reviewed"
+          ],
+          "confidence": 25,
+          "coverage": {
+            "checked": 3,
+            "dimensions": {
+              "competition": true,
+              "demand": false,
+              "event": true,
+              "fdm": false,
+              "timing": true
+            },
+            "total": 5
+          },
+          "decision": "WATCH",
+          "dimensions": {
+            "competition": {
+              "sampled": 3,
+              "status": "sampled",
+              "verified_exact_count": null
+            },
+            "concept": {
+              "status": "untested"
+            },
+            "demand": {
+              "independent_hosts": 0,
+              "levels": [],
+              "status": "not_checked"
+            },
+            "fdm": {
+              "geometry_tested": false,
+              "risk": "unknown",
+              "status": "preliminary_only"
+            },
+            "timing": {
+              "date_source": "seasonal_heuristic_not_product_release",
+              "status": "tight"
+            }
+          },
+          "lower": null,
+          "missing_factors": [
+            "gap",
+            "demand",
+            "fdm"
+          ],
+          "notes": "Search samples and editorial news are not verified buying demand.",
+          "score_version": "evidence-gates-v3",
+          "upper": null
         }
       ],
       "source_kind": "press",
       "timing_precheck": {
         "assumed_lead_days": 14,
         "date_source": "seasonal_heuristic_not_product_release",
-        "days_remaining": 0,
-        "estimated_peak": "2026-12-25",
+        "days_remaining": 364,
+        "estimated_peak": "2027-12-25",
         "season": "winter_holiday",
-        "status": "tight"
+        "status": "time_available"
       }
     },
     "e162fbffec11f5b787dd": {
@@ -45836,6 +46266,21 @@
         "0427c39d07038f0d7750"
       ]
     },
+    "98f3cdd6ae34de8e4f5f": {
+      "active": true,
+      "aliases": [],
+      "event_ids": [
+        "9f919be8011e33a9f56e"
+      ],
+      "evidence_status": "source_backed_only",
+      "first_seen": "2026-12-26T11:42:57+00:00",
+      "id": "98f3cdd6ae34de8e4f5f",
+      "kind": "plush",
+      "name": "Tete or which plush",
+      "opportunity_ids": [
+        "ad095d1cc8f583b9489d"
+      ]
+    },
     "9d4fba43ccaf1cbb3d1a": {
       "active": true,
       "aliases": [],
@@ -46795,29 +47240,29 @@
   "source_health": {
     "community_placeholder": {
       "kind": "community",
-      "last_checked": "2026-12-25T13:29:56+00:00",
+      "last_checked": "2026-12-26T11:42:56+00:00",
       "source_name": "Authorized community feed (configure before enabling)",
       "status": "disabled"
     },
     "gematsu": {
       "error": null,
-      "etag": "W/\"613316dc0528866978f5787c0fdb1102\"",
+      "etag": "W/\"1fcb07883049df3ef302ddba12df192c\"",
       "items_seen": 20,
       "kind": "press",
-      "last_checked": "2026-12-25T13:29:55+00:00",
-      "last_modified": "Fri, 25 Dec 2026 07:28:29 GMT",
-      "last_success": "2026-12-25T13:29:55+00:00",
+      "last_checked": "2026-12-26T11:42:55+00:00",
+      "last_modified": "Sat, 26 Dec 2026 05:01:25 GMT",
+      "last_success": "2026-12-26T11:42:55+00:00",
       "source_name": "Gematsu - Japanese Gaming Announcements",
-      "status": "ok_not_modified"
+      "status": "ok"
     },
     "nintendo_jp": {
       "error": null,
       "etag": null,
       "items_seen": 25,
       "kind": "official",
-      "last_checked": "2026-12-25T13:29:55+00:00",
-      "last_modified": "Fri, 25 Dec 2026 13:15:08 GMT",
-      "last_success": "2026-12-25T13:29:55+00:00",
+      "last_checked": "2026-12-26T11:42:54+00:00",
+      "last_modified": "Sat, 26 Dec 2026 11:30:09 GMT",
+      "last_success": "2026-12-26T11:42:55+00:00",
       "source_name": "Nintendo Japan",
       "status": "ok"
     },
@@ -46826,9 +47271,9 @@
       "etag": null,
       "items_seen": 25,
       "kind": "press",
-      "last_checked": "2026-12-25T13:29:55+00:00",
+      "last_checked": "2026-12-26T11:42:55+00:00",
       "last_modified": null,
-      "last_success": "2026-12-25T13:29:56+00:00",
+      "last_success": "2026-12-26T11:42:56+00:00",
       "source_name": "Nintendo Life - Games and Merchandise",
       "status": "ok"
     },
@@ -46837,31 +47282,31 @@
       "etag": "\"b29238b7d8e99873144f2970153098ae\"",
       "items_seen": 10,
       "kind": "official",
-      "last_checked": "2026-12-25T13:29:54+00:00",
+      "last_checked": "2026-12-26T11:42:54+00:00",
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT",
-      "last_success": "2026-12-25T13:29:55+00:00",
+      "last_success": "2026-12-26T11:42:54+00:00",
       "source_name": "PlayStation Blog",
       "status": "ok_not_modified"
     },
     "siliconera": {
       "error": null,
-      "etag": "W/\"fbdf69409d601118a19ab2dc73a4cd0c\"",
+      "etag": "W/\"cdff16767879b9edf11544b9c03580a5\"",
       "items_seen": 15,
       "kind": "press",
-      "last_checked": "2026-12-25T13:29:55+00:00",
-      "last_modified": "Thu, 24 Dec 2026 22:01:55 GMT",
-      "last_success": "2026-12-25T13:29:55+00:00",
+      "last_checked": "2026-12-26T11:42:55+00:00",
+      "last_modified": "Sat, 26 Dec 2026 03:00:05 GMT",
+      "last_success": "2026-12-26T11:42:55+00:00",
       "source_name": "Siliconera - Japanese Gaming and Merchandise",
-      "status": "ok_not_modified"
+      "status": "ok"
     },
     "xbox_wire": {
       "error": null,
       "etag": "W/\"61edf523d8c62b8317e2a525af061b09\"",
       "items_seen": 10,
       "kind": "official",
-      "last_checked": "2026-12-25T13:29:55+00:00",
+      "last_checked": "2026-12-26T11:42:54+00:00",
       "last_modified": "Thu, 24 Dec 2026 21:00:00 GMT",
-      "last_success": "2026-12-25T13:29:55+00:00",
+      "last_success": "2026-12-26T11:42:54+00:00",
       "source_name": "Xbox Wire",
       "status": "ok_not_modified"
     }
@@ -47053,12 +47498,24 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "01a055bed741768dd636": [
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -47245,6 +47702,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "081782d8936d1a828422": [
@@ -47421,6 +47884,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "0ac0af0f31fc0b653d70": [
@@ -47575,6 +48044,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "0e88317690eafa33762c": [
@@ -47725,6 +48200,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -47907,6 +48388,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -48095,6 +48582,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -48293,6 +48786,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "1ba25f5dcd2dad3255f4": [
@@ -48331,6 +48830,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "1e608f3c102c3aac4583": [
@@ -48343,6 +48848,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -48461,6 +48972,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 2
+      },
+      {
+        "cults_samples": 2,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 2
       }
     ],
     "26503f8e2034a909516a": [
@@ -48527,6 +49044,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -48705,6 +49228,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "2ddb72ec1c22f21fd452": [
@@ -48851,6 +49380,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "2f1eda1ee8c6ba08bf77": [
@@ -48953,6 +49488,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -49089,6 +49630,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 0,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "3176605be0f5e1459ce6": [
@@ -49215,6 +49762,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -49405,6 +49958,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "322942c9c2427a891e32": [
@@ -49453,6 +50012,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -49599,6 +50164,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -49765,6 +50336,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "3a223d09041bf5c61977": [
@@ -49849,6 +50426,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -49979,6 +50562,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "3aac7f19a164d82bcb2c": [
@@ -50089,6 +50678,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "3cf63190c846ca26cb85": [
@@ -50113,6 +50708,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -50303,6 +50904,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "3f42e46bd4c537d03fd4": [
@@ -50327,6 +50934,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -50475,6 +51088,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "45ca4a2145a1a3e02e34": [
@@ -50579,6 +51198,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -50725,6 +51350,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -50901,6 +51532,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -51085,6 +51722,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "5746ca9e04dc25ee7cc3": [
@@ -51169,6 +51812,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -51307,6 +51956,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "5f4e98e7bc23e1837007": [
@@ -51393,12 +52048,24 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "63113221a7e8d6039007": [
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -51467,6 +52134,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -51627,6 +52300,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "64dc4fdb6ad38f0fde50": [
@@ -51759,6 +52438,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -51905,6 +52590,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -52095,6 +52786,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "6d1daf983435ed7031b2": [
@@ -52199,6 +52896,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "6eae3887efbd0beda5ec": [
@@ -52217,6 +52920,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -52287,6 +52996,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "7279a1a3fa858893d464": [
@@ -52353,6 +53068,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -52543,6 +53264,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "738f2b23c21a4fc2560d": [
@@ -52671,6 +53398,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "74247dd7a76c490d2831": [
@@ -52787,6 +53520,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "752b2a492e54a9f73359": [
@@ -52829,6 +53568,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -52947,6 +53692,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "784d37979a4a060fbe4b": [
@@ -52967,12 +53718,24 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "7c1dc222e99f970b4711": [
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -53093,6 +53856,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "80622850a027394ce0aa": [
@@ -53209,6 +53978,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -53349,6 +54124,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -53539,6 +54320,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "88245552f3194a1b648a": [
@@ -53727,6 +54514,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "8a7ad23f9a45c0471e0f": [
@@ -53745,6 +54538,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -53935,6 +54734,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 2
+      },
+      {
+        "cults_samples": 2,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 2
       }
     ],
     "8ddd078f6dc51583f4af": [
@@ -54069,6 +54874,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "8e62469958ac5c2aa430": [
@@ -54105,12 +54916,26 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "94ae749640a9f4ac3027": [
       {
         "cults_samples": 0,
         "date": "2026-11-20",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      }
+    ],
+    "98f3cdd6ae34de8e4f5f": [
+      {
+        "cults_samples": 0,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -54215,6 +55040,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -54379,6 +55210,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -54569,6 +55406,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "a2e22c787179fd6feb37": [
@@ -54673,6 +55516,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "a4d991d814b4c9707b76": [
@@ -54739,6 +55588,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -54929,6 +55784,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "ab98584ed75bda152663": [
@@ -55039,12 +55900,24 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "abe122c9e33d68e40bc1": [
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -55229,6 +56102,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "aea91b928177c879f668": [
@@ -55393,6 +56272,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "af43249e9daf9b21206a": [
@@ -55497,6 +56382,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "b2659ecda4b9dbbd03a7": [
@@ -55565,6 +56456,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "b58917c757bdb9592233": [
@@ -55577,6 +56474,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -55713,6 +56616,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "b65e7643dded9633ae5a": [
@@ -55847,6 +56756,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "b8cae1f672badc7a3a70": [
@@ -55859,6 +56774,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -55989,6 +56910,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "bc06e4457d70987fa5ef": [
@@ -56007,6 +56934,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -56123,6 +57056,12 @@
       {
         "cults_samples": 5,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 5
+      },
+      {
+        "cults_samples": 5,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 5
       }
@@ -56313,6 +57252,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "c6664e221bae1e6515b6": [
@@ -56417,6 +57362,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "c6b25688cb699e96eb70": [
@@ -56435,6 +57386,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -56625,6 +57582,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 2
+      },
+      {
+        "cults_samples": 2,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 2
       }
     ],
     "c8cce1fa1c0443204352": [
@@ -56673,6 +57636,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -56725,6 +57694,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -56861,6 +57836,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "cbebb76023c61ab2484a": [
@@ -56887,6 +57868,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -57011,6 +57998,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -57169,6 +58162,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -57359,6 +58358,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "daf7fc5afe9a9cb39393": [
@@ -57419,6 +58424,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -57609,6 +58620,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "e0788fe7422a1bb1bc45": [
@@ -57735,6 +58752,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -57871,6 +58894,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "e7fdeb63b451600f11ea": [
@@ -57955,6 +58984,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -58145,6 +59180,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 2
+      },
+      {
+        "cults_samples": 2,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 2
       }
     ],
     "ead63e2ca4fd95635c80": [
@@ -58211,6 +59252,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -58401,6 +59448,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "f5049e6883e93d941e38": [
@@ -58527,6 +59580,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -58717,6 +59776,12 @@
         "date": "2026-12-25",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "ff47e15fd1d8cf629d09": [
@@ -58843,6 +59908,12 @@
       {
         "cults_samples": 1,
         "date": "2026-12-25",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
