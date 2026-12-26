@@ -589,13 +589,17 @@
       "url": "https://www.nintendolife.com/news/2026/12/pikmin-4-has-been-updated-to-version-2-0-1-here-are-the-full-patch-notes"
     },
     "07043f337a0e22ad647f": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-23T13:31:26+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/Arcade-Archives-Gaiapolis_12-23-6.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-23T09:05:13+00:00",
+      "reviewed_at": "2026-12-26T12:47:36+00:00",
       "source": "gematsu",
       "summary": "Arcade Archives 2 Gaiapolis will launch for PlayStation 5, Xbox Series, and Switch 2, and Arcade … Source",
       "title": "Arcade Archives Gaiapolis launches December 24",
@@ -2623,13 +2627,17 @@
       "url": "https://www.gematsu.com/2026/12/fallout-themed-hidden-object-game-a-wasteland-full-of-cats-announced-for-pc-now-available"
     },
     "1fd0fe11ba25b3abe7cf": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-24T12:31:21+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/eba0b651b8b55/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/eba0b651b8b55/1280x720.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-23T13:45:00+00:00",
+      "reviewed_at": "2026-12-26T12:47:35+00:00",
       "source": "nintendo_life",
       "summary": "Miyamoto gave him a year to make it. In a new interview with COURRiER Japon (thanks, Automaton ), Eiji Aonuma has spoken about the development of The Legend of Zelda: Majora's Mask for the N64 and the impact it had on his later career. It's well known at this point that Majora's Mask was created within a short timescale at the behest of Shigeru Miyamoto as the direct sequel to Ocarina of Time . According to Aonuma, this limitation proved to be profoundly positive for him, influencing the way he would approach projects thereafter. Read the full article on nintendolife.com",
       "title": "\"Limitations Breed Creativity\" - Eiji Aonuma On Why Zelda: Majora's Mask Positively Influenced His Later Work",
@@ -3908,13 +3916,17 @@
       "url": "https://www.nintendolife.com/news/2026/11/site-news-nintendo-lifes-black-friday-sale"
     },
     "2d97d51276e472d92d6b": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-23T13:31:26+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/Console-Archives-Raiden-DX_12-23-26.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-23T10:05:10+00:00",
+      "reviewed_at": "2026-12-26T12:47:36+00:00",
       "source": "gematsu",
       "summary": "Console Archives Raiden DX will launch for PlayStation 5 and Switch 2 on December 24 for … Source",
       "title": "Console Archives Raiden DX launches December 24",
@@ -4264,13 +4276,17 @@
       "url": "https://www.siliconera.com/review-rayman-legends-retold-is-better-this-time-around/"
     },
     "32d230a029322a3b2ec6": {
+      "analysis_status": "full_text",
+      "candidate_count": 1,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-23T13:31:26+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/8d91231799b64/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/8d91231799b64/1280x720.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-23T13:00:00+00:00",
+      "reviewed_at": "2026-12-26T12:47:35+00:00",
       "source": "nintendo_life",
       "summary": "Twilight zone. The Wii’s 20th anniversary may conjure memories of smashed television sets, questionable Miis, and a time when the term ‘waggle’ was drafted into daily lexicon, but for those who did get one at launch in 2006, the biggest dose of nostalgia might be tied to the console’s other major launch title, The Legend of Zelda: Twilight Princess . Nintendo originally developed it as a GameCube exclusive, but the Wii ended up with the defining version when it launched (albeit a week apart in the UK) as a cross-gen game – with both the pros and cons of the console’s gimmicks. Read the full article on nintendolife.com",
       "title": "Opinion: 20 Years After The Best Christmas Ever, I Need A Different Zelda Remake",
@@ -6027,13 +6043,17 @@
       "url": "https://www.nintendo.com/jp/hardware/switch2/accessories/index.html"
     },
     "495409840afc7b8e43be": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-23T12:21:50+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/Project-GG-Paused_12-23-26.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-23T06:09:53+00:00",
+      "reviewed_at": "2026-12-26T12:47:37+00:00",
       "source": "gematsu",
       "summary": "PlatinumGames has suspended development on Project G.G., its February 2020-announced hero game originally directed by … Source",
       "title": "PlatinumGames suspends development on Project G.G.",
@@ -10488,13 +10508,17 @@
       "url": "https://www.gematsu.com/2026/12/divinity-gameplay-reveal-set-for-pax-east-2027"
     },
     "7fdeb339ce147dd2eadf": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-23T13:31:26+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/Holy-Horror-Mansion-Cross-Media-Delay_12-23-26.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-23T10:20:25+00:00",
+      "reviewed_at": "2026-12-26T12:47:36+00:00",
       "source": "gematsu",
       "summary": "LEVEL-5 has postponed its Holy Horror Mansion Cross-Media Presentation, originally scheduled for 2026, to 2027. Source",
       "title": "Holy Horror Mansion Cross-Media Presentation postponed to 2027",
@@ -12316,13 +12340,17 @@
       "url": "https://www.gematsu.com/2026/11/famitsu-sales-11-9-26-11-15-26"
     },
     "96fceb8af7baa1954604": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-23T12:21:50+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/Sonic-Racing-Evangelion_12-22-26.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-23T00:29:55+00:00",
+      "reviewed_at": "2026-12-26T12:47:37+00:00",
       "source": "gematsu",
       "summary": "Sonic Racing: CrossWorlds downloadable content “EVANGELION Pack” will launch on January 13, 2027, SEGA announced. It … Source",
       "title": "Sonic Racing: CrossWorlds DLC ‘EVANGELION Pack’ launches January 13, 2027",
@@ -13503,13 +13531,17 @@
       "url": "https://www.nintendolife.com/news/2026/12/nightdives-next-remaster-is-the-iconic-xenomorph-fps-alien-trilogy"
     },
     "a79ffa3790845ad2fe31": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-24T12:31:21+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/Haruka-Delay_12-23-26.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-23T11:00:14+00:00",
+      "reviewed_at": "2026-12-26T12:47:36+00:00",
       "source": "gematsu",
       "summary": "Publisher PLAYISM and developer atelier mimina have delayed science-fiction juvenile action RPG HARUKA: Beyond the … Source",
       "title": "HARUKA: Beyond the Stars delayed to 2027, crowdfunding campaign announced",
@@ -14199,13 +14231,17 @@
       "url": "https://www.gematsu.com/2026/12/007-first-light-free-dlc-you-only-live-once-now-available"
     },
     "afd9edde3e4e75bc0f35": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-24T12:31:21+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/Serial-World_2026_12-23-26_002.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-23T06:30:45+00:00",
+      "reviewed_at": "2026-12-26T12:47:37+00:00",
       "source": "gematsu",
       "summary": "Publisher Kakehashi Games and developer Serial Project have delayed roguelike dungeon crawler RPG Serial World from … Source",
       "title": "Serial World delayed to 2027",
@@ -15878,13 +15914,17 @@
       "url": "https://www.nintendolife.com/reviews/switch-eshop/raider-kid-and-the-ruby-chest"
     },
     "c6f9227b872a9f262713": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-24T12:31:21+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/ARIA-BLUE-Delay_12-23-26.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-23T09:00:48+00:00",
+      "reviewed_at": "2026-12-26T12:47:37+00:00",
       "source": "gematsu",
       "summary": "Entergram and RICOL delayed coming-of-age fantasy visual novel ARIA BLUE I. Natsuoto from its preivously … Source",
       "title": "ARIA BLUE I. Natsuoto delayed to February 25, 2027 in Japan",
@@ -16434,13 +16474,17 @@
       "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/schrodingers-call"
     },
     "ce15fd5996928b002c61": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-23T13:31:26+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/bda3d891cec24/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/bda3d891cec24/1280x720.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-23T12:30:00+00:00",
+      "reviewed_at": "2026-12-26T12:47:35+00:00",
       "source": "nintendo_life",
       "summary": "Not making its 2026 window? What a surprise! In perhaps the least surprising bit of news of the year, Level-5 has rolled out yet another delay message, this time for the upcoming Inazuma Eleven RE . This remake of the first game in the series was announced back in 2024 and has been sitting with a vague '2026' release window ever since. We've had the odd trailer here and there, but today, the studio confirmed that the game will not release in the next... eight days. Who could have seen that coming! Read the full article on nintendolife.com",
       "title": "Level-5's Inazuma Eleven Remake Has Been Delayed",
@@ -18930,13 +18974,17 @@
       "url": "https://www.nintendolife.com/news/2026/11/video-long-journey-coming-up-here-are-our-favourite-switch-2-travel-accessories"
     },
     "f02363e63f14f46c064b": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-23T12:21:49+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/capcom-catcher-12212026.png",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-22T19:00:00+00:00",
+      "reviewed_at": "2026-12-26T12:47:37+00:00",
       "source": "siliconera",
       "summary": "Capcom announced will end its online crane service Capcom Net Catcher in Japan on February 24, 2027. If you have any remaining balance on your account after that date, the company will issue refunds and send your money to you. On the official website for Capcom Net Catcher, Capcom stated that it wanted to provide a fun service for everyone, but the various changes in the environment made it difficult for them to continue providing a service of the same quality as before. That is why it decided to end service for the arcade game. It apologizes to the customers who have used it all this time, as well as thanks them for their patronage. The company also listed a schedule for the Capcom Net Catcher crane game closure. On January 24, 2027, you will no longer be able to buy the in-game currency. On February 25, 2027, Capcom will begin accepting refund requests for anyone who still has money left in their account. Customers will have until May 25, 2027 to file for a refund of their money. Some of the new products in Capcom Net Catcher include figures of Haruhi and Yuki from Suzumiya Haruhi , as well as CC from Code Geass . A figure of Okayu , a VTuber from hololive, is also available. Of course, to actually receive your prize if you get one, you’ll need to be in Japan. Capcom Net Catcher will end service on February 24, 2027. Until then, the service is available on mobile devices.",
       "title": "Capcom Shutting Down Its Net Catcher Crane Game",
@@ -20687,6 +20735,14 @@
         "https://www.nintendo.com/jp/topics/article/7911d896-9c2e-452f-bd31-ed0c5c3a2ef9"
       ],
       "title": "「レゴ スーパーマリオ」の新セットが2027年1月1日発売。マリオたちがミニフィギュアになって登場。"
+    },
+    "f78025844385368f0997": {
+      "first_seen": "2026-12-23T13:00:00+00:00",
+      "id": "f78025844385368f0997",
+      "source_urls": [
+        "https://www.nintendolife.com/features/opinion-20-years-after-the-best-christmas-ever-i-need-a-different-zelda-remake"
+      ],
+      "title": "Opinion: 20 Years After The Best Christmas Ever, I Need A Different Zelda Remake"
     },
     "fa63f2dff26d3941a075": {
       "first_seen": "2026-12-04T06:25:00+00:00",
@@ -36209,10 +36265,38 @@
     "ad095d1cc8f583b9489d": {
       "aliases": [],
       "competition": {
-        "checked_at": "2026-12-26T11:42:58+00:00",
-        "query_attempts": 2,
-        "reason": "api_or_response_error",
-        "status": "failed"
+        "checked_at": "2026-12-26T12:47:39+00:00",
+        "contextual_name_candidates": 0,
+        "coverage": "multi_query_search_samples_only_no_visual_confirmation",
+        "listings": [],
+        "name_only_candidates": 0,
+        "queries": [
+          "Tete or which plush",
+          "Tete or which"
+        ],
+        "queries_failed": 0,
+        "queries_successful": 2,
+        "query_reports": [
+          {
+            "query": "Tete or which plush",
+            "sample_size": 2,
+            "search_total": 2,
+            "status": "sampled"
+          },
+          {
+            "query": "Tete or which",
+            "sample_size": 20,
+            "search_total": 218,
+            "status": "sampled"
+          }
+        ],
+        "sample_limit": 20,
+        "sample_size": 22,
+        "schema_version": 3,
+        "search_total": null,
+        "similar_name_candidates": 0,
+        "status": "sampled",
+        "verified_exact_count": null
       },
       "demand_evidence": [],
       "design_hypothesis": {
@@ -36259,15 +36343,14 @@
       "score": {
         "blockers": [
           "demand_not_checked",
-          "competition_not_checked",
           "fdm_geometry_not_tested",
           "originality_not_reviewed"
         ],
         "confidence": 25,
         "coverage": {
-          "checked": 1,
+          "checked": 2,
           "dimensions": {
-            "competition": false,
+            "competition": true,
             "demand": false,
             "event": true,
             "fdm": false,
@@ -36278,8 +36361,8 @@
         "decision": "WATCH",
         "dimensions": {
           "competition": {
-            "sampled": null,
-            "status": "failed",
+            "sampled": 22,
+            "status": "sampled",
             "verified_exact_count": null
           },
           "concept": {
@@ -36311,6 +36394,63 @@
         "score_version": "evidence-gates-v3",
         "upper": null
       },
+      "score_history": [
+        {
+          "blockers": [
+            "demand_not_checked",
+            "competition_not_checked",
+            "fdm_geometry_not_tested",
+            "originality_not_reviewed"
+          ],
+          "confidence": 25,
+          "coverage": {
+            "checked": 1,
+            "dimensions": {
+              "competition": false,
+              "demand": false,
+              "event": true,
+              "fdm": false,
+              "timing": false
+            },
+            "total": 5
+          },
+          "decision": "WATCH",
+          "dimensions": {
+            "competition": {
+              "sampled": null,
+              "status": "failed",
+              "verified_exact_count": null
+            },
+            "concept": {
+              "status": "untested"
+            },
+            "demand": {
+              "independent_hosts": 0,
+              "levels": [],
+              "status": "not_checked"
+            },
+            "fdm": {
+              "geometry_tested": false,
+              "risk": "not_applicable",
+              "status": "preliminary_only"
+            },
+            "timing": {
+              "date_source": "not_checked",
+              "status": "unknown"
+            }
+          },
+          "lower": null,
+          "missing_factors": [
+            "gap",
+            "demand",
+            "fdm",
+            "timing"
+          ],
+          "notes": "Search samples and editorial news are not verified buying demand.",
+          "score_version": "evidence-gates-v3",
+          "upper": null
+        }
+      ],
       "source_kind": "press",
       "timing_precheck": {
         "date_source": "not_checked",
@@ -38624,7 +38764,7 @@
     "c45d9ee3537ffa8cde38": {
       "aliases": [],
       "competition": {
-        "checked_at": "2026-12-26T11:42:58+00:00",
+        "checked_at": "2026-12-26T12:48:01+00:00",
         "query_attempts": 1,
         "reason": "api_or_response_error",
         "status": "failed"
@@ -40874,6 +41014,301 @@
       "timing_precheck": {
         "date_source": "not_checked",
         "status": "unknown"
+      }
+    },
+    "d90c60f8b0f83560f4ad": {
+      "aliases": [],
+      "competition": {
+        "checked_at": "2026-12-26T12:47:38+00:00",
+        "contextual_name_candidates": 0,
+        "coverage": "multi_query_search_samples_only_no_visual_confirmation",
+        "listings": [
+          {
+            "currency": "EUR",
+            "match": "name_only_candidate",
+            "name": "SkullKid/ Majora's Mask Zelda Tribute",
+            "price": 11.76,
+            "published_at": "2023-10-14T20:59:56Z",
+            "url": "https://cults3d.com/:1514375"
+          },
+          {
+            "currency": "EUR",
+            "match": "name_only_candidate",
+            "name": "Zelda ocarina and majora's mask 2d Design (zelda 2d model )",
+            "price": 1.03,
+            "published_at": "2023-04-20T14:59:14Z",
+            "url": "https://cults3d.com/:1178003"
+          },
+          {
+            "currency": "EUR",
+            "match": "name_only_candidate",
+            "name": "Sun's Mask - Majora's Mask",
+            "price": 3.0,
+            "published_at": "2025-12-31T10:12:10Z",
+            "url": "https://cults3d.com/:3869029"
+          },
+          {
+            "currency": "EUR",
+            "match": "name_only_candidate",
+            "name": "Mask of Scents from Majora's Mask Zelda",
+            "price": 2.99,
+            "published_at": "2025-12-31T10:04:17Z",
+            "url": "https://cults3d.com/:3869020"
+          },
+          {
+            "currency": "EUR",
+            "match": "name_only_candidate",
+            "name": "Deku Mask - The Legend of Zelda: Majora's Mask",
+            "price": 6.0,
+            "published_at": "2025-09-06T23:09:11Z",
+            "url": "https://cults3d.com/:3401879"
+          },
+          {
+            "currency": "EUR",
+            "match": "name_only_candidate",
+            "name": "Goron Mask from The Legend of Zelda: Majora's Mask",
+            "price": 6.0,
+            "published_at": "2026-01-21T00:31:52Z",
+            "url": "https://cults3d.com/:3945256"
+          },
+          {
+            "currency": "EUR",
+            "match": "name_only_candidate",
+            "name": "Keaton Mask from Majora's Mask Zelda",
+            "price": 1.3,
+            "published_at": "2025-12-31T10:06:33Z",
+            "url": "https://cults3d.com/:3869025"
+          },
+          {
+            "currency": "EUR",
+            "match": "name_only_candidate",
+            "name": "Zora Mask Majora's mask from zelda",
+            "price": 5.0,
+            "published_at": "2025-12-31T10:01:06Z",
+            "url": "https://cults3d.com/:3869015"
+          },
+          {
+            "currency": "EUR",
+            "match": "name_only_candidate",
+            "name": "Majora's Mask multicolor 3mf Keychain",
+            "price": 1.0,
+            "published_at": "2026-06-10T19:06:44Z",
+            "url": "https://cults3d.com/:4544374"
+          },
+          {
+            "currency": "EUR",
+            "match": "name_only_candidate",
+            "name": "Deku Mask - Zelda Majora’s Mask Cosplay",
+            "price": 2.33,
+            "published_at": "2026-11-26T20:04:42Z",
+            "url": "https://cults3d.com/:5312403"
+          },
+          {
+            "currency": "EUR",
+            "match": "name_only_candidate",
+            "name": "The legend of zelda Majora's mask clocktower joystick stand (ps5/ps4/switch pro/xbox)",
+            "price": 4.66,
+            "published_at": "2024-11-05T23:02:12Z",
+            "url": "https://cults3d.com/:2443327"
+          },
+          {
+            "currency": "EUR",
+            "match": "name_only_candidate",
+            "name": "The legend of ZELDA ocarina of time majoras mask song notes",
+            "price": 0.94,
+            "published_at": "2024-05-13T05:17:24Z",
+            "url": "https://cults3d.com/:1991463"
+          },
+          {
+            "currency": "EUR",
+            "match": "name_only_candidate",
+            "name": "Stone Mask Majora's Mask Collection - 3D Printable Horror Edition",
+            "price": 1.0,
+            "published_at": "2025-03-09T18:02:45Z",
+            "url": "https://cults3d.com/:2808728"
+          },
+          {
+            "currency": "EUR",
+            "match": "name_only_candidate",
+            "name": "Majora's Mask - Wall Decor, 3D Printed & Hand-Painted,STL",
+            "price": 1.49,
+            "published_at": "2026-02-01T18:41:00Z",
+            "url": "https://cults3d.com/:3987540"
+          },
+          {
+            "currency": "EUR",
+            "match": "name_only_candidate",
+            "name": "Link Fierce Deity Armor – Zelda Majora’s Mask Pepakura EVA Foam Template",
+            "price": 5.0,
+            "published_at": "2026-10-12T21:32:18Z",
+            "url": "https://cults3d.com/:5050890"
+          },
+          {
+            "currency": "EUR",
+            "match": "name_only_candidate",
+            "name": "Majora’s Mask – Zelda Cursed Mask Display | STL",
+            "price": 5.0,
+            "published_at": "2026-11-26T21:42:13Z",
+            "url": "https://cults3d.com/:5312914"
+          },
+          {
+            "currency": "EUR",
+            "match": "name_only_candidate",
+            "name": "Majora’s Mask – Zelda Fan Art Display Sculpture | STL",
+            "price": 4.0,
+            "published_at": "2026-11-21T17:55:04Z",
+            "url": "https://cults3d.com/:5277538"
+          },
+          {
+            "currency": "EUR",
+            "match": "name_only_candidate",
+            "name": "Bunny Hood Adult Size 3D Print Model – Majora’s Mask Wearable Cosplay Hood",
+            "price": 3.99,
+            "published_at": "2026-05-14T04:07:26Z",
+            "url": "https://cults3d.com/:4434488"
+          },
+          {
+            "currency": "EUR",
+            "match": "name_only_candidate",
+            "name": "Highly Detailed Keaton Mask - The Legend of Zelda: Majora's Mask (Halloween)",
+            "price": 5.25,
+            "published_at": "2024-10-12T04:02:01Z",
+            "url": "https://cults3d.com/:2365905"
+          },
+          {
+            "currency": "EUR",
+            "match": "name_only_candidate",
+            "name": "Gibdo Mask (Mummy Mask) from Majora’s Mask – 3D Print Model",
+            "price": 0.0,
+            "published_at": "2025-03-12T02:17:06Z",
+            "url": "https://cults3d.com/:2815406"
+          }
+        ],
+        "name_only_candidates": 20,
+        "queries": [
+          "Majora’s Mask"
+        ],
+        "queries_failed": 0,
+        "queries_successful": 1,
+        "query_reports": [
+          {
+            "query": "Majora’s Mask",
+            "sample_size": 20,
+            "search_total": 85,
+            "status": "sampled"
+          }
+        ],
+        "sample_limit": 20,
+        "sample_size": 20,
+        "schema_version": 3,
+        "search_total": null,
+        "similar_name_candidates": 0,
+        "status": "sampled",
+        "verified_exact_count": null
+      },
+      "demand_evidence": [],
+      "design_hypothesis": {
+        "demand_evidence": "not_checked",
+        "derived_from_product_id": "00a3d82d02b69f20ec50",
+        "id": "6f74999eb9081693ffd3",
+        "kind": "original_printable_object",
+        "originality": "requires_human_review",
+        "status": "untested",
+        "title": "Original FDM-printable object with a generic winter theme"
+      },
+      "discovery_date": "2026-12-26T12:47:35+00:00",
+      "discovery_note": "Re-extracted from previously seen news",
+      "document_first_seen": "2026-12-23T13:31:26+00:00",
+      "event_id": "f78025844385368f0997",
+      "evidence": [
+        {
+          "excerpt": "ded style of The Wind Waker. When combined with its placement on the Zelda timeline (after Majora’s Mask on the 'Child Era' branch), it’s clear Nintendo was trying to win back those who",
+          "extraction_confidence": 0.6,
+          "extraction_method": "named_object_in_source",
+          "source_span": "after Majora’s Mask",
+          "type": "press_article",
+          "url": "https://www.nintendolife.com/features/opinion-20-years-after-the-best-christmas-ever-i-need-a-different-zelda-remake"
+        }
+      ],
+      "fdm_precheck": {
+        "geometry_tested": false,
+        "reason": "geometry unknown",
+        "risk": "unknown",
+        "status": "preliminary_only"
+      },
+      "first_signal_date": "2026-12-23T13:00:00+00:00",
+      "id": "d90c60f8b0f83560f4ad",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/8d91231799b64/1280x720.jpg",
+      "kind": "mask",
+      "language": "en",
+      "last_changed": "2026-12-26T12:47:35+00:00",
+      "name": "Majora’s Mask",
+      "origin": "Opinion: 20 Years After The Best Christmas Ever, I Need A Different Zelda Remake",
+      "product_id": "00a3d82d02b69f20ec50",
+      "region": "global",
+      "rights_status": "unverified",
+      "score": {
+        "blockers": [
+          "demand_not_checked",
+          "fdm_geometry_not_tested",
+          "originality_not_reviewed"
+        ],
+        "confidence": 25,
+        "coverage": {
+          "checked": 3,
+          "dimensions": {
+            "competition": true,
+            "demand": false,
+            "event": true,
+            "fdm": false,
+            "timing": true
+          },
+          "total": 5
+        },
+        "decision": "WATCH",
+        "dimensions": {
+          "competition": {
+            "sampled": 20,
+            "status": "sampled",
+            "verified_exact_count": null
+          },
+          "concept": {
+            "status": "untested"
+          },
+          "demand": {
+            "independent_hosts": 0,
+            "levels": [],
+            "status": "not_checked"
+          },
+          "fdm": {
+            "geometry_tested": false,
+            "risk": "unknown",
+            "status": "preliminary_only"
+          },
+          "timing": {
+            "date_source": "seasonal_heuristic_not_product_release",
+            "status": "time_available"
+          }
+        },
+        "lower": null,
+        "missing_factors": [
+          "gap",
+          "demand",
+          "fdm"
+        ],
+        "notes": "Search samples and editorial news are not verified buying demand.",
+        "score_version": "evidence-gates-v3",
+        "upper": null
+      },
+      "source_kind": "press",
+      "timing_precheck": {
+        "assumed_lead_days": 14,
+        "date_source": "seasonal_heuristic_not_product_release",
+        "days_remaining": 364,
+        "estimated_peak": "2027-12-25",
+        "season": "winter_holiday",
+        "status": "time_available"
       }
     },
     "dc159109c2aa7e6fcbe2": {
@@ -45166,6 +45601,21 @@
     }
   },
   "product_registry": {
+    "00a3d82d02b69f20ec50": {
+      "active": true,
+      "aliases": [],
+      "event_ids": [
+        "f78025844385368f0997"
+      ],
+      "evidence_status": "source_backed_only",
+      "first_seen": "2026-12-26T12:47:37+00:00",
+      "id": "00a3d82d02b69f20ec50",
+      "kind": "mask",
+      "name": "Majora’s Mask",
+      "opportunity_ids": [
+        "d90c60f8b0f83560f4ad"
+      ]
+    },
     "011a194b4e60c2c6880e": {
       "active": true,
       "aliases": [],
@@ -47186,6 +47636,13 @@
       "sha256": "800b47cc160c90aac76798845333faa6a4a2093f4d7ce5b11170da8d5fbe7862",
       "status": "saved"
     },
+    "2026-12-26": {
+      "created_at": "2026-12-26T12:48:02+00:00",
+      "mode": "scheduled",
+      "path": "reports/2026-12-26.html",
+      "sha256": "4b70d704f93f43ea8da46118cbbf39b93f70c475066b863b016d6f8f0d9bd706",
+      "status": "saved"
+    },
     "manual:2026-11-19:44428789206:1": {
       "created_at": "2026-11-19T00:25:07+00:00",
       "mode": "manual",
@@ -47240,7 +47697,7 @@
   "source_health": {
     "community_placeholder": {
       "kind": "community",
-      "last_checked": "2026-12-26T11:42:56+00:00",
+      "last_checked": "2026-12-26T12:47:35+00:00",
       "source_name": "Authorized community feed (configure before enabling)",
       "status": "disabled"
     },
@@ -47249,20 +47706,20 @@
       "etag": "W/\"1fcb07883049df3ef302ddba12df192c\"",
       "items_seen": 20,
       "kind": "press",
-      "last_checked": "2026-12-26T11:42:55+00:00",
+      "last_checked": "2026-12-26T12:47:34+00:00",
       "last_modified": "Sat, 26 Dec 2026 05:01:25 GMT",
-      "last_success": "2026-12-26T11:42:55+00:00",
+      "last_success": "2026-12-26T12:47:35+00:00",
       "source_name": "Gematsu - Japanese Gaming Announcements",
-      "status": "ok"
+      "status": "ok_not_modified"
     },
     "nintendo_jp": {
       "error": null,
       "etag": null,
       "items_seen": 25,
       "kind": "official",
-      "last_checked": "2026-12-26T11:42:54+00:00",
-      "last_modified": "Sat, 26 Dec 2026 11:30:09 GMT",
-      "last_success": "2026-12-26T11:42:55+00:00",
+      "last_checked": "2026-12-26T12:47:33+00:00",
+      "last_modified": "Sat, 26 Dec 2026 12:45:08 GMT",
+      "last_success": "2026-12-26T12:47:34+00:00",
       "source_name": "Nintendo Japan",
       "status": "ok"
     },
@@ -47271,9 +47728,9 @@
       "etag": null,
       "items_seen": 25,
       "kind": "press",
-      "last_checked": "2026-12-26T11:42:55+00:00",
+      "last_checked": "2026-12-26T12:47:35+00:00",
       "last_modified": null,
-      "last_success": "2026-12-26T11:42:56+00:00",
+      "last_success": "2026-12-26T12:47:35+00:00",
       "source_name": "Nintendo Life - Games and Merchandise",
       "status": "ok"
     },
@@ -47282,9 +47739,9 @@
       "etag": "\"b29238b7d8e99873144f2970153098ae\"",
       "items_seen": 10,
       "kind": "official",
-      "last_checked": "2026-12-26T11:42:54+00:00",
+      "last_checked": "2026-12-26T12:47:33+00:00",
       "last_modified": "Wed, 23 Dec 2026 18:21:52 GMT",
-      "last_success": "2026-12-26T11:42:54+00:00",
+      "last_success": "2026-12-26T12:47:33+00:00",
       "source_name": "PlayStation Blog",
       "status": "ok_not_modified"
     },
@@ -47293,25 +47750,33 @@
       "etag": "W/\"cdff16767879b9edf11544b9c03580a5\"",
       "items_seen": 15,
       "kind": "press",
-      "last_checked": "2026-12-26T11:42:55+00:00",
+      "last_checked": "2026-12-26T12:47:34+00:00",
       "last_modified": "Sat, 26 Dec 2026 03:00:05 GMT",
-      "last_success": "2026-12-26T11:42:55+00:00",
+      "last_success": "2026-12-26T12:47:34+00:00",
       "source_name": "Siliconera - Japanese Gaming and Merchandise",
-      "status": "ok"
+      "status": "ok_not_modified"
     },
     "xbox_wire": {
       "error": null,
       "etag": "W/\"61edf523d8c62b8317e2a525af061b09\"",
       "items_seen": 10,
       "kind": "official",
-      "last_checked": "2026-12-26T11:42:54+00:00",
+      "last_checked": "2026-12-26T12:47:33+00:00",
       "last_modified": "Thu, 24 Dec 2026 21:00:00 GMT",
-      "last_success": "2026-12-26T11:42:54+00:00",
+      "last_success": "2026-12-26T12:47:33+00:00",
       "source_name": "Xbox Wire",
       "status": "ok_not_modified"
     }
   },
   "trend_observations": {
+    "00a3d82d02b69f20ec50": [
+      {
+        "cults_samples": 1,
+        "date": "2026-12-26",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      }
+    ],
     "011a194b4e60c2c6880e": [
       {
         "cults_samples": 1,
@@ -54934,7 +55399,7 @@
     ],
     "98f3cdd6ae34de8e4f5f": [
       {
-        "cults_samples": 0,
+        "cults_samples": 1,
         "date": "2026-12-26",
         "direct_evidence_links": 0,
         "distinct_events": 1
