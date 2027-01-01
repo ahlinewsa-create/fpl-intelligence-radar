@@ -128,13 +128,17 @@
       "url": "https://www.nintendolife.com/news/2026/11/gdc-survey-suggests-devs-want-to-make-games-for-switch-2-more-than-ps5-or-xbox"
     },
     "01154166981b6458bc00": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-18T11:22:20+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/Detectorist-Guild-Dated_12-17-26.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-17T14:08:48+00:00",
+      "reviewed_at": "2027-01-01T14:49:05+00:00",
       "source": "gematsu",
       "summary": "The Detectorist Guild, a “low-pressure” detective RPG experience set in a peaceful English village in … Source",
       "title": "The Detectorist Guild launches February 25, 2027",
@@ -2894,13 +2898,17 @@
       "url": "https://www.nintendolife.com/news/2026/12/limitations-breed-creativity-eiji-aonuma-on-why-zelda-majoras-mask-positively-influenced-his-later-work"
     },
     "1feeb5907e4b2e1f3343": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-18T11:22:20+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/Conscript-DC_12-17-26.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-17T14:04:08+00:00",
+      "reviewed_at": "2027-01-01T14:49:06+00:00",
       "source": "gematsu",
       "summary": "Publisher Team17 and developer Catchweight Studio have released the “Director’s Cut” update for CONSCRIPT across PlayStation … Source",
       "title": "CONSCRIPT ‘Director’s Cut’ now available for PS5, Xbox Series, PS4, Xbox One, Switch, Epic Games Store, and GOG",
@@ -3449,13 +3457,17 @@
       "url": "https://www.gematsu.com/2026/12/cozy-magic-decorating-game-design-conjure-launches-april-23-2027-for-ps5-xbox-series-switch-and-pc"
     },
     "248dcf1bf91d538cdac8": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-18T11:22:21+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/97cbed8b7817d/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/97cbed8b7817d/1280x720.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-17T14:45:00+00:00",
+      "reviewed_at": "2027-01-01T14:49:05+00:00",
       "source": "nintendo_life",
       "summary": "See you Layton, Alligaton. We are back with another look at the Japanese physical charts from Famitsu , and a couple of new releases have shaken up the standings this time. Professor Layton and The New World of Steam has outsmarted the competition this week, with its Switch 2 and 1 releases combining for over 128,000 sales in its debut. These take the top two spots, but Koei Tecmo's Attack on Titan 3 also appears on Switch 2 and PS5, debuting at eighth and tenth, respectively. Read the full article on nintendolife.com",
       "title": "Japanese Charts: Professor Layton Steams Its Way To The Gold Medal",
@@ -4330,6 +4342,23 @@
       "summary": "And other legendary adventures. Over the holiday season, we're republishing some of the best articles from Nintendo Life writers and contributors from 2026 . This article was originally published in March. Enjoy! Read the full article on nintendolife.com",
       "title": "Feature: Thank You, Mum, For The Last Ocarina Of Time",
       "url": "https://www.nintendolife.com/features/thank-you-mum-for-the-last-ocarina-of-time"
+    },
+    "2e96aff8e0c2505e6531": {
+      "analysis_status": "full_text",
+      "candidate_count": 1,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2027-01-01T14:49:04+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/b4d6bc6f639f9/1280x720.jpg",
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2027-01-01T14:00:00+00:00",
+      "reviewed_at": "2027-01-01T14:49:04+00:00",
+      "source": "nintendo_life",
+      "summary": "Nintendo's friend machine. Over the holiday season, we're republishing some of the best articles from Nintendo Life writers and contributors from 2026 . This article was originally published in June. Enjoy! Read the full article on nintendolife.com",
+      "title": "Feature: The Master Of Multiplayer - Finally Playing N64's Only 8-Player Game",
+      "url": "https://www.nintendolife.com/features/the-master-of-multiplayer-finally-playing-n64s-only-8-player-game"
     },
     "2eb5579e9c06493c6b8e": {
       "first_seen": "2026-12-16T01:15:17+00:00",
@@ -6317,13 +6346,17 @@
       "url": "https://news.xbox.com/en-us/2026/12/08/cairn-is-coming-to-xbox-beautiful-survival-climber-adventure/"
     },
     "4589d60255b68822956f": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-18T11:22:20+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/Village-in-the-Shade_2026_12-17-26_001.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-17T15:00:54+00:00",
+      "reviewed_at": "2027-01-01T14:49:05+00:00",
       "source": "gematsu",
       "summary": "Nippon Ichi Software has announced rural life simulation game Village in the Shade downloadable content … Source",
       "title": "Village in the Shade DLC ‘Invasive Species’ announced",
@@ -6501,13 +6534,17 @@
       "url": "https://www.nintendolife.com/news/2026/11/the-cosy-coastal-farming-sim-coral-island-is-officially-on-its-way-to-switch-2-this-december"
     },
     "46ed6a032db8c697d19e": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-18T11:22:20+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/ss-362de516cb07cf86381a39c25d959b51fbf48b521920x1080.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-17T14:00:00+00:00",
+      "reviewed_at": "2027-01-01T14:49:06+00:00",
       "source": "siliconera",
       "summary": "It’s a really great time to be a Barbie fan who also enjoys video games, as we’re feasting right now. Digital Eclipse and Atari showed us the history of its licensed games with Barbie Rewind , a collection that also did a great job paying tribute to certain accessories with its DreamHouse decorating mode. Now FuturLab’s here by sending us to clean up familiar places with PowerWash Simulator 2 Barbie Pack DLC. It’s bright! It’s colorful! If you played with the Mattel dolls at any point in your life, it’s familiar! It’s also a pretty solid collection of levels for the game. In keeping with the theme, we aren’t our usual cleaning selves in the PowerWash Simulator 2 Barbie Pack DLC. Instead, as a nod to the fact that she can do anything, we’re playing as PowerWasher Barbie in a full pink suit. We get five levels based on various playsets that appeared for the toy over the years. The story campaign element is hilarious and handled well, since it involves folks like Barbie “Brooklyn” and Barbie “Malibu” arranging the tasks. But it’s still also quite respectful and even clever. Especially since cameos from friends like Teresa come up too. So things start out with us cleaning off with the Dream Camper. That also includes the interior and some outdoor playground and yard furniture. From there, we move on to the Beach Party. That includes beachside elements and her Dream Boat. After that is the Pet Park. That gets followed with the Runway where the Dreamplane is parked and in dire need of washing inside and outside. Finally, Futurlabs leaves the best for last and ends the campaign with the DreamHouse. It’s incredibly comprehensive, with actual furniture and accessory references to the Dream Camper, DreamPlane, and DreamHouse sets. I had a Dream Camper variant as a kid. The depiction rings true. But what I also like about the Barbie Pack for PowerWash Simulator 2 is how well it works as a new campaign and level set for the game. There is a lot of nuance to these levels due to the fact that we’re cleaning the interior and exterior of things like the Dream Camper, DreamHouse, and Dreamplane. It allows for some complexity as the level goes on, with the van being a little less involved than the more detailed setpieces like the Beach Party. And with the DreamHouse, we have the lawn decoration, the car, and the different rooms of the space. There are so many nooks and crannies. Images via Futurlab and Mattel The thing is that even though it is detailed, this is also a very beginner-friendly set of stages. This is because the Barbie world is such a vibrant one. It’s very easy to see what is dirty and where the messes are. This makes washing areas quite clear. I could see it being a good entry point in the same way the Adventure Time Pack is. More realistic stages make picking out grubbiness difficult sometimes. There’s none of that here. While the same quality-of-life and hint system elements are around, the design decisions mean you might not even need them. The PowerWash Simulator 2 Barbie Pack DLC is a clever one with lots of fun references and colorful stages. All of the levels call back to actual toys. Even the accessories and furniture look accurate. And",
       "title": "PowerWash Simulator 2 Barbie Pack Is a Neon Dream",
@@ -7202,13 +7239,17 @@
       "url": "https://www.nintendo.com/jp/topics/article/8a957ba3-c1ae-4e0c-8647-35349bcd7443"
     },
     "50144daf31e8f84247ef": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-18T11:22:20+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/STRANGER-HEAVEN-Demo_12-17-26.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-17T14:22:39+00:00",
+      "reviewed_at": "2027-01-01T14:49:05+00:00",
       "source": "gematsu",
       "summary": "A “Prologue Demo” for 50-year action adventure saga STRANGER THAN HEAVEN is now available for … Source",
       "title": "STRANGER THAN HEAVEN ‘Prologue Demo’ now available for PS5, Xbox Series",
@@ -12926,6 +12967,23 @@
       "title": "Announcing Nickelodeon Cozy Adventures, coming to PS5 Spring 2027",
       "url": "https://blog.playstation.com/2026/12/08/announcing-nickelodeon-cozy-adventures-coming-to-ps5-spring-2027/"
     },
+    "92036d50150eb9212a43": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2027-01-01T14:49:03+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/ss-bab448a06ce704f1491718d3faa7fce922f2e3aa1920x1080.jpg",
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2027-01-01T14:00:00+00:00",
+      "reviewed_at": "2027-01-01T14:49:04+00:00",
+      "source": "siliconera",
+      "summary": "I wish Stardust: Wish of Witch was only around eight hours long. So many of the concepts behind it seem interesting when they’re first introduced, like the skill cards being added to a character’s deck for actions in fights or the stat buffs from certain city services. The thing is that the difficulty, grind, UI, and repetitive nature means everything gets tedious and feels unappealing once you hit the halfway point. You can sort of see where Stardust: Wish of Witch is going at the outset. There’s not much meat to it. Things begin with a fable about stars granting wishes, but things go awry following a witch’s request for true love. It essentially turned into a “The Monkey’s Paw” situation where each one had a downside. People turned on the witch and killed her, and the star shattered when returning in hopes of finding her. We then see said story is being read by a mage boy named Yu to a warrior girl named Star. She wants to become an adventurers and warrior in the city, and she essentially goads him into joining her on an errand that eventually leads both to becoming part of Tranya’s Adventurer Guild to deal with monster If Kniv Studio stayed focused with the Stardust: Wish of Witch narrative, I think I’d have enjoyed it more. Deal with the initial fable. Focus on Star and Yu. Build up their relationship and coming of age sort of story in the same way The Legend of Heroes: Trails in the Sky games do. It doesn’t. There are too many meandering plotlines and lore drops that puff things out unnecessary and pull away from that central focus to the game’s detriment. Likewise, this comes up with combat too. In theory, the concept is really sound. You equip cards with abilities to each playable character’s deck in the menu, with various limitations to keep you from creating someone too OP. When in a battle, it feels like a traditional turn-based strategy game. You move your unit, then select an action based on ones equipped. Instead of AP or MP, your characters build up mana. You can have up to five, and how much you have determines whether or not you can perform some of the equipped actions. If you wait to act to build up a pool, you can then select multiple ones to perform a combo. Go Ad-Free With Siliconera+ View the site with no ads, be able to provide direct feedback about what we cover, and be automatically entered into our monthly PC game giveaway. Join Siliconera+ While that sounds innovative, said combat ends up being Stardust: Wish of Witch ’s even greater failing. There’s no good tutorial that explains the combo or dodging system, so you need to learn by doing. Said counter and dodging system is frustrating, since it can drag on quite long if enemies can also counter and sometimes a teleport type won’t even work. The combos are made frustrating due to the cards’ description sometimes either difficult to parse or inadequate when it comes to the explanation. And, considering every fight in the game basically involves defeating every enemy or boss on the map and foes scale up and become damage sponges, fights get dragged out. Like the story, it feels unnecessarily padded. Images via Kniv Studio Some elements also make me wonder if perhaps th",
+      "title": "Review: There’s too Much Padding to Stardust: Wish of Witch",
+      "url": "https://www.siliconera.com/review-stardust-wish-of-witch-feels-a-bit-over-padded/"
+    },
     "9245878bb7175fa7d8a8": {
       "analysis_status": "full_text",
       "candidate_count": 0,
@@ -16924,13 +16982,17 @@
       "url": "https://www.nintendolife.com/news/2026/11/pokemon-winds-and-waves-release-date-speculation-rises-from-gap-in-anime-scheduling"
     },
     "c1e53f975232c1603bfb": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-18T11:22:21+00:00",
-      "image_type": "feed_preview",
-      "image_url": "https://images.nintendolife.com/2ec932a30f520/small.jpg",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/2ec932a30f520/1280x720.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-17T14:00:00+00:00",
+      "reviewed_at": "2027-01-01T14:49:06+00:00",
       "source": "nintendo_life",
       "summary": "Overlooked. Ever done an escape room? They’re good fun, and it’s nice to be able to spend some co-operative time with chums in order to best a real-world puzzle that makes you feel oh-so-clever once you’ve bested it. Stage Fright isn’t going to replace that IRL experience any time soon, but taking inspiration from escape rooms (which ironically have taken inspiration from video games, resulting in a wonderful ‘full circle’ moment) results in me simply having a wonderful puzzling time. Read the full article on nintendolife.com",
       "title": "Hands On: 'Overcooked' Dev's Escape Room Puzzler Is Feeling Like Something Special",
@@ -17748,13 +17810,17 @@
       "url": "https://www.nintendolife.com/news/2026/12/injustice-3-brings-dc-superhero-battles-to-switch-2-next-april"
     },
     "c9acf4ee72c80ea45c7d": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-18T11:22:20+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/Toxic-Crusaders-Date_12-16-26.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-17T13:59:28+00:00",
+      "reviewed_at": "2027-01-01T14:49:06+00:00",
       "source": "gematsu",
       "summary": "Side-scrolling beat ’em up game Toxic Crusaders will launch for PlayStation 5, Xbox Series, Switch … Source",
       "title": "Toxic Crusaders launches April 1, 2027",
@@ -18189,13 +18255,17 @@
       "url": "https://www.nintendolife.com/news/2026/12/four-zelda-books-inspired-by-the-live-action-film-have-surfaced-online"
     },
     "d100c56dc46b012f729a": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-18T11:22:20+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/be1b90776597f541273ae41e4eb6e96366da6cc7da79f90b.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-17T15:00:00+00:00",
+      "reviewed_at": "2027-01-01T14:49:05+00:00",
       "source": "siliconera",
       "summary": "It’s now possible to see what Makoto Daito’s early life is like thanks to a Stranger than Heaven Prologue Demo. Sega and RGG just released it on the PlayStation Store for the PS5 and Microsoft Store for the Xbox Series X. A PC version is also on the way, but won’t appear until January 15, 2027. This is a situation where playing the demo will be worth it. It is basically a chance to go through the game’s introduction. It begins right where the full title does in 1915. We’ll watch as Makoto Daito arrives in Kokura and start to shape his life. Saves will carry over. Also, apparently any save from this trial used in the full game nets us a Bamboo Bokuto to use in fights. Here’s the Stranger than Heaven Prologue Demo trailer. There is another major Stranger than Heaven release coming up in the next few weeks. Sega announced a premiere event. People anywhere can watch it online on January 5, 2027. However, if you’re in certain cities, then you can head to special Alamo Drafthouse events that will involve giveaways and opportunities to play it on the big screens. In the meantime, the “Stranger than Heaven” theme song lyrics music video is also now online. The Stranger than Heaven Prologue Demo is on the PS5 and Xbox Series X now and will show up on the PC when the game launches on January 15, 2027.",
       "title": "Try the Stranger than Heaven Prologue Demo on Consoles",
@@ -20754,13 +20824,17 @@
       "url": "https://www.siliconera.com/danganronpa-2-angel-chiaki-nanami-figure-lands-in-october/"
     },
     "ef8f4a614a4fa995d3dc": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-18T11:22:20+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/Disgaea-7-Bonus-DLC_12-17-26.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-17T14:01:19+00:00",
+      "reviewed_at": "2027-01-01T14:49:06+00:00",
       "source": "gematsu",
       "summary": "Nippon Ichi Software and NIS America have released new content for Disgaea 7: Vows of the … Source",
       "title": "Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’ and Ultimate Edition announced",
@@ -22319,6 +22393,14 @@
         "https://www.siliconera.com/one-piece-characters-turned-into-dogs-for-irritated-ruffment-figures/"
       ],
       "title": "One Piece Characters Turned Into Dogs for Irritated Ruffment Figures"
+    },
+    "31fd173869d81bc15fc1": {
+      "first_seen": "2027-01-01T14:00:00+00:00",
+      "id": "31fd173869d81bc15fc1",
+      "source_urls": [
+        "https://www.nintendolife.com/features/the-master-of-multiplayer-finally-playing-n64s-only-8-player-game"
+      ],
+      "title": "Feature: The Master Of Multiplayer - Finally Playing N64's Only 8-Player Game"
     },
     "324a1fdd50c5ac13b5cf": {
       "first_seen": "2026-12-24T16:00:00+00:00",
@@ -43647,6 +43729,144 @@
         "status": "unknown"
       }
     },
+    "cac88b4cdc8cc85908e8": {
+      "aliases": [],
+      "competition": {
+        "checked_at": "2027-01-01T14:49:09+00:00",
+        "contextual_name_candidates": 0,
+        "coverage": "multi_query_search_samples_only_no_visual_confirmation",
+        "listings": [],
+        "name_only_candidates": 0,
+        "queries": [
+          "Nic has brought a Yoshi mascot",
+          "Nic has brought a Yoshi"
+        ],
+        "queries_failed": 0,
+        "queries_successful": 2,
+        "query_reports": [
+          {
+            "query": "Nic has brought a Yoshi mascot",
+            "sample_size": 20,
+            "search_total": 115,
+            "status": "sampled"
+          },
+          {
+            "query": "Nic has brought a Yoshi",
+            "sample_size": 20,
+            "search_total": 115,
+            "status": "sampled"
+          }
+        ],
+        "sample_limit": 20,
+        "sample_size": 40,
+        "schema_version": 3,
+        "search_total": null,
+        "similar_name_candidates": 0,
+        "status": "sampled",
+        "verified_exact_count": null
+      },
+      "demand_evidence": [],
+      "design_hypothesis": {
+        "demand_evidence": "not_checked",
+        "derived_from_product_id": "26b252c7dcaa64b24a81",
+        "id": "561bf7670a687b30040b",
+        "kind": "desktop_ornament",
+        "originality": "requires_human_review",
+        "status": "untested",
+        "title": "Original friendly desk character with printable features"
+      },
+      "discovery_date": "2027-01-01T14:49:04+00:00",
+      "discovery_note": "Discovered during article analysis",
+      "document_first_seen": "2027-01-01T14:49:04+00:00",
+      "event_id": "31fd173869d81bc15fc1",
+      "evidence": [
+        {
+          "excerpt": "imise playing time, the TVs are plugged in and consoles connected. My brother-in-law Nic has brought a Yoshi mascot who takes pride of place on the CRT and Toby has even brought along s",
+          "extraction_confidence": 0.6,
+          "extraction_method": "named_object_in_source",
+          "source_span": "Nic has brought a Yoshi mascot",
+          "type": "press_article",
+          "url": "https://www.nintendolife.com/features/the-master-of-multiplayer-finally-playing-n64s-only-8-player-game"
+        }
+      ],
+      "fdm_precheck": {
+        "geometry_tested": false,
+        "reason": "geometry unknown",
+        "risk": "unknown",
+        "status": "preliminary_only"
+      },
+      "first_signal_date": "2027-01-01T14:00:00+00:00",
+      "id": "cac88b4cdc8cc85908e8",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/b4d6bc6f639f9/1280x720.jpg",
+      "kind": "mascot",
+      "language": "en",
+      "last_changed": "2027-01-01T14:49:04+00:00",
+      "name": "Nic has brought a Yoshi mascot",
+      "origin": "Feature: The Master Of Multiplayer - Finally Playing N64's Only 8-Player Game",
+      "product_id": "26b252c7dcaa64b24a81",
+      "region": "global",
+      "rights_status": "unverified",
+      "score": {
+        "blockers": [
+          "demand_not_checked",
+          "fdm_geometry_not_tested",
+          "originality_not_reviewed"
+        ],
+        "confidence": 25,
+        "coverage": {
+          "checked": 2,
+          "dimensions": {
+            "competition": true,
+            "demand": false,
+            "event": true,
+            "fdm": false,
+            "timing": false
+          },
+          "total": 5
+        },
+        "decision": "WATCH",
+        "dimensions": {
+          "competition": {
+            "sampled": 40,
+            "status": "sampled",
+            "verified_exact_count": null
+          },
+          "concept": {
+            "status": "untested"
+          },
+          "demand": {
+            "independent_hosts": 0,
+            "levels": [],
+            "status": "not_checked"
+          },
+          "fdm": {
+            "geometry_tested": false,
+            "risk": "unknown",
+            "status": "preliminary_only"
+          },
+          "timing": {
+            "date_source": "not_checked",
+            "status": "unknown"
+          }
+        },
+        "lower": null,
+        "missing_factors": [
+          "gap",
+          "demand",
+          "fdm",
+          "timing"
+        ],
+        "notes": "Search samples and editorial news are not verified buying demand.",
+        "score_version": "evidence-gates-v3",
+        "upper": null
+      },
+      "source_kind": "press",
+      "timing_precheck": {
+        "date_source": "not_checked",
+        "status": "unknown"
+      }
+    },
     "cc4c90ff26fa73aed0e3": {
       "aliases": [
         "Fox Mask",
@@ -50791,6 +51011,21 @@
         "119c3d74cea4dac6735e"
       ]
     },
+    "26b252c7dcaa64b24a81": {
+      "active": true,
+      "aliases": [],
+      "event_ids": [
+        "31fd173869d81bc15fc1"
+      ],
+      "evidence_status": "source_backed_only",
+      "first_seen": "2027-01-01T14:49:06+00:00",
+      "id": "26b252c7dcaa64b24a81",
+      "kind": "mascot",
+      "name": "Nic has brought a Yoshi mascot",
+      "opportunity_ids": [
+        "cac88b4cdc8cc85908e8"
+      ]
+    },
     "28ca16737e9b22db98d5": {
       "active": true,
       "aliases": [],
@@ -52735,6 +52970,13 @@
       "sha256": "67bf252d9291aa0bab1c86e0ea82e9f6ee500b00aa8ba0fd111e0d16de2b10d8",
       "status": "saved"
     },
+    "2027-01-01": {
+      "created_at": "2027-01-01T14:49:10+00:00",
+      "mode": "scheduled",
+      "path": "reports/2027-01-01.html",
+      "sha256": "990ba74718d68b4afa66c0f6ee1b30f3cab79f28793ea9ef15e5801b2ecaaf45",
+      "status": "saved"
+    },
     "manual:2026-11-19:44428789206:1": {
       "created_at": "2026-11-19T00:25:07+00:00",
       "mode": "manual",
@@ -52789,7 +53031,7 @@
   "source_health": {
     "community_placeholder": {
       "kind": "community",
-      "last_checked": "2027-01-01T13:42:04+00:00",
+      "last_checked": "2027-01-01T14:49:04+00:00",
       "source_name": "Authorized community feed (configure before enabling)",
       "status": "disabled"
     },
@@ -52798,20 +53040,20 @@
       "etag": "W/\"1aa8276d9d7d657fefd3d0fc7f801172\"",
       "items_seen": 20,
       "kind": "press",
-      "last_checked": "2027-01-01T13:42:04+00:00",
+      "last_checked": "2027-01-01T14:49:03+00:00",
       "last_modified": "Fri, 01 Jan 2027 08:22:20 GMT",
-      "last_success": "2027-01-01T13:42:04+00:00",
+      "last_success": "2027-01-01T14:49:03+00:00",
       "source_name": "Gematsu - Japanese Gaming Announcements",
-      "status": "ok"
+      "status": "ok_not_modified"
     },
     "nintendo_jp": {
       "error": null,
       "etag": null,
       "items_seen": 25,
       "kind": "official",
-      "last_checked": "2027-01-01T13:42:03+00:00",
-      "last_modified": "Fri, 01 Jan 2027 13:30:09 GMT",
-      "last_success": "2027-01-01T13:42:03+00:00",
+      "last_checked": "2027-01-01T14:49:02+00:00",
+      "last_modified": "Fri, 01 Jan 2027 14:45:08 GMT",
+      "last_success": "2027-01-01T14:49:03+00:00",
       "source_name": "Nintendo Japan",
       "status": "ok"
     },
@@ -52820,9 +53062,9 @@
       "etag": null,
       "items_seen": 25,
       "kind": "press",
-      "last_checked": "2027-01-01T13:42:04+00:00",
+      "last_checked": "2027-01-01T14:49:03+00:00",
       "last_modified": null,
-      "last_success": "2027-01-01T13:42:04+00:00",
+      "last_success": "2027-01-01T14:49:04+00:00",
       "source_name": "Nintendo Life - Games and Merchandise",
       "status": "ok"
     },
@@ -52831,20 +53073,20 @@
       "etag": "\"8b9aa3fa6348e009c93a4154716d4825\"",
       "items_seen": 10,
       "kind": "official",
-      "last_checked": "2027-01-01T13:42:02+00:00",
+      "last_checked": "2027-01-01T14:49:02+00:00",
       "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT",
-      "last_success": "2027-01-01T13:42:03+00:00",
+      "last_success": "2027-01-01T14:49:02+00:00",
       "source_name": "PlayStation Blog",
       "status": "ok_not_modified"
     },
     "siliconera": {
       "error": null,
-      "etag": "W/\"60b1220616be8641066ee7e9ef488e5f\"",
+      "etag": "W/\"0651fe0ac7f2d47b220fd9b4b026815c\"",
       "items_seen": 15,
       "kind": "press",
-      "last_checked": "2027-01-01T13:42:03+00:00",
-      "last_modified": "Fri, 01 Jan 2027 13:00:05 GMT",
-      "last_success": "2027-01-01T13:42:04+00:00",
+      "last_checked": "2027-01-01T14:49:03+00:00",
+      "last_modified": "Fri, 01 Jan 2027 14:00:15 GMT",
+      "last_success": "2027-01-01T14:49:03+00:00",
       "source_name": "Siliconera - Japanese Gaming and Merchandise",
       "status": "ok"
     },
@@ -52853,9 +53095,9 @@
       "etag": "W/\"6c740f29a1c12ce11ba3b4c954dc9643\"",
       "items_seen": 10,
       "kind": "official",
-      "last_checked": "2027-01-01T13:42:03+00:00",
+      "last_checked": "2027-01-01T14:49:02+00:00",
       "last_modified": "Wed, 30 Dec 2026 17:00:00 GMT",
-      "last_success": "2027-01-01T13:42:03+00:00",
+      "last_success": "2027-01-01T14:49:02+00:00",
       "source_name": "Xbox Wire",
       "status": "ok_not_modified"
     }
@@ -55150,6 +55392,14 @@
         "direct_evidence_links": 0,
         "distinct_events": 1
       },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      }
+    ],
+    "26b252c7dcaa64b24a81": [
       {
         "cults_samples": 1,
         "date": "2027-01-01",
