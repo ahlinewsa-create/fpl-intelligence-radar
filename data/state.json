@@ -2184,13 +2184,17 @@
       "url": "https://www.nintendolife.com/news/2026/11/we-saw-your-hopeful-requests-fabraz-announces-demon-tides-switch-2-release"
     },
     "17b89f903582753bd035": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-18T11:22:20+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/CoH-DE-Date_12-17-26.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-17T12:00:11+00:00",
+      "reviewed_at": "2027-01-02T12:17:22+00:00",
       "source": "gematsu",
       "summary": "Company of Heroes: Definitive Edition, a comprehensive modernization of the landmark 2006 real-time strategy game… Source",
       "title": "Company of Heroes: Definitive Edition launches February 11, 2027",
@@ -3536,6 +3540,23 @@
       "summary": "In Ice Cream Simulator , you can leave a customer waiting, go away for an hour, and come back to find them still standing there, ready to order. They have nowhere more important to be. They have chosen ice cream. We respect that. Their infinite patience is one of our most deliberate design decisions. We wanted to capture the pleasure of running your own ice cream shop while giving you time to enjoy it. Real life already supplies plenty of deadlines. We didn’t feel the need to put another one on a cone. It Started with a Scoop Our inspiration was simple: we love ice cream. We also hadn’t seen many games explore running an ice cream shop in the way we imagined. We wanted to create something cozy and hands-on, where you could turn your love of dessert into a business of your own. The design challenge was giving that simple idea enough depth to keep you interested, while protecting the relaxed atmosphere that made us want to build it. Hold the Stress We built the shop around a daily rhythm. During the day, you serve ice cream with different toppings and sauces, along with milkshakes. At night, you prepare for the days ahead. That rhythm gives you both sides of the experience: the satisfaction of serving an order and the preparation that makes tomorrow’s orders possible. But serving customers can easily become a game about speed. We wanted you to settle into the routine, so we gave customers unlimited patience. Take your time with an order. Step away if you need to. Your customer will remain impressively committed to dessert. For us, this was a way to put the emphasis on decisions about the business. You have time to think about what you are building, which leads to the question at the heart of the game: what kind of shop do you want to run? Three Customers, Three Priorities We designed three customer groups to give that question a meaningful answer. Elite customers want the best ice cream and don’t care about the price. They are here for quality, and your ingredient budget is about to hear about it. Office customers look for a balance between price and quality. They appreciate good ice cream, but they would also appreciate the numbers making sense. Casual customers care most about affordability. Premium ingredients are not the selling point for them. A reasonably priced ice cream is. Those differences are why we wanted you to choose between cheaper and more premium ingredients. Keeping costs low can support a shop aimed at casual customers. Spending more on quality can support one designed to attract elite customers. We wanted both approaches to have a purpose. Buying the most expensive ingredients should be a decision that fits your business, rather than an automatic answer to every problem. Your Shop, Your Style Once you start thinking about your audience, the walls become surprisingly relevant. Our attractiveness attribute connects the appearance of your shop with the customers it attracts. Renovating the floors, walls, and ceiling becomes part of your business strategy. This means staring at flooring options counts as a business meeting. You’re the owner. You make the rules. With renovation choices ranging up to premium options, you can shape",
       "title": "Ice Cream Simulator: Why We Gave Our Customers Infinite Patience",
       "url": "https://news.xbox.com/en-us/2026/11/17/ice-cream-simulator/"
+    },
+    "2533553afbb9ef76fd66": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2027-01-02T12:17:18+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/d58ca5a51f089/1280x720.jpg",
+      "kind": "press",
+      "news_category": "collector",
+      "news_interest": 5,
+      "published_at": "2027-01-02T07:00:00+00:00",
+      "reviewed_at": "2027-01-02T12:17:19+00:00",
+      "source": "nintendo_life",
+      "summary": "Hello there! At a convention in Zurich in 2025, LEGO Star Wars: The Skywalker Saga was spotted on a Switch 2 banner alongside multiple other LEGO titles. In what might be an update, physical boxes for a Switch 2 version of the title are now reportedly appearing in GameStop . The same retailer is also apparently taking pre-orders, but there are no details about the price, release date, card format or potential enhancements and upgrades. Read the full article on nintendolife.com",
+      "title": "Rumour: LEGO Star Wars: The Skywalker Saga Switch 2 Physical Release Spotted",
+      "url": "https://www.nintendolife.com/news/2027/01/rumour-lego-star-wars-the-skywalker-saga-switch-2-physical-release-spotted"
     },
     "2567f04fd292238f3d80": {
       "first_seen": "2026-12-16T01:15:17+00:00",
@@ -7716,6 +7737,23 @@
       "title": "「スプラトゥーン レイダース イカすアートブック」発売決定＆予約開始。Nintendo Storeの数量限定特典もご紹介。",
       "url": "https://www.nintendo.com/jp/topics/article/c73c1b54-c93c-4895-aaaa-8ced4b6508cb"
     },
+    "547173c88a4abecbbf15": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2027-01-02T12:17:18+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/ed2459be60087/1280x720.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2027-01-02T00:00:00+00:00",
+      "reviewed_at": "2027-01-02T12:17:20+00:00",
+      "source": "nintendo_life",
+      "summary": "Update: Three more sets listed. : LEGO and The Pokémon Company have already confirmed more \"Smart Play\" Pokémon sets will be arriving in 2027, and to add to this, it looks like another one might have been leaked. Read the full article on nintendolife.com",
+      "title": "Rumour: Another LEGO 'Smart Play' Pokémon Set Might Have Been Leaked",
+      "url": "https://www.nintendolife.com/news/2027/01/rumour-another-lego-smart-play-pokemon-set-might-have-been-leaked"
+    },
     "54b61737e85cb2bbd990": {
       "analysis_status": "full_text",
       "candidate_count": 0,
@@ -7963,6 +8001,23 @@
       "summary": "Medieval sandbox strategy RPG The End of History will leave Early Access and launch for … Source",
       "title": "The End of History launches January 11, 2027",
       "url": "https://www.gematsu.com/2026/12/the-end-of-history-launches-january-11-2027"
+    },
+    "581f192dd0dae3b06d1d": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2027-01-02T12:17:17+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://www.siliconera.com/wp-content/uploads/2026/12/goty2026-ov.jpg",
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2027-01-01T20:00:00+00:00",
+      "reviewed_at": "2027-01-02T12:17:19+00:00",
+      "source": "siliconera",
+      "summary": "We’ve picked the best PlayStation and Switch games! The best PC and mobile games! Even… anime? But it’s time for the main event: our overall Game of the Year 2026. There were some releases this year that captured the hearts of our staff, but one stood head and shoulders above the rest. These awards represent the consensus of the Siliconera staff. For more of the year’s award selections, check out our Game of the Year 2026 archive . Fire Emblem: Fortune’s Weave Go Ad-Free With Siliconera+ View the site with no ads, be able to provide direct feedback about what we cover, and be automatically entered into our monthly PC game giveaway. Join Siliconera+ With all the overworld strategy, dungeon-crawling and in-city narrative events, you’d think the focus would be pulled away from the tactical battle maps that have long been the series’ signature. Somehow not! So much effort in Fire Emblem: Fortune’s Weave is put into making weird environments with differing concerns to weigh. It’s a great thing to see, as previous hit Three Houses delivered so well on many elements but faltered a bit in this regard. It makes Fortune’s Weave so easy to recommend, to both longtime players and newer fans. Grand Theft Auto VI The game’s obviously a bit outside of Siliconera’s wheelhouse, but we can’t deny the quality and breadth of Grand Theft Auto VI . It’s basically whatever game you want it to be, engaging with the systems that interest you and providing depth wherever you end up. It clearly shows the years of work its large team put into it, and is essentially a marvel of the modern digital world. Image via Nintendo Overall Game of the Year 2026 Winner: Pokemon Pokopia A lot of the success of Minecraft over the years has been in spite of its rough edges and lack of guidance and explanation. Pokemon Pokopia , on the other hand, thrives on its polish and ease of play. It also makes it very different, despite similar mechanical bases. Pokopia marries freedom to build with goals to achieve, and worlds full of resources to hoard with reasons to care about and preserve those worlds. It frankly shouldn’t work as well as it does, but, well, it does . Congratulations to the team behind our 2026 Game of the Year, Pokemon Pokopia !",
+      "title": "Siliconera’s Best Overall Game of the Year 2026",
+      "url": "https://www.siliconera.com/siliconeras-best-overall-game-of-the-year-2026/"
     },
     "58906a71fc78444a4781": {
       "analysis_status": "full_text",
@@ -8804,6 +8859,23 @@
       "summary": "A new “Evergreen” music video appeared as part of the ongoing Pokemon 30th anniversary celebration. It features a song by OFFICIAL HIGE DANDISM with an original Madhouse animation that shows the series having an effect on different characters of different ages. It also features an appearance of the three new starters we’ll see in Pokemon Winds and Waves . The video for “Evergreen” tends to focus on five people. There’s what appears to be a high school athlete, his classmate, their teacher, and a pair of siblings. In each case, we see their love of Pokemon and how they collect items based on it, draw characters, and so on. Songs and elements from the games’ soundtrack appear, such as a battle theme. At the 5:46 mark at the very end of the video, we see a brief closer that shows Browt, Gecqua, and Pombon from Pokemon Winds and Waves . Here’s the full Madhouse music video for the OFFICIAL HIGE DANDISM Pokemon song “Evergreen” from YouTube . This is yet another recent teaser for the new game in the series. Another is the release of some new plush toys. Stuffed animals of Browt, Gecqua, and Pombon will show up in Japan in December 2026. We should see them on the Pokemon Center worldwide in the future too. The next Pokemon game will be Winds and Waves for the Switch 2, and that will show up sometime in 2027.",
       "title": "“Evergreen” Music Video Shows New and Old Pokemon",
       "url": "https://www.siliconera.com/evergreen-music-video-shows-new-and-old-pokemon/"
+    },
+    "61ee232cfd7e97e60421": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2027-01-02T12:17:18+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/3b784f0dc53d7/1280x720.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2027-01-02T01:00:00+00:00",
+      "reviewed_at": "2027-01-02T12:17:20+00:00",
+      "source": "nintendo_life",
+      "summary": "Services ended last month. Last year, the free-to-play title The New Denpa Men got a Switch 2 version, and this was followed by the news in December that its online service would be ending. Now, in another update, developer and publisher Genius Sonority has confirmed an offline version of the role-playing game is in development. Read the full article on nintendolife.com",
+      "title": "Switch 1 & 2 F2P 'The New Denpa Men' Is Getting An Offline Version",
+      "url": "https://www.nintendolife.com/news/2027/01/switch-1-and-2-f2p-the-new-denpa-men-is-getting-an-offline-version"
     },
     "6239f3c316bee0bff3dd": {
       "analysis_status": "full_text",
@@ -10771,6 +10843,23 @@
       "summary": "There will be a sequel to Dispatch as Season 2 is now confirmed. It came up during the Dispatch : Night Shift concert that was held at Avalon Hollywood in Los Angeles, California on December 3, 2026. There’s no release window for it yet. Because this is such a recent development and reveal, AdHoc Studio didn’t share too many details about what to expect yet. Aaron Paul was part of this reveal and will reprise his role as Robert “Mecha Man Blue” Robertson III in the game. This will also be a direct continuation of the first adventure so, if you did play the first Dispatch your save will influence the story in the sequel. Critical Role, which is working on the animated series and other tie-ins, will still be involved with this new entry too. However, a few important decisions weren’t revealed. We don’t know platforms for this installment yet. It appeared on all current generation ones and the Switch the first time around. AdHoc also didn’t note if it will be episodic. When the game first appeared on the PS5 and PC, we basically got two episodes at a time. So the first two showed up on October 22, 2025, then we got the next two on October 29, 2025, and so on until all eight were available. We’ve seen a lot of activity around Dispatch this year. Both Switch and Switch 2 versions of the game showed up in January 2026. Then, the Xbox Series X launch happened in July 2026. Next up is a mobile release. The adventure will be on Android and iOS devices starting on December 9, 2026. Dispatch is out on the Switch, Switch 2, PS5, Xbox Series X, and PC, devices worldwide, and the sequel Dispatch Season 2 is in development for unspecified platforms. The mobile version of the original game launches on Android and iOS devices on December 9, 2026.",
       "title": "Dispatch Season 2 Sequel in Development",
       "url": "https://www.siliconera.com/dispatch-season-2-sequel-in-development/"
+    },
+    "77eb6e6ce18761842311": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2027-01-02T12:17:18+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/74b70d2cb9d49/1280x720.jpg",
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2027-01-02T02:00:00+00:00",
+      "reviewed_at": "2027-01-02T12:17:19+00:00",
+      "source": "nintendo_life",
+      "summary": "Fighting back this April. The upcoming 2D fighter Melty Blood: Twi-Lumina is on its way to the Switch 1 & 2 this April, and to prepare fans for the next battle, the official opening animation has now been revealed. As noted in the PR, the existing release Melty Blood: Type Lumina (based on Type-Moon's visual romance novel novel Tsukihime ) is \"back and better than ever\", with refined battle mechanics and new characters. Read the full article on nintendolife.com",
+      "title": "Video: Melty Blood: Twi-Lumina Official Opening Animation Unveiled",
+      "url": "https://www.nintendolife.com/news/2027/01/video-melty-blood-twi-lumina-official-opening-animation-unveiled"
     },
     "77f168689ad3252cc332": {
       "first_seen": "2026-11-26T15:21:10+00:00",
@@ -12770,6 +12859,23 @@
       "summary": "A familiar face returns. The Game Awards this year dished out updates about Resident Evil Veronica and Resident Evil Requiem 's DLC for Switch 2. First up is the second official trailer for Resident Evil Veronica and it confirms the remake project, based on Resident Evil Code: Veronica , will be releasing for all platforms (including Switch 2) in Fall 2027 . Read the full article on nintendolife.com",
       "title": "Resident Evil Veronica Locks In Fall Release, Requiem 'Echoes Of Spencer' DLC Out March",
       "url": "https://www.nintendolife.com/news/2026/12/resident-evil-veronica-locks-in-fall-release-requiem-echoes-of-spencer-dlc-out-march"
+    },
+    "903a3118043cf1d1e797": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2027-01-02T12:17:18+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/e188c7570efc8/1280x720.jpg",
+      "kind": "press",
+      "news_category": "gaming",
+      "news_interest": 2,
+      "published_at": "2027-01-02T12:00:00+00:00",
+      "reviewed_at": "2027-01-02T12:17:19+00:00",
+      "source": "nintendo_life",
+      "summary": "Just one click away. Over the holiday season, we're republishing some of the best articles from Nintendo Life writers and contributors from 2026 . This article was originally published in May. Enjoy! The Launch Stars in Super Mario Galaxy are pure cinema, from that spinning wind-up with the quick arpeggio to that compressed pause before a cannon-blast hurl into an arc unknown. Read the full article on nintendolife.com",
+      "title": "Opinion: It Took Me Nearly 20 Years To Fall Into Mario Galaxy's Orbit",
+      "url": "https://www.nintendolife.com/features/opinion-it-took-me-nearly-20-years-to-fall-into-mario-galaxys-orbit"
     },
     "904aa078cb7917793725": {
       "first_seen": "2026-12-04T05:59:03+00:00",
@@ -15364,13 +15470,17 @@
       "url": "https://www.nintendolife.com/news/2026/12/nintendo-today-app-is-getting-a-huge-refresh-later-this-week"
     },
     "add755d3c5962a02d52f": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-18T11:22:20+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/Bunny-Garden-Mahjong-Ann_12-17-26.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-17T12:05:28+00:00",
+      "reviewed_at": "2027-01-02T12:17:22+00:00",
       "source": "gematsu",
       "summary": "qureate has announced All Night Mahjong Bunny Garden, a “super unreal mahjong [game] for gentlemen.” … Source",
       "title": "All Night Mahjong Bunny Garden announced for Switch, PC",
@@ -19013,6 +19123,23 @@
       "title": "New Tomb Raider Gameplay Gets Mixed Response, But It Looks Cool",
       "url": "https://www.nintendolife.com/news/2026/12/new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-cool"
     },
+    "d9a46b4ed0ca616d9e0c": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2027-01-02T12:17:16+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://blog.playstation.com/tachyon/2026/12/736cbdd7bbecf230e06a7dd99648b09ba208fa55.jpg",
+      "kind": "official",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2027-01-01T16:00:00+00:00",
+      "reviewed_at": "2027-01-02T12:17:20+00:00",
+      "source": "playstation_blog",
+      "summary": "We were absolutely buried in great games in 2026. The vast and strange open world of Control Resonant, the frightening story driven horrors of Silent Hill: Townfall, the beautiful skies of Ace Combat 8: Wings of Theve, the ludicrously speedy races of Star Wars: Galactic Racer, and the shockingly detailed Vice City of Grand Theft Auto VI, it was tough to think about the future. But here we are in 2027. And there are a whole lot of titles coming to PS5 in the early months of this year to look forward to, whether you want intense action, deep stories, overwhelming frights, or expansive RPGs. Below, we’ve pulled together some you’ll want to keep on your radar, and your wishlist, as the new year kicks off. Play Video Stranger Than Heaven | Jan 15 | PS5 Telling a story that spans 50 years, five eras, and five cities, the latest title from Like a Dragon developer RGG Studio puts you in the role of Makoto Daito, who works as a music producer, bringing together performers and putting together acts in cities across the country. But don’t expect things to go easy. When they don’t, you’ll dig into Stranger Than Heaven’s unique combat system, which puts you in control of the left and right side of Makoto’s body with the DualSense’s shoulder buttons, to put the hurt on whoever stands in your way. Play Video Ananta | Jan 15 | PS5 Ananta is an open-world RPG published by NetEase and set in Nova City, a huge urban landscape where you’ll make a name for yourself as you meet up with other people and take part in intense martial arts battles. Ananta includes a number of different playable characters who will join you, allowing you to jump into different perspectives and different walks of life throughout the city. There’s a whole lot to experience in Nova City, and it looks like Ananta is an RPG you’ll be able to get lost in. Play Video Forza Horizon 6 | Jan 26 | PS5 The latest Horizon Festival takes you to Japan, where you can race across the country behind the wheel of a huge number of real-life cars. The open-world racer from Playground Games lets you take on events in locales that range from rural fields to the bright lights of Tokyo City, and when you’re not fighting to prove your racing chops, you can explore Japan to uncover secrets and take in the sights at high speed. Play Video Until Dawn 2 | Jan 28 | PS5 Firesprites’ long-awaited sequel to Until Dawn puts you in control of a team of ghost hunters looking to make a TV show at an abandoned resort, where they find themselves pulled into a real horror story where survival isn’t guaranteed. The Until Dawn series is known for its malleable stories, with your decisions changing how events play out in ways that ripple all through the experience. Best of all for horror fans like me, though, is the tension created by knowing any of the main characters can die — either because of your decisions, or because of your failures at key moments. Play Video Metro 2039 | Feb 4 | PS5 With the fourth game in the Metro series, developer 4A Games delves back into the post-apocalyptic tunnels of the Moscow Metro to challenge you to survive in the darkness among deadly mutants and dangerous survivors. Combining stealth with sh",
+      "title": "14 most-wanted PS5 games of early 2027",
+      "url": "https://blog.playstation.com/2027/01/01/14-most-wanted-ps5-games-of-early-2027/"
+    },
     "d9b5333cb05848450c22": {
       "analysis_status": "full_text",
       "candidate_count": 0,
@@ -19407,13 +19534,17 @@
       "url": "https://news.xbox.com/en-us/2026/12/08/dyson-spheres-and-magnetism-in-the-planet-crafter-magnetaris/"
     },
     "df17f154ae71cf304edc": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-18T11:22:20+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://www.gematsu.com/wp-content/uploads/2026/12/Famitsu-Sales_12-17-26_Layton.jpg",
       "kind": "press",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-17T13:06:20+00:00",
+      "reviewed_at": "2027-01-02T12:17:20+00:00",
       "source": "gematsu",
       "summary": "Famitsu has published its estimated physical game software data for Japan for the week of … Source",
       "title": "Famitsu Sales: 12/7/26 – 12/13/26 [Update]",
@@ -20989,6 +21120,23 @@
       "title": "Fire Emblem: Fortune's Weave (Version 1.2.0) Now Live, Here Are The Full Patch Notes",
       "url": "https://www.nintendolife.com/news/2026/12/fire-emblem-fortunes-weave-version-1-2-0-now-live-here-are-the-full-patch-notes"
     },
+    "f1f3e2ddbac56fc15ab1": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
+      "first_seen": "2027-01-02T12:17:18+00:00",
+      "image_type": "official_article_preview",
+      "image_url": "https://images.nintendolife.com/c36e693d4dd32/1280x720.jpg",
+      "kind": "press",
+      "news_category": "other",
+      "news_interest": 1,
+      "published_at": "2027-01-02T10:00:00+00:00",
+      "reviewed_at": "2027-01-02T12:17:20+00:00",
+      "source": "nintendo_life",
+      "summary": "Resolutions. How are we all doing? However you saw in the New Year, we hope you've kicked off 2027 in style and comfort. It's been calm as expected in the world of gaming news, although there have been some betwixtmas tidbits: Final Fantasy Tactics will be getting fresh content in 2027 ; Capcom promises \"lots of good news\" for Mega Man fans in its 40th anniversary year; Nintendo is making Metroid Ravenous download cards a bit sexier with some lenticular art ; and it looks like Marvel Rivals could be Switch 2-bound . Read the full article on nintendolife.com",
+      "title": "Talking Point: What Are You Playing This Weekend? (2nd January)",
+      "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-2nd-january"
+    },
     "f2122ea7d6a369c86ce0": {
       "analysis_status": "full_text",
       "candidate_count": 0,
@@ -21447,13 +21595,17 @@
       "url": "https://www.nintendolife.com/guides/upcoming-nintendo-switch-2-games-and-accessories-for-december-and-january-2027"
     },
     "f81cd3ca030e6b11409e": {
+      "analysis_status": "full_text",
+      "candidate_count": 0,
+      "extractor_version": "horizon-inspired-article-v6",
       "first_seen": "2026-12-18T11:22:19+00:00",
-      "image_type": "feed_preview",
-      "image_url": null,
+      "image_type": "official_article_preview",
+      "image_url": "https://blog.playstation.com/tachyon/2048/12/e820e61006a90a3d25b6287bca1133a70f17f9a6.png",
       "kind": "official",
       "news_category": "other",
       "news_interest": 1,
       "published_at": "2026-12-17T13:00:05+00:00",
+      "reviewed_at": "2027-01-02T12:17:21+00:00",
       "source": "playstation_blog",
       "summary": "When you’re immersed in a game, you probably don’t think much about the hardware’s build. You hit the power button, it boots up, and the controller responds instantly to every input. Whether it’s a sweltering summer day or a freezing winter night, during hours of back-to-back gaming sessions, your experience remains seamless. But behind that smooth gaming experience lies rigorous quality and reliability testing to ensure PlayStation 5 consoles operate as intended. Tests that simulate extreme conditions and situations, conducted by, and drawing upon decades-long expertise of Sony engineers and testers, as well as manufacturing partners across the world. To learn more about these quality and reliability tests, we visited one key facility responsible for such operations: the Sony Global Manufacturing & Operations (SGMO) Kisarazu Site. How we test for PS5 quality and reliability To help ensure PS5 performs reliably across a wide range of real-world conditions, Sony Interactive Entertainment (SIE) and SGMO simulate everything from shipping and transportation conditions to different regional climates and usage scenarios. The SGMO Kisarazu Site is a cornerstone facility that has supported manufacturing and quality assurance for PlayStation products for over 30 years. This decades-long accumulation of manufacturing expertise, combined with seamless collaboration with SIE, enables highly refined validation and continuous quality improvements for PlayStation hardware. Testing is not a one-time process. Quality and reliability are evaluated progressively at key development milestones: Early “Handmade Prototypes” “Tooling Prototypes” using molded parts “Mass Production Prototypes” that mirror actual assembly lines Even after mass production begins, any design revision or component change triggers a full re-evaluation. If a defect is discovered, teams conduct root-cause analysis, optimize the product design, swap components, or refine factory manufacturing processes. The product only ships once re-testing confirms the issue is fully resolved. Let’s take a closer look at the actual tests taking place on the floor. Environmental testing Environmental testing verifies whether the PS5 operates normally under extreme climates worldwide, simulating a wide range of environmental conditions – including freezing cold, extreme heat, and high humidity levels. The test chambers can precisely control temperature and humidity to simulate different conditions. What makes this facility unique is that engineers actually enter the chamber to operate the hardware manually. When simulating sub-zero environments, the chamber gets bitterly cold, requiring technicians to suit up in heavy winter gear. In some cases, the PS5 is placed inside the chamber while testers control gameplay by reaching through specialized access ports in the chamber wall. Inside the chamber, PS5 is powered on to verify that game visuals and audio are output correctly, controls respond as intended, and the console continues to operate reliably as temperatures change. While the specified operating temperature range for PS5 is 5°C to 35°C (41°F to 95°F), testing is intentionally pushed beyond these limits ",
       "title": "An inside look at how PS5 is tested for quality and reliability",
@@ -26153,7 +26305,7 @@
       "timing_precheck": {
         "assumed_lead_days": 14,
         "date_source": "seasonal_heuristic_not_product_release",
-        "days_remaining": 358,
+        "days_remaining": 357,
         "estimated_peak": "2027-12-25",
         "season": "winter_holiday",
         "status": "time_available"
@@ -36191,7 +36343,7 @@
       "timing_precheck": {
         "assumed_lead_days": 14,
         "date_source": "seasonal_heuristic_not_product_release",
-        "days_remaining": 358,
+        "days_remaining": 357,
         "estimated_peak": "2027-12-25",
         "season": "winter_holiday",
         "status": "time_available"
@@ -45967,7 +46119,7 @@
       "timing_precheck": {
         "assumed_lead_days": 14,
         "date_source": "seasonal_heuristic_not_product_release",
-        "days_remaining": 358,
+        "days_remaining": 357,
         "estimated_peak": "2027-12-25",
         "season": "winter_holiday",
         "status": "time_available"
@@ -46805,7 +46957,7 @@
       "timing_precheck": {
         "assumed_lead_days": 14,
         "date_source": "seasonal_heuristic_not_product_release",
-        "days_remaining": 358,
+        "days_remaining": 357,
         "estimated_peak": "2027-12-25",
         "season": "winter_holiday",
         "status": "time_available"
@@ -53039,29 +53191,29 @@
   "source_health": {
     "community_placeholder": {
       "kind": "community",
-      "last_checked": "2027-01-01T14:49:04+00:00",
+      "last_checked": "2027-01-02T12:17:18+00:00",
       "source_name": "Authorized community feed (configure before enabling)",
       "status": "disabled"
     },
     "gematsu": {
       "error": null,
-      "etag": "W/\"1aa8276d9d7d657fefd3d0fc7f801172\"",
+      "etag": "W/\"bcaca1d7049a82ec7e0b3160b8f79faf\"",
       "items_seen": 20,
       "kind": "press",
-      "last_checked": "2027-01-01T14:49:03+00:00",
-      "last_modified": "Fri, 01 Jan 2027 08:22:20 GMT",
-      "last_success": "2027-01-01T14:49:03+00:00",
+      "last_checked": "2027-01-02T12:17:17+00:00",
+      "last_modified": "Sat, 02 Jan 2027 04:15:12 GMT",
+      "last_success": "2027-01-02T12:17:18+00:00",
       "source_name": "Gematsu - Japanese Gaming Announcements",
-      "status": "ok_not_modified"
+      "status": "ok"
     },
     "nintendo_jp": {
       "error": null,
       "etag": null,
       "items_seen": 25,
       "kind": "official",
-      "last_checked": "2027-01-01T14:49:02+00:00",
-      "last_modified": "Fri, 01 Jan 2027 14:45:08 GMT",
-      "last_success": "2027-01-01T14:49:03+00:00",
+      "last_checked": "2027-01-02T12:17:16+00:00",
+      "last_modified": "Sat, 02 Jan 2027 12:15:09 GMT",
+      "last_success": "2027-01-02T12:17:17+00:00",
       "source_name": "Nintendo Japan",
       "status": "ok"
     },
@@ -53070,31 +53222,31 @@
       "etag": null,
       "items_seen": 25,
       "kind": "press",
-      "last_checked": "2027-01-01T14:49:03+00:00",
+      "last_checked": "2027-01-02T12:17:18+00:00",
       "last_modified": null,
-      "last_success": "2027-01-01T14:49:04+00:00",
+      "last_success": "2027-01-02T12:17:18+00:00",
       "source_name": "Nintendo Life - Games and Merchandise",
       "status": "ok"
     },
     "playstation_blog": {
       "error": null,
-      "etag": "\"8b9aa3fa6348e009c93a4154716d4825\"",
+      "etag": "\"7e7d746d14b916553b28b0928c24527e\"",
       "items_seen": 10,
       "kind": "official",
-      "last_checked": "2027-01-01T14:49:02+00:00",
-      "last_modified": "Wed, 30 Dec 2026 16:30:28 GMT",
-      "last_success": "2027-01-01T14:49:02+00:00",
+      "last_checked": "2027-01-02T12:17:16+00:00",
+      "last_modified": "Fri, 01 Jan 2027 21:44:52 GMT",
+      "last_success": "2027-01-02T12:17:16+00:00",
       "source_name": "PlayStation Blog",
-      "status": "ok_not_modified"
+      "status": "ok"
     },
     "siliconera": {
       "error": null,
-      "etag": "W/\"0651fe0ac7f2d47b220fd9b4b026815c\"",
+      "etag": "W/\"f7c81ba5ef82e62dd9e1bcb294e77b04\"",
       "items_seen": 15,
       "kind": "press",
-      "last_checked": "2027-01-01T14:49:03+00:00",
-      "last_modified": "Fri, 01 Jan 2027 14:00:15 GMT",
-      "last_success": "2027-01-01T14:49:03+00:00",
+      "last_checked": "2027-01-02T12:17:17+00:00",
+      "last_modified": "Fri, 01 Jan 2027 22:00:04 GMT",
+      "last_success": "2027-01-02T12:17:17+00:00",
       "source_name": "Siliconera - Japanese Gaming and Merchandise",
       "status": "ok"
     },
@@ -53103,9 +53255,9 @@
       "etag": "W/\"6c740f29a1c12ce11ba3b4c954dc9643\"",
       "items_seen": 10,
       "kind": "official",
-      "last_checked": "2027-01-01T14:49:02+00:00",
+      "last_checked": "2027-01-02T12:17:16+00:00",
       "last_modified": "Wed, 30 Dec 2026 17:00:00 GMT",
-      "last_success": "2027-01-01T14:49:02+00:00",
+      "last_success": "2027-01-02T12:17:16+00:00",
       "source_name": "Xbox Wire",
       "status": "ok_not_modified"
     }
@@ -53151,6 +53303,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -53383,6 +53541,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "01a055bed741768dd636": [
@@ -53433,6 +53597,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "030bbb0d06cb50660daf": [
@@ -53453,6 +53623,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -53673,6 +53849,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "081782d8936d1a828422": [
@@ -53891,6 +54073,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "0ac0af0f31fc0b653d70": [
@@ -54087,6 +54275,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "0e88317690eafa33762c": [
@@ -54279,6 +54473,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -54505,6 +54705,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "0faa1f0f1aa242706f20": [
@@ -54523,6 +54729,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -54755,12 +54967,24 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "142a85261dd7d6604bc9": [
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -55001,6 +55225,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "1ba25f5dcd2dad3255f4": [
@@ -55081,6 +55311,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "1e608f3c102c3aac4583": [
@@ -55135,6 +55371,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -55295,6 +55537,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 2
+      },
+      {
+        "cults_samples": 2,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 2
       }
     ],
     "26503f8e2034a909516a": [
@@ -55405,12 +55653,24 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "26b252c7dcaa64b24a81": [
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -55433,6 +55693,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "29c8c945a145595f765d": [
@@ -55451,6 +55717,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -55671,6 +55943,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "2ddb72ec1c22f21fd452": [
@@ -55859,6 +56137,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "2f1eda1ee8c6ba08bf77": [
@@ -56003,6 +56287,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -56181,6 +56471,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "3176605be0f5e1459ce6": [
@@ -56349,6 +56645,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -56581,6 +56883,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "322942c9c2427a891e32": [
@@ -56671,6 +56979,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -56859,6 +57173,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -57067,6 +57387,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "3a223d09041bf5c61977": [
@@ -57193,6 +57519,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -57365,6 +57697,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "3aac7f19a164d82bcb2c": [
@@ -57517,6 +57855,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "3cf63190c846ca26cb85": [
@@ -57583,6 +57927,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -57815,6 +58165,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "3f42e46bd4c537d03fd4": [
@@ -57881,6 +58237,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -58071,6 +58433,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "43bfe0993c6e0a84d479": [
@@ -58103,6 +58471,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "45ca4a2145a1a3e02e34": [
@@ -58129,6 +58503,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -58269,6 +58649,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -58457,6 +58843,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -58675,6 +59067,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -58901,6 +59299,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "5746ca9e04dc25ee7cc3": [
@@ -59027,6 +59431,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -59207,6 +59617,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "5f4e98e7bc23e1837007": [
@@ -59335,6 +59751,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "61d8c6bbc55adfebdcc8": [
@@ -59347,6 +59769,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -59397,6 +59825,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -59507,6 +59941,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -59709,6 +60149,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "64dc4fdb6ad38f0fde50": [
@@ -59883,6 +60329,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -60071,6 +60523,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -60303,6 +60761,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "6d1daf983435ed7031b2": [
@@ -60449,6 +60913,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "6eae3887efbd0beda5ec": [
@@ -60509,6 +60979,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -60621,6 +61097,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "7279a1a3fa858893d464": [
@@ -60729,6 +61211,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -60961,6 +61449,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "738f2b23c21a4fc2560d": [
@@ -61131,6 +61625,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "74247dd7a76c490d2831": [
@@ -61289,6 +61789,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "752b2a492e54a9f73359": [
@@ -61373,6 +61879,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -61533,6 +62045,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "784d37979a4a060fbe4b": [
@@ -61595,6 +62113,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "7c1dc222e99f970b4711": [
@@ -61643,6 +62167,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -61805,6 +62335,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "80622850a027394ce0aa": [
@@ -61963,6 +62499,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -62145,6 +62687,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -62377,6 +62925,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "88245552f3194a1b648a": [
@@ -62607,6 +63161,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "8a7ad23f9a45c0471e0f": [
@@ -62667,6 +63227,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -62899,6 +63465,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 2
+      },
+      {
+        "cults_samples": 2,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 2
       }
     ],
     "8ddd078f6dc51583f4af": [
@@ -63075,6 +63647,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "8e62469958ac5c2aa430": [
@@ -63153,6 +63731,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "94ae749640a9f4ac3027": [
@@ -63205,6 +63789,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "99222bb835dfb0ff014e": [
@@ -63223,6 +63813,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -63369,6 +63965,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -63575,6 +64177,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -63807,6 +64415,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "a2e22c787179fd6feb37": [
@@ -63953,6 +64567,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "a31d1532586a6fc5571d": [
@@ -63971,6 +64591,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -64081,6 +64707,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -64313,6 +64945,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "ab98584ed75bda152663": [
@@ -64465,6 +65103,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "abe122c9e33d68e40bc1": [
@@ -64513,6 +65157,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -64739,6 +65389,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "aea91b928177c879f668": [
@@ -64945,6 +65601,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "af43249e9daf9b21206a": [
@@ -65091,6 +65753,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "b2659ecda4b9dbbd03a7": [
@@ -65201,6 +65869,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "b58917c757bdb9592233": [
@@ -65255,6 +65929,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -65433,6 +66113,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "b65e7643dded9633ae5a": [
@@ -65609,6 +66295,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "b8cae1f672badc7a3a70": [
@@ -65663,6 +66355,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -65835,6 +66533,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "bc06e4457d70987fa5ef": [
@@ -65895,6 +66599,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -66053,6 +66763,12 @@
       {
         "cults_samples": 7,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 7
+      },
+      {
+        "cults_samples": 7,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 7
       }
@@ -66285,6 +67001,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "c504a04fb245313c2f0b": [
@@ -66309,6 +67031,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -66457,6 +67185,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "c6b25688cb699e96eb70": [
@@ -66517,6 +67251,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -66749,6 +67489,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 2
+      },
+      {
+        "cults_samples": 2,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 2
       }
     ],
     "c8cce1fa1c0443204352": [
@@ -66839,6 +67585,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -66933,6 +67685,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -67111,6 +67869,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "cbebb76023c61ab2484a": [
@@ -67179,6 +67943,12 @@
       {
         "cults_samples": 2,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 2
+      },
+      {
+        "cults_samples": 2,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 2
       }
@@ -67345,6 +68115,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -67545,6 +68321,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -67777,6 +68559,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "daf7fc5afe9a9cb39393": [
@@ -67879,6 +68667,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -68111,6 +68905,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "e0788fe7422a1bb1bc45": [
@@ -68279,6 +69079,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -68457,6 +69263,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "e7fdeb63b451600f11ea": [
@@ -68583,6 +69395,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -68815,6 +69633,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 2
+      },
+      {
+        "cults_samples": 2,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 2
       }
     ],
     "ead63e2ca4fd95635c80": [
@@ -68923,6 +69747,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -69155,6 +69985,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "f5049e6883e93d941e38": [
@@ -69323,6 +70159,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
@@ -69555,6 +70397,12 @@
         "date": "2027-01-01",
         "direct_evidence_links": 0,
         "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
       }
     ],
     "ff47e15fd1d8cf629d09": [
@@ -69723,6 +70571,12 @@
       {
         "cults_samples": 1,
         "date": "2027-01-01",
+        "direct_evidence_links": 0,
+        "distinct_events": 1
+      },
+      {
+        "cults_samples": 1,
+        "date": "2027-01-02",
         "direct_evidence_links": 0,
         "distinct_events": 1
       }
